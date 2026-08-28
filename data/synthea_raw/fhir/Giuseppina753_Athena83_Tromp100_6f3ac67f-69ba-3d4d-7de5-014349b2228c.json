@@ -125,7 +125,7 @@
       } ],
       "gender": "female",
       "birthDate": "1922-06-18",
-      "deceasedDateTime": "1970-01-24T16:17:40+06:00",
+      "deceasedDateTime": "1970-01-23T23:15:52+06:00",
       "address": [ {
         "extension": [ {
           "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
@@ -207,8 +207,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1934-07-22T21:11:00+05:53",
-          "end": "1934-07-22T23:38:58+05:53"
+          "start": "1934-07-22T04:09:12+05:53",
+          "end": "1934-07-22T06:37:10+05:53"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -216,8 +216,8 @@
         }
       } ],
       "period": {
-        "start": "1934-07-22T21:11:00+05:53",
-        "end": "1934-07-22T23:38:58+05:53"
+        "start": "1934-07-22T04:09:12+05:53",
+        "end": "1934-07-22T06:37:10+05:53"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -282,9 +282,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e01e-6b7e309f15b8"
       },
-      "onsetDateTime": "1934-07-22T21:11:00+05:53",
-      "abatementDateTime": "1966-07-17T21:45:45+06:00",
-      "recordedDate": "1934-07-22T21:11:00+05:53"
+      "onsetDateTime": "1934-07-22T04:09:12+05:53",
+      "abatementDateTime": "1966-07-17T04:43:57+06:00",
+      "recordedDate": "1934-07-22T04:09:12+05:53"
     },
     "request": {
       "method": "POST",
@@ -331,9 +331,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e01e-6b7e309f15b8"
       },
-      "onsetDateTime": "1934-07-22T21:11:00+05:53",
-      "abatementDateTime": "1966-07-17T21:45:45+06:00",
-      "recordedDate": "1934-07-22T21:11:00+05:53"
+      "onsetDateTime": "1934-07-22T04:09:12+05:53",
+      "abatementDateTime": "1966-07-17T04:43:57+06:00",
+      "recordedDate": "1934-07-22T04:09:12+05:53"
     },
     "request": {
       "method": "POST",
@@ -376,8 +376,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e01e-6b7e309f15b8"
       },
-      "effectiveDateTime": "1934-07-22T21:11:00+05:53",
-      "issued": "1934-07-22T21:11:00.602+05:53",
+      "effectiveDateTime": "1934-07-22T04:09:12+05:53",
+      "issued": "1934-07-22T04:09:12.841+05:53",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -431,8 +431,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1935-08-18T21:11:00+05:53",
-          "end": "1935-08-18T21:29:06+05:53"
+          "start": "1935-08-18T04:09:12+05:53",
+          "end": "1935-08-18T04:27:18+05:53"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -440,8 +440,8 @@
         }
       } ],
       "period": {
-        "start": "1935-08-18T21:11:00+05:53",
-        "end": "1935-08-18T21:29:06+05:53"
+        "start": "1935-08-18T04:09:12+05:53",
+        "end": "1935-08-18T04:27:18+05:53"
       },
       "location": [ {
         "location": {
@@ -499,8 +499,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e507-557ea8775b95"
       },
-      "onsetDateTime": "1935-08-18T22:34:45+05:53",
-      "recordedDate": "1935-08-18T22:34:45+05:53"
+      "onsetDateTime": "1935-08-18T05:32:57+05:53",
+      "recordedDate": "1935-08-18T05:32:57+05:53"
     },
     "request": {
       "method": "POST",
@@ -543,8 +543,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e507-557ea8775b95"
       },
-      "effectiveDateTime": "1935-08-18T21:11:00+05:53",
-      "issued": "1935-08-18T21:11:00.602+05:53",
+      "effectiveDateTime": "1935-08-18T04:09:12+05:53",
+      "issued": "1935-08-18T04:09:12.841+05:53",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -598,8 +598,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1940-08-11T21:11:00+05:53",
-          "end": "1940-08-11T22:09:08+05:53"
+          "start": "1940-08-11T04:09:12+05:53",
+          "end": "1940-08-11T05:07:20+05:53"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
@@ -607,8 +607,8 @@
         }
       } ],
       "period": {
-        "start": "1940-08-11T21:11:00+05:53",
-        "end": "1940-08-11T22:09:08+05:53"
+        "start": "1940-08-11T04:09:12+05:53",
+        "end": "1940-08-11T05:07:20+05:53"
       },
       "location": [ {
         "location": {
@@ -666,8 +666,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-3de3-1316a48ada11"
       },
-      "onsetDateTime": "1940-08-11T22:09:08+05:53",
-      "recordedDate": "1940-08-11T22:09:08+05:53"
+      "onsetDateTime": "1940-08-11T05:07:20+05:53",
+      "recordedDate": "1940-08-11T05:07:20+05:53"
     },
     "request": {
       "method": "POST",
@@ -710,8 +710,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-3de3-1316a48ada11"
       },
-      "effectiveDateTime": "1940-08-11T21:11:00+05:53",
-      "issued": "1940-08-11T21:11:00.602+05:53",
+      "effectiveDateTime": "1940-08-11T04:09:12+05:53",
+      "issued": "1940-08-11T04:09:12.841+05:53",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -765,8 +765,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1959-04-14T11:17:40+06:00",
-          "end": "1959-04-14T11:32:40+06:00"
+          "start": "1959-04-13T18:15:52+06:00",
+          "end": "1959-04-13T18:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -774,8 +774,8 @@
         }
       } ],
       "period": {
-        "start": "1959-04-14T11:17:40+06:00",
-        "end": "1959-04-14T11:32:40+06:00"
+        "start": "1959-04-13T18:15:52+06:00",
+        "end": "1959-04-13T18:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -840,8 +840,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-74aa-4bf90bb6922a"
       },
-      "onsetDateTime": "1959-04-14T11:17:40+06:00",
-      "recordedDate": "1959-04-14T11:17:40+06:00"
+      "onsetDateTime": "1959-04-13T18:15:52+06:00",
+      "recordedDate": "1959-04-13T18:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -884,15 +884,15 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-74aa-4bf90bb6922a"
       },
-      "effectiveDateTime": "1959-04-14T11:17:40+06:00",
-      "issued": "1959-04-14T11:17:40.602+06:00",
+      "effectiveDateTime": "1959-04-13T18:15:52+06:00",
+      "issued": "1959-04-13T18:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjE5NTktMDQtMTQKCiMgQ2hpZWYgQ29tcGxhaW50Ci0gU2ludXMgUGFpbgotIEhlYWRhY2hlCi0gTmFzYWwgRGlzY2hhcmdlCi0gU29yZSBUaHJvYXQKLSBQYWluIHdpdGggQnJpZ2h0IExpZ2h0cwotIENvdWdoCgoKIyBIaXN0b3J5IG9mIFByZXNlbnQgSWxsbmVzcwpHaXVzZXBwaW5hNzUzIEF0aGVuYTgzIGlzIGEgMzYgeWVhci1vbGQgbm9uaGlzcGFuaWMgd2hpdGUgZmVtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgZGVudGFsIGNhcmllcywgYWNjcmV0aW9uIG9uIHRvb3RoLCByaXNrIGFjdGl2aXR5IGludm9sdmVtZW50IChmaW5kaW5nKSwgcmVjZWl2ZWQgaGlnaGVyIGVkdWNhdGlvbiAoZmluZGluZykuCgojIFNvY2lhbCBIaXN0b3J5ClBhdGllbnQgaXMgc2luZ2xlLiBQYXRpZW50IHF1aXQgc21va2luZyBhdCBhZ2UgMjIuCiBQYXRpZW50IGlkZW50aWZpZXMgYXMgaGV0ZXJvc2V4dWFsLgoKUGF0aWVudCBjb21lcyBmcm9tIGEgaGlnaCBzb2Npb2Vjb25vbWljIGJhY2tncm91bmQuCiBQYXRpZW50IGhhcyBjb21wbGV0ZWQgc29tZSBjb2xsZWdlIGNvdXJzZXMuClBhdGllbnQgY3VycmVudGx5IGhhcyBIdW1hbmEuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgpQYXRpZW50IGlzIHByZXNlbnRpbmcgd2l0aCBwYXN0IHByZWduYW5jeSBoaXN0b3J5IG9mIG1pc2NhcnJpYWdlIChzaXR1YXRpb24pLiAKCgojIyBQbGFuCgo="
+        "data": "CjE5NTktMDQtMTMKCiMgQ2hpZWYgQ29tcGxhaW50Ci0gU2ludXMgUGFpbgotIEhlYWRhY2hlCi0gTmFzYWwgRGlzY2hhcmdlCi0gU29yZSBUaHJvYXQKLSBQYWluIHdpdGggQnJpZ2h0IExpZ2h0cwotIENvdWdoCgoKIyBIaXN0b3J5IG9mIFByZXNlbnQgSWxsbmVzcwpHaXVzZXBwaW5hNzUzIEF0aGVuYTgzIGlzIGEgMzYgeWVhci1vbGQgbm9uaGlzcGFuaWMgd2hpdGUgZmVtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgZGVudGFsIGNhcmllcywgYWNjcmV0aW9uIG9uIHRvb3RoLCByaXNrIGFjdGl2aXR5IGludm9sdmVtZW50IChmaW5kaW5nKSwgcmVjZWl2ZWQgaGlnaGVyIGVkdWNhdGlvbiAoZmluZGluZykuCgojIFNvY2lhbCBIaXN0b3J5ClBhdGllbnQgaXMgc2luZ2xlLiBQYXRpZW50IHF1aXQgc21va2luZyBhdCBhZ2UgMjIuCiBQYXRpZW50IGlkZW50aWZpZXMgYXMgaGV0ZXJvc2V4dWFsLgoKUGF0aWVudCBjb21lcyBmcm9tIGEgaGlnaCBzb2Npb2Vjb25vbWljIGJhY2tncm91bmQuCiBQYXRpZW50IGhhcyBjb21wbGV0ZWQgc29tZSBjb2xsZWdlIGNvdXJzZXMuClBhdGllbnQgY3VycmVudGx5IGhhcyBIdW1hbmEuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgpQYXRpZW50IGlzIHByZXNlbnRpbmcgd2l0aCBwYXN0IHByZWduYW5jeSBoaXN0b3J5IG9mIG1pc2NhcnJpYWdlIChzaXR1YXRpb24pLiAKCgojIyBQbGFuCgo="
       } ]
     },
     "request": {
@@ -939,8 +939,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1959-09-06T21:17:40+06:00",
-          "end": "1959-09-06T22:05:29+06:00"
+          "start": "1959-09-06T04:15:52+06:00",
+          "end": "1959-09-06T05:03:41+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
@@ -948,8 +948,8 @@
         }
       } ],
       "period": {
-        "start": "1959-09-06T21:17:40+06:00",
-        "end": "1959-09-06T22:05:29+06:00"
+        "start": "1959-09-06T04:15:52+06:00",
+        "end": "1959-09-06T05:03:41+06:00"
       },
       "location": [ {
         "location": {
@@ -1007,8 +1007,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-c42c-8b9f6aad333e"
       },
-      "onsetDateTime": "1959-09-06T21:17:40+06:00",
-      "recordedDate": "1959-09-06T21:17:40+06:00"
+      "onsetDateTime": "1959-09-06T04:15:52+06:00",
+      "recordedDate": "1959-09-06T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -1051,8 +1051,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-c42c-8b9f6aad333e"
       },
-      "effectiveDateTime": "1959-09-06T21:17:40+06:00",
-      "issued": "1959-09-06T21:17:40.602+06:00",
+      "effectiveDateTime": "1959-09-06T04:15:52+06:00",
+      "issued": "1959-09-06T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -1106,8 +1106,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1959-09-20T21:17:40+06:00",
-          "end": "1959-09-20T22:25:48+06:00"
+          "start": "1959-09-20T04:15:52+06:00",
+          "end": "1959-09-20T05:24:00+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -1115,8 +1115,8 @@
         }
       } ],
       "period": {
-        "start": "1959-09-20T21:17:40+06:00",
-        "end": "1959-09-20T22:25:48+06:00"
+        "start": "1959-09-20T04:15:52+06:00",
+        "end": "1959-09-20T05:24:00+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1181,9 +1181,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e2ea-ad81f9d35611"
       },
-      "onsetDateTime": "1959-09-20T21:17:40+06:00",
-      "abatementDateTime": "1966-07-17T21:45:45+06:00",
-      "recordedDate": "1959-09-20T21:17:40+06:00"
+      "onsetDateTime": "1959-09-20T04:15:52+06:00",
+      "abatementDateTime": "1966-07-17T04:43:57+06:00",
+      "recordedDate": "1959-09-20T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -1226,8 +1226,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e2ea-ad81f9d35611"
       },
-      "effectiveDateTime": "1959-09-20T21:17:40+06:00",
-      "issued": "1959-09-20T21:17:40.602+06:00",
+      "effectiveDateTime": "1959-09-20T04:15:52+06:00",
+      "issued": "1959-09-20T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -1281,8 +1281,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1964-06-28T21:17:40+06:00",
-          "end": "1964-06-28T22:05:50+06:00"
+          "start": "1964-06-28T04:15:52+06:00",
+          "end": "1964-06-28T05:04:02+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
@@ -1290,8 +1290,8 @@
         }
       } ],
       "period": {
-        "start": "1964-06-28T21:17:40+06:00",
-        "end": "1964-06-28T22:05:50+06:00"
+        "start": "1964-06-28T04:15:52+06:00",
+        "end": "1964-06-28T05:04:02+06:00"
       },
       "location": [ {
         "location": {
@@ -1349,9 +1349,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0682-b460dd21e2b7"
       },
-      "onsetDateTime": "1964-06-28T22:05:50+06:00",
-      "abatementDateTime": "1966-07-03T22:06:46+06:00",
-      "recordedDate": "1964-06-28T22:05:50+06:00"
+      "onsetDateTime": "1964-06-28T05:04:02+06:00",
+      "abatementDateTime": "1966-07-03T05:04:58+06:00",
+      "recordedDate": "1964-06-28T05:04:02+06:00"
     },
     "request": {
       "method": "POST",
@@ -1398,8 +1398,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0682-b460dd21e2b7"
       },
-      "onsetDateTime": "1964-06-28T22:05:50+06:00",
-      "recordedDate": "1964-06-28T22:05:50+06:00"
+      "onsetDateTime": "1964-06-28T05:04:02+06:00",
+      "recordedDate": "1964-06-28T05:04:02+06:00"
     },
     "request": {
       "method": "POST",
@@ -1446,9 +1446,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0682-b460dd21e2b7"
       },
-      "onsetDateTime": "1964-06-28T22:05:50+06:00",
-      "abatementDateTime": "1966-07-03T22:06:46+06:00",
-      "recordedDate": "1964-06-28T22:05:50+06:00"
+      "onsetDateTime": "1964-06-28T05:04:02+06:00",
+      "abatementDateTime": "1966-07-03T05:04:58+06:00",
+      "recordedDate": "1964-06-28T05:04:02+06:00"
     },
     "request": {
       "method": "POST",
@@ -1491,8 +1491,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0682-b460dd21e2b7"
       },
-      "effectiveDateTime": "1964-06-28T21:17:40+06:00",
-      "issued": "1964-06-28T21:17:40.602+06:00",
+      "effectiveDateTime": "1964-06-28T04:15:52+06:00",
+      "issued": "1964-06-28T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -1546,8 +1546,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1964-08-22T21:17:40+06:00",
-          "end": "1964-08-22T21:32:40+06:00"
+          "start": "1964-08-22T04:15:52+06:00",
+          "end": "1964-08-22T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -1555,8 +1555,8 @@
         }
       } ],
       "period": {
-        "start": "1964-08-22T21:17:40+06:00",
-        "end": "1964-08-22T21:32:40+06:00"
+        "start": "1964-08-22T04:15:52+06:00",
+        "end": "1964-08-22T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1612,7 +1612,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-c6bd-bd3af4f02b37"
       },
-      "authoredOn": "1964-08-22T21:17:40+06:00",
+      "authoredOn": "1964-08-22T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -1659,8 +1659,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-c6bd-bd3af4f02b37"
       },
-      "effectiveDateTime": "1964-08-22T21:17:40+06:00",
-      "issued": "1964-08-22T21:17:40.602+06:00",
+      "effectiveDateTime": "1964-08-22T04:15:52+06:00",
+      "issued": "1964-08-22T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -1714,8 +1714,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1966-07-03T21:17:40+06:00",
-          "end": "1966-07-03T22:06:46+06:00"
+          "start": "1966-07-03T04:15:52+06:00",
+          "end": "1966-07-03T05:04:58+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
@@ -1723,8 +1723,8 @@
         }
       } ],
       "period": {
-        "start": "1966-07-03T21:17:40+06:00",
-        "end": "1966-07-03T22:06:46+06:00"
+        "start": "1966-07-03T04:15:52+06:00",
+        "end": "1966-07-03T05:04:58+06:00"
       },
       "location": [ {
         "location": {
@@ -1782,8 +1782,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "onsetDateTime": "1966-07-03T21:17:40+06:00",
-      "recordedDate": "1966-07-03T21:17:40+06:00"
+      "onsetDateTime": "1966-07-03T04:15:52+06:00",
+      "recordedDate": "1966-07-03T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -1830,9 +1830,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "onsetDateTime": "1966-07-03T21:17:40+06:00",
-      "abatementDateTime": "1968-07-07T21:17:40+06:00",
-      "recordedDate": "1966-07-03T21:17:40+06:00"
+      "onsetDateTime": "1966-07-03T04:15:52+06:00",
+      "abatementDateTime": "1968-07-07T04:15:52+06:00",
+      "recordedDate": "1966-07-03T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -1879,9 +1879,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "onsetDateTime": "1966-07-03T22:06:46+06:00",
-      "abatementDateTime": "1968-07-07T21:53:20+06:00",
-      "recordedDate": "1966-07-03T22:06:46+06:00"
+      "onsetDateTime": "1966-07-03T05:04:58+06:00",
+      "abatementDateTime": "1968-07-07T04:51:32+06:00",
+      "recordedDate": "1966-07-03T05:04:58+06:00"
     },
     "request": {
       "method": "POST",
@@ -1928,9 +1928,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "onsetDateTime": "1966-07-03T22:06:46+06:00",
-      "abatementDateTime": "1968-07-07T21:53:20+06:00",
-      "recordedDate": "1966-07-03T22:06:46+06:00"
+      "onsetDateTime": "1966-07-03T05:04:58+06:00",
+      "abatementDateTime": "1968-07-07T04:51:32+06:00",
+      "recordedDate": "1966-07-03T05:04:58+06:00"
     },
     "request": {
       "method": "POST",
@@ -1963,8 +1963,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 79.651,
         "unit": "%",
@@ -2006,8 +2006,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 164.3,
         "unit": "cm",
@@ -2046,8 +2046,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -2089,8 +2089,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 80.7,
         "unit": "kg",
@@ -2132,8 +2132,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 29.91,
         "unit": "kg/m2",
@@ -2175,8 +2175,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -2243,8 +2243,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 87,
         "unit": "/min",
@@ -2286,8 +2286,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 12,
         "unit": "/min",
@@ -2329,8 +2329,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -2374,8 +2374,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T22:06:46+06:00",
-      "issued": "1966-07-03T22:06:46.602+06:00",
+      "effectiveDateTime": "1966-07-03T05:04:58+06:00",
+      "issued": "1966-07-03T05:04:58.841+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -2758,8 +2758,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T22:39:18+06:00",
-      "issued": "1966-07-03T22:39:18.602+06:00",
+      "effectiveDateTime": "1966-07-03T05:37:30+06:00",
+      "issued": "1966-07-03T05:37:30.841+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -2795,8 +2795,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
       "performedPeriod": {
-        "start": "1966-07-03T21:17:40+06:00",
-        "end": "1966-07-03T21:32:40+06:00"
+        "start": "1966-07-03T04:15:52+06:00",
+        "end": "1966-07-03T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -2835,8 +2835,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
       "performedPeriod": {
-        "start": "1966-07-03T21:17:40+06:00",
-        "end": "1966-07-03T22:06:46+06:00"
+        "start": "1966-07-03T04:15:52+06:00",
+        "end": "1966-07-03T05:04:58+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -2871,8 +2871,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
       "performedPeriod": {
-        "start": "1966-07-03T22:06:46+06:00",
-        "end": "1966-07-03T22:17:44+06:00"
+        "start": "1966-07-03T05:04:58+06:00",
+        "end": "1966-07-03T05:15:56+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -2907,8 +2907,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
       "performedPeriod": {
-        "start": "1966-07-03T22:17:44+06:00",
-        "end": "1966-07-03T22:39:18+06:00"
+        "start": "1966-07-03T05:15:56+06:00",
+        "end": "1966-07-03T05:37:30+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -2943,8 +2943,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
       "performedPeriod": {
-        "start": "1966-07-03T22:39:18+06:00",
-        "end": "1966-07-03T22:44:18+06:00"
+        "start": "1966-07-03T05:37:30+06:00",
+        "end": "1966-07-03T05:42:30+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -2978,7 +2978,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "occurrenceDateTime": "1966-07-03T21:17:40+06:00",
+      "occurrenceDateTime": "1966-07-03T04:15:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -3009,8 +3009,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T22:39:18+06:00",
-      "issued": "1966-07-03T22:39:18.602+06:00",
+      "effectiveDateTime": "1966-07-03T05:37:30+06:00",
+      "issued": "1966-07-03T05:37:30.841+06:00",
       "result": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-d627-1b1caf2adaaa",
         "display": "Total score [DAST-10]"
@@ -3021,10 +3021,10 @@
       "url": "DiagnosticReport"
     }
   }, {
-    "fullUrl": "urn:uuid:91f998f2-ca0e-ee1e-5fc1-b63925307891",
+    "fullUrl": "urn:uuid:91f998f2-ca0e-ee1e-5fba-674243307891",
     "resource": {
       "resourceType": "CareTeam",
-      "id": "91f998f2-ca0e-ee1e-5fc1-b63925307891",
+      "id": "91f998f2-ca0e-ee1e-5fba-674243307891",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-careteam" ]
       },
@@ -3036,7 +3036,7 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
       "period": {
-        "start": "1966-07-03T21:17:40+06:00"
+        "start": "1966-07-03T04:15:52+06:00"
       },
       "participant": [ {
         "role": [ {
@@ -3129,10 +3129,10 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
       "period": {
-        "start": "1966-07-03T21:17:40+06:00"
+        "start": "1966-07-03T04:15:52+06:00"
       },
       "careTeam": [ {
-        "reference": "urn:uuid:91f998f2-ca0e-ee1e-5fc1-b63925307891"
+        "reference": "urn:uuid:91f998f2-ca0e-ee1e-5fba-674243307891"
       } ],
       "addresses": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9404-6ee297ad76ec"
@@ -3216,8 +3216,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e073-60127d71eea0"
       },
-      "effectiveDateTime": "1966-07-03T21:17:40+06:00",
-      "issued": "1966-07-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-03T04:15:52+06:00",
+      "issued": "1966-07-03T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -3271,8 +3271,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1966-07-17T21:17:40+06:00",
-          "end": "1966-07-17T21:45:45+06:00"
+          "start": "1966-07-17T04:15:52+06:00",
+          "end": "1966-07-17T04:43:57+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -3280,8 +3280,8 @@
         }
       } ],
       "period": {
-        "start": "1966-07-17T21:17:40+06:00",
-        "end": "1966-07-17T21:45:45+06:00"
+        "start": "1966-07-17T04:15:52+06:00",
+        "end": "1966-07-17T04:43:57+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -3329,8 +3329,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-4424-dd380feaf1e2"
       },
       "performedPeriod": {
-        "start": "1966-07-17T21:17:40+06:00",
-        "end": "1966-07-17T21:45:45+06:00"
+        "start": "1966-07-17T04:15:52+06:00",
+        "end": "1966-07-17T04:43:57+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -3378,8 +3378,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-4424-dd380feaf1e2"
       },
-      "effectiveDateTime": "1966-07-17T21:17:40+06:00",
-      "issued": "1966-07-17T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-07-17T04:15:52+06:00",
+      "issued": "1966-07-17T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -3433,8 +3433,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1966-08-12T21:17:40+06:00",
-          "end": "1966-08-12T21:32:40+06:00"
+          "start": "1966-08-12T04:15:52+06:00",
+          "end": "1966-08-12T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -3442,8 +3442,8 @@
         }
       } ],
       "period": {
-        "start": "1966-08-12T21:17:40+06:00",
-        "end": "1966-08-12T21:32:40+06:00"
+        "start": "1966-08-12T04:15:52+06:00",
+        "end": "1966-08-12T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -3497,8 +3497,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-ff92-da8c7149d88e"
       },
-      "effectiveDateTime": "1967-09-10T21:17:40+06:00",
-      "issued": "1967-09-10T21:17:40.602+06:00",
+      "effectiveDateTime": "1967-09-10T04:15:52+06:00",
+      "issued": "1967-09-10T04:15:52.841+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -3544,7 +3544,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-ff92-da8c7149d88e"
       },
-      "authoredOn": "1966-08-12T21:17:40+06:00",
+      "authoredOn": "1966-08-12T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -3591,8 +3591,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-ff92-da8c7149d88e"
       },
-      "effectiveDateTime": "1966-08-12T21:17:40+06:00",
-      "issued": "1966-08-12T21:17:40.602+06:00",
+      "effectiveDateTime": "1966-08-12T04:15:52+06:00",
+      "issued": "1966-08-12T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -3646,8 +3646,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1967-11-05T21:17:40+06:00",
-          "end": "1967-11-05T21:32:40+06:00"
+          "start": "1967-11-05T04:15:52+06:00",
+          "end": "1967-11-05T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -3655,8 +3655,8 @@
         }
       } ],
       "period": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -3721,9 +3721,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
-      "onsetDateTime": "1967-11-05T21:17:40+06:00",
-      "abatementDateTime": "1968-06-02T21:17:40+06:00",
-      "recordedDate": "1967-11-05T21:17:40+06:00"
+      "onsetDateTime": "1967-11-05T04:15:52+06:00",
+      "abatementDateTime": "1968-06-02T04:15:52+06:00",
+      "recordedDate": "1967-11-05T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -3753,8 +3753,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -3793,8 +3793,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -3833,8 +3833,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -3873,8 +3873,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -3913,8 +3913,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -3953,8 +3953,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -3993,8 +3993,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4033,8 +4033,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4073,8 +4073,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4113,8 +4113,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4153,8 +4153,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4193,8 +4193,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4233,8 +4233,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4273,8 +4273,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4313,8 +4313,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4353,8 +4353,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4393,8 +4393,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4433,8 +4433,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4473,8 +4473,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4513,8 +4513,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "performedPeriod": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1967-11-05T21:32:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1967-11-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4530,10 +4530,10 @@
       "url": "Procedure"
     }
   }, {
-    "fullUrl": "urn:uuid:f0aeb977-13b3-46f2-9f79-dda8620f76d1",
+    "fullUrl": "urn:uuid:f0aeb977-13b3-46f2-c09d-9da8620f75e7",
     "resource": {
       "resourceType": "CareTeam",
-      "id": "f0aeb977-13b3-46f2-9f79-dda8620f76d1",
+      "id": "f0aeb977-13b3-46f2-c09d-9da8620f75e7",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-careteam" ]
       },
@@ -4545,8 +4545,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "period": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1968-06-02T21:17:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1968-06-02T04:15:52+06:00"
       },
       "participant": [ {
         "role": [ {
@@ -4631,11 +4631,11 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
       "period": {
-        "start": "1967-11-05T21:17:40+06:00",
-        "end": "1968-06-02T21:17:40+06:00"
+        "start": "1967-11-05T04:15:52+06:00",
+        "end": "1968-06-02T04:15:52+06:00"
       },
       "careTeam": [ {
-        "reference": "urn:uuid:f0aeb977-13b3-46f2-9f79-dda8620f76d1"
+        "reference": "urn:uuid:f0aeb977-13b3-46f2-c09d-9da8620f75e7"
       } ],
       "activity": [ {
         "detail": {
@@ -4725,8 +4725,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-dc3c-7360a2de9895"
       },
-      "effectiveDateTime": "1967-11-05T21:17:40+06:00",
-      "issued": "1967-11-05T21:17:40.602+06:00",
+      "effectiveDateTime": "1967-11-05T04:15:52+06:00",
+      "issued": "1967-11-05T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -4780,8 +4780,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1967-12-03T21:17:40+06:00",
-          "end": "1967-12-03T21:32:40+06:00"
+          "start": "1967-12-03T04:15:52+06:00",
+          "end": "1967-12-03T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -4789,8 +4789,8 @@
         }
       } ],
       "period": {
-        "start": "1967-12-03T21:17:40+06:00",
-        "end": "1967-12-03T21:32:40+06:00"
+        "start": "1967-12-03T04:15:52+06:00",
+        "end": "1967-12-03T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -4838,8 +4838,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e000-f42146186673"
       },
       "performedPeriod": {
-        "start": "1967-12-03T21:17:40+06:00",
-        "end": "1967-12-03T21:32:40+06:00"
+        "start": "1967-12-03T04:15:52+06:00",
+        "end": "1967-12-03T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4878,8 +4878,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e000-f42146186673"
       },
       "performedPeriod": {
-        "start": "1967-12-03T21:17:40+06:00",
-        "end": "1967-12-03T21:32:40+06:00"
+        "start": "1967-12-03T04:15:52+06:00",
+        "end": "1967-12-03T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4918,8 +4918,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e000-f42146186673"
       },
       "performedPeriod": {
-        "start": "1967-12-03T21:17:40+06:00",
-        "end": "1967-12-03T21:32:40+06:00"
+        "start": "1967-12-03T04:15:52+06:00",
+        "end": "1967-12-03T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -4971,8 +4971,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e000-f42146186673"
       },
-      "effectiveDateTime": "1967-12-03T21:17:40+06:00",
-      "issued": "1967-12-03T21:17:40.602+06:00",
+      "effectiveDateTime": "1967-12-03T04:15:52+06:00",
+      "issued": "1967-12-03T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -5026,8 +5026,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1967-12-31T21:17:40+06:00",
-          "end": "1967-12-31T21:32:40+06:00"
+          "start": "1967-12-31T04:15:52+06:00",
+          "end": "1967-12-31T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -5035,8 +5035,8 @@
         }
       } ],
       "period": {
-        "start": "1967-12-31T21:17:40+06:00",
-        "end": "1967-12-31T21:32:40+06:00"
+        "start": "1967-12-31T04:15:52+06:00",
+        "end": "1967-12-31T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -5084,8 +5084,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-b4ee-d36a201069b4"
       },
       "performedPeriod": {
-        "start": "1967-12-31T21:17:40+06:00",
-        "end": "1967-12-31T21:32:40+06:00"
+        "start": "1967-12-31T04:15:52+06:00",
+        "end": "1967-12-31T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5124,8 +5124,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-b4ee-d36a201069b4"
       },
       "performedPeriod": {
-        "start": "1967-12-31T21:17:40+06:00",
-        "end": "1967-12-31T21:32:40+06:00"
+        "start": "1967-12-31T04:15:52+06:00",
+        "end": "1967-12-31T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5164,8 +5164,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-b4ee-d36a201069b4"
       },
       "performedPeriod": {
-        "start": "1967-12-31T21:17:40+06:00",
-        "end": "1967-12-31T21:32:40+06:00"
+        "start": "1967-12-31T04:15:52+06:00",
+        "end": "1967-12-31T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5204,8 +5204,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-b4ee-d36a201069b4"
       },
       "performedPeriod": {
-        "start": "1967-12-31T21:17:40+06:00",
-        "end": "1967-12-31T21:32:40+06:00"
+        "start": "1967-12-31T04:15:52+06:00",
+        "end": "1967-12-31T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5257,8 +5257,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-b4ee-d36a201069b4"
       },
-      "effectiveDateTime": "1967-12-31T21:17:40+06:00",
-      "issued": "1967-12-31T21:17:40.602+06:00",
+      "effectiveDateTime": "1967-12-31T04:15:52+06:00",
+      "issued": "1967-12-31T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -5312,8 +5312,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1968-01-28T21:17:40+06:00",
-          "end": "1968-01-28T21:32:40+06:00"
+          "start": "1968-01-28T04:15:52+06:00",
+          "end": "1968-01-28T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -5321,8 +5321,8 @@
         }
       } ],
       "period": {
-        "start": "1968-01-28T21:17:40+06:00",
-        "end": "1968-01-28T21:32:40+06:00"
+        "start": "1968-01-28T04:15:52+06:00",
+        "end": "1968-01-28T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -5370,8 +5370,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-25ae-ca8f364e1edb"
       },
       "performedPeriod": {
-        "start": "1968-01-28T21:17:40+06:00",
-        "end": "1968-01-28T21:32:40+06:00"
+        "start": "1968-01-28T04:15:52+06:00",
+        "end": "1968-01-28T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5410,8 +5410,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-25ae-ca8f364e1edb"
       },
       "performedPeriod": {
-        "start": "1968-01-28T21:17:40+06:00",
-        "end": "1968-01-28T21:32:40+06:00"
+        "start": "1968-01-28T04:15:52+06:00",
+        "end": "1968-01-28T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5463,8 +5463,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-25ae-ca8f364e1edb"
       },
-      "effectiveDateTime": "1968-01-28T21:17:40+06:00",
-      "issued": "1968-01-28T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-01-28T04:15:52+06:00",
+      "issued": "1968-01-28T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -5518,8 +5518,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1968-02-25T21:17:40+06:00",
-          "end": "1968-02-25T21:32:40+06:00"
+          "start": "1968-02-25T04:15:52+06:00",
+          "end": "1968-02-25T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -5527,8 +5527,8 @@
         }
       } ],
       "period": {
-        "start": "1968-02-25T21:17:40+06:00",
-        "end": "1968-02-25T21:32:40+06:00"
+        "start": "1968-02-25T04:15:52+06:00",
+        "end": "1968-02-25T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -5576,8 +5576,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-7dfb-34f11cf25756"
       },
       "performedPeriod": {
-        "start": "1968-02-25T21:17:40+06:00",
-        "end": "1968-02-25T21:32:40+06:00"
+        "start": "1968-02-25T04:15:52+06:00",
+        "end": "1968-02-25T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5616,8 +5616,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-7dfb-34f11cf25756"
       },
       "performedPeriod": {
-        "start": "1968-02-25T21:17:40+06:00",
-        "end": "1968-02-25T21:32:40+06:00"
+        "start": "1968-02-25T04:15:52+06:00",
+        "end": "1968-02-25T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5669,8 +5669,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-7dfb-34f11cf25756"
       },
-      "effectiveDateTime": "1968-02-25T21:17:40+06:00",
-      "issued": "1968-02-25T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-02-25T04:15:52+06:00",
+      "issued": "1968-02-25T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -5724,8 +5724,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1968-03-24T21:17:40+06:00",
-          "end": "1968-03-24T21:32:40+06:00"
+          "start": "1968-03-24T04:15:52+06:00",
+          "end": "1968-03-24T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -5733,8 +5733,8 @@
         }
       } ],
       "period": {
-        "start": "1968-03-24T21:17:40+06:00",
-        "end": "1968-03-24T21:32:40+06:00"
+        "start": "1968-03-24T04:15:52+06:00",
+        "end": "1968-03-24T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -5782,8 +5782,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9808-bfbe18a2915e"
       },
       "performedPeriod": {
-        "start": "1968-03-24T21:17:40+06:00",
-        "end": "1968-03-24T21:32:40+06:00"
+        "start": "1968-03-24T04:15:52+06:00",
+        "end": "1968-03-24T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5822,8 +5822,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9808-bfbe18a2915e"
       },
       "performedPeriod": {
-        "start": "1968-03-24T21:17:40+06:00",
-        "end": "1968-03-24T21:32:40+06:00"
+        "start": "1968-03-24T04:15:52+06:00",
+        "end": "1968-03-24T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5862,8 +5862,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9808-bfbe18a2915e"
       },
       "performedPeriod": {
-        "start": "1968-03-24T21:17:40+06:00",
-        "end": "1968-03-24T21:32:40+06:00"
+        "start": "1968-03-24T04:15:52+06:00",
+        "end": "1968-03-24T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5902,8 +5902,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9808-bfbe18a2915e"
       },
       "performedPeriod": {
-        "start": "1968-03-24T21:17:40+06:00",
-        "end": "1968-03-24T21:32:40+06:00"
+        "start": "1968-03-24T04:15:52+06:00",
+        "end": "1968-03-24T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5942,8 +5942,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9808-bfbe18a2915e"
       },
       "performedPeriod": {
-        "start": "1968-03-24T21:17:40+06:00",
-        "end": "1968-03-24T21:32:40+06:00"
+        "start": "1968-03-24T04:15:52+06:00",
+        "end": "1968-03-24T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -5995,8 +5995,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9808-bfbe18a2915e"
       },
-      "effectiveDateTime": "1968-03-24T21:17:40+06:00",
-      "issued": "1968-03-24T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-03-24T04:15:52+06:00",
+      "issued": "1968-03-24T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -6050,8 +6050,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1968-04-21T21:17:40+06:00",
-          "end": "1968-04-21T21:32:40+06:00"
+          "start": "1968-04-21T04:15:52+06:00",
+          "end": "1968-04-21T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -6059,8 +6059,8 @@
         }
       } ],
       "period": {
-        "start": "1968-04-21T21:17:40+06:00",
-        "end": "1968-04-21T21:32:40+06:00"
+        "start": "1968-04-21T04:15:52+06:00",
+        "end": "1968-04-21T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -6108,8 +6108,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-1ecc-78d25a014345"
       },
       "performedPeriod": {
-        "start": "1968-04-21T21:17:40+06:00",
-        "end": "1968-04-21T21:32:40+06:00"
+        "start": "1968-04-21T04:15:52+06:00",
+        "end": "1968-04-21T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -6148,8 +6148,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-1ecc-78d25a014345"
       },
       "performedPeriod": {
-        "start": "1968-04-21T21:17:40+06:00",
-        "end": "1968-04-21T21:32:40+06:00"
+        "start": "1968-04-21T04:15:52+06:00",
+        "end": "1968-04-21T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -6201,8 +6201,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-1ecc-78d25a014345"
       },
-      "effectiveDateTime": "1968-04-21T21:17:40+06:00",
-      "issued": "1968-04-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-04-21T04:15:52+06:00",
+      "issued": "1968-04-21T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -6256,8 +6256,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1968-05-19T21:17:40+06:00",
-          "end": "1968-05-19T21:32:40+06:00"
+          "start": "1968-05-19T04:15:52+06:00",
+          "end": "1968-05-19T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -6265,8 +6265,8 @@
         }
       } ],
       "period": {
-        "start": "1968-05-19T21:17:40+06:00",
-        "end": "1968-05-19T21:32:40+06:00"
+        "start": "1968-05-19T04:15:52+06:00",
+        "end": "1968-05-19T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -6314,8 +6314,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-987d-bc814913a6af"
       },
       "performedPeriod": {
-        "start": "1968-05-19T21:17:40+06:00",
-        "end": "1968-05-19T21:32:40+06:00"
+        "start": "1968-05-19T04:15:52+06:00",
+        "end": "1968-05-19T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -6354,8 +6354,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-987d-bc814913a6af"
       },
       "performedPeriod": {
-        "start": "1968-05-19T21:17:40+06:00",
-        "end": "1968-05-19T21:32:40+06:00"
+        "start": "1968-05-19T04:15:52+06:00",
+        "end": "1968-05-19T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -6394,8 +6394,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-987d-bc814913a6af"
       },
       "performedPeriod": {
-        "start": "1968-05-19T21:17:40+06:00",
-        "end": "1968-05-19T21:32:40+06:00"
+        "start": "1968-05-19T04:15:52+06:00",
+        "end": "1968-05-19T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -6447,8 +6447,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-987d-bc814913a6af"
       },
-      "effectiveDateTime": "1968-05-19T21:17:40+06:00",
-      "issued": "1968-05-19T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-05-19T04:15:52+06:00",
+      "issued": "1968-05-19T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -6502,8 +6502,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1968-06-02T21:17:40+06:00",
-          "end": "1968-06-02T22:17:40+06:00"
+          "start": "1968-06-02T04:15:52+06:00",
+          "end": "1968-06-02T05:15:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999895995",
@@ -6511,8 +6511,8 @@
         }
       } ],
       "period": {
-        "start": "1968-06-02T21:17:40+06:00",
-        "end": "1968-06-02T22:17:40+06:00"
+        "start": "1968-06-02T04:15:52+06:00",
+        "end": "1968-06-02T05:15:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -6560,8 +6560,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-7e10-e8d1d5349f9c"
       },
       "performedPeriod": {
-        "start": "1968-06-02T21:17:40+06:00",
-        "end": "1968-06-02T21:32:40+06:00"
+        "start": "1968-06-02T04:15:52+06:00",
+        "end": "1968-06-02T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6534be1e-c53e-3b0f-b174-feaa0ab4aae0",
@@ -6613,8 +6613,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-7e10-e8d1d5349f9c"
       },
-      "effectiveDateTime": "1968-06-02T21:17:40+06:00",
-      "issued": "1968-06-02T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-06-02T04:15:52+06:00",
+      "issued": "1968-06-02T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999895995",
         "display": "Dr. Majorie11 Bergstrom287"
@@ -6668,8 +6668,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1968-07-07T21:17:40+06:00",
-          "end": "1968-07-07T21:53:20+06:00"
+          "start": "1968-07-07T04:15:52+06:00",
+          "end": "1968-07-07T04:51:32+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
@@ -6677,8 +6677,8 @@
         }
       } ],
       "period": {
-        "start": "1968-07-07T21:17:40+06:00",
-        "end": "1968-07-07T21:53:20+06:00"
+        "start": "1968-07-07T04:15:52+06:00",
+        "end": "1968-07-07T04:51:32+06:00"
       },
       "location": [ {
         "location": {
@@ -6736,8 +6736,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "onsetDateTime": "1968-07-07T21:17:40+06:00",
-      "recordedDate": "1968-07-07T21:17:40+06:00"
+      "onsetDateTime": "1968-07-07T04:15:52+06:00",
+      "recordedDate": "1968-07-07T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -6784,8 +6784,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "onsetDateTime": "1968-07-07T21:17:40+06:00",
-      "recordedDate": "1968-07-07T21:17:40+06:00"
+      "onsetDateTime": "1968-07-07T04:15:52+06:00",
+      "recordedDate": "1968-07-07T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -6832,9 +6832,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "onsetDateTime": "1968-07-07T21:53:20+06:00",
-      "abatementDateTime": "1969-07-13T21:50:09+06:00",
-      "recordedDate": "1968-07-07T21:53:20+06:00"
+      "onsetDateTime": "1968-07-07T04:51:32+06:00",
+      "abatementDateTime": "1969-07-13T04:48:21+06:00",
+      "recordedDate": "1968-07-07T04:51:32+06:00"
     },
     "request": {
       "method": "POST",
@@ -6867,8 +6867,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 71.384,
         "unit": "%",
@@ -6910,8 +6910,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 6.27,
         "unit": "%",
@@ -6953,8 +6953,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 164.3,
         "unit": "cm",
@@ -6993,8 +6993,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -7036,8 +7036,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 82.4,
         "unit": "kg",
@@ -7079,8 +7079,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 30.52,
         "unit": "kg/m2",
@@ -7122,8 +7122,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -7190,8 +7190,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 67,
         "unit": "/min",
@@ -7233,8 +7233,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 15,
         "unit": "/min",
@@ -7276,8 +7276,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 83.67,
         "unit": "mg/dL",
@@ -7319,8 +7319,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 15.3,
         "unit": "mg/dL",
@@ -7362,8 +7362,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 0.91,
         "unit": "mg/dL",
@@ -7405,8 +7405,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 9.63,
         "unit": "mg/dL",
@@ -7448,8 +7448,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 141.3,
         "unit": "mmol/L",
@@ -7491,8 +7491,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 4.98,
         "unit": "mmol/L",
@@ -7534,8 +7534,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 108.18,
         "unit": "mmol/L",
@@ -7577,8 +7577,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 25.23,
         "unit": "mmol/L",
@@ -7620,8 +7620,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 151.25,
         "unit": "mg/dL",
@@ -7663,8 +7663,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 133.66,
         "unit": "mg/dL",
@@ -7706,8 +7706,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 81.65,
         "unit": "mg/dL",
@@ -7749,8 +7749,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 42.87,
         "unit": "mg/dL",
@@ -7792,8 +7792,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 4.8499,
         "unit": "10*3/uL",
@@ -7835,8 +7835,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 3.9388,
         "unit": "10*6/uL",
@@ -7878,8 +7878,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 12.309,
         "unit": "g/dL",
@@ -7921,8 +7921,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 47.373,
         "unit": "%",
@@ -7964,8 +7964,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 92.287,
         "unit": "fL",
@@ -8007,8 +8007,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 32,
         "unit": "pg",
@@ -8050,8 +8050,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 33.9,
         "unit": "g/dL",
@@ -8093,8 +8093,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 45.433,
         "unit": "fL",
@@ -8136,8 +8136,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 204.61,
         "unit": "10*3/uL",
@@ -8179,8 +8179,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 203.44,
         "unit": "fL",
@@ -8222,8 +8222,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 9.7877,
         "unit": "fL",
@@ -8265,8 +8265,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -8310,8 +8310,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:53:20+06:00",
-      "issued": "1968-07-07T21:53:20.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:51:32+06:00",
+      "issued": "1968-07-07T04:51:32.841+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -8694,8 +8694,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T22:21:32+06:00",
-      "issued": "1968-07-07T22:21:32.602+06:00",
+      "effectiveDateTime": "1968-07-07T05:19:44+06:00",
+      "issued": "1968-07-07T05:19:44.841+06:00",
       "valueQuantity": {
         "value": 2,
         "unit": "{score}",
@@ -8731,8 +8731,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
       "performedPeriod": {
-        "start": "1968-07-07T21:17:40+06:00",
-        "end": "1968-07-07T21:32:40+06:00"
+        "start": "1968-07-07T04:15:52+06:00",
+        "end": "1968-07-07T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -8771,8 +8771,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
       "performedPeriod": {
-        "start": "1968-07-07T21:17:40+06:00",
-        "end": "1968-07-07T21:32:40+06:00"
+        "start": "1968-07-07T04:15:52+06:00",
+        "end": "1968-07-07T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -8807,8 +8807,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
       "performedPeriod": {
-        "start": "1968-07-07T21:17:40+06:00",
-        "end": "1968-07-07T21:53:20+06:00"
+        "start": "1968-07-07T04:15:52+06:00",
+        "end": "1968-07-07T04:51:32+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -8843,8 +8843,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
       "performedPeriod": {
-        "start": "1968-07-07T21:53:20+06:00",
-        "end": "1968-07-07T22:21:32+06:00"
+        "start": "1968-07-07T04:51:32+06:00",
+        "end": "1968-07-07T05:19:44+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -8869,8 +8869,8 @@
       } ],
       "status": "active",
       "distinctIdentifier": "88114749194430",
-      "manufactureDate": "1968-06-16T21:17:40+06:00",
-      "expirationDate": "1993-07-01T21:17:40+06:00",
+      "manufactureDate": "1968-06-16T04:15:52+06:00",
+      "expirationDate": "1993-07-01T04:15:52+06:00",
       "lotNumber": "715284126",
       "serialNumber": "4307173",
       "deviceName": [ {
@@ -8907,8 +8907,8 @@
       } ],
       "status": "active",
       "distinctIdentifier": "76799092307276",
-      "manufactureDate": "1968-06-16T21:17:40+06:00",
-      "expirationDate": "1993-07-01T21:17:40+06:00",
+      "manufactureDate": "1968-06-16T04:15:52+06:00",
+      "expirationDate": "1993-07-01T04:15:52+06:00",
       "lotNumber": "820626966514",
       "serialNumber": "1768919934134195095",
       "deviceName": [ {
@@ -8960,7 +8960,7 @@
           "text": "Blood glucose testing strips (physical object)"
         }
       },
-      "occurrenceDateTime": "1968-07-07T21:17:40+06:00"
+      "occurrenceDateTime": "1968-07-07T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -8998,7 +8998,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "authoredOn": "1968-07-07T21:17:40+06:00",
+      "authoredOn": "1968-07-07T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -9044,7 +9044,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "authoredOn": "1968-07-07T21:17:40+06:00",
+      "authoredOn": "1968-07-07T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -9095,7 +9095,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "authoredOn": "1968-07-07T21:17:40+06:00",
+      "authoredOn": "1968-07-07T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -9146,7 +9146,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "authoredOn": "1968-07-07T21:17:40+06:00",
+      "authoredOn": "1968-07-07T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -9183,7 +9183,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "occurrenceDateTime": "1968-07-07T21:17:40+06:00",
+      "occurrenceDateTime": "1968-07-07T04:15:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -9224,8 +9224,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|a4b91172-69e7-3895-bd89-b9a0868de5c2",
         "display": "DARTMOUTH PRIMARY MEDICINE, LLC"
@@ -9290,8 +9290,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|a4b91172-69e7-3895-bd89-b9a0868de5c2",
         "display": "DARTMOUTH PRIMARY MEDICINE, LLC"
@@ -9344,8 +9344,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|a4b91172-69e7-3895-bd89-b9a0868de5c2",
         "display": "DARTMOUTH PRIMARY MEDICINE, LLC"
@@ -9409,8 +9409,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T22:21:32+06:00",
-      "issued": "1968-07-07T22:21:32.602+06:00",
+      "effectiveDateTime": "1968-07-07T05:19:44+06:00",
+      "issued": "1968-07-07T05:19:44.841+06:00",
       "result": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-d3ad-b38b7cb16d8b",
         "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
@@ -9421,10 +9421,10 @@
       "url": "DiagnosticReport"
     }
   }, {
-    "fullUrl": "urn:uuid:d2cf390a-a8b6-7c96-303a-853c73daade5",
+    "fullUrl": "urn:uuid:d2cf390a-a8b6-7c96-3039-9b5d979aade5",
     "resource": {
       "resourceType": "CareTeam",
-      "id": "d2cf390a-a8b6-7c96-303a-853c73daade5",
+      "id": "d2cf390a-a8b6-7c96-3039-9b5d979aade5",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-careteam" ]
       },
@@ -9436,7 +9436,7 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
       "period": {
-        "start": "1968-07-07T21:17:40+06:00"
+        "start": "1968-07-07T04:15:52+06:00"
       },
       "participant": [ {
         "role": [ {
@@ -9529,10 +9529,10 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
       "period": {
-        "start": "1968-07-07T21:17:40+06:00"
+        "start": "1968-07-07T04:15:52+06:00"
       },
       "careTeam": [ {
-        "reference": "urn:uuid:d2cf390a-a8b6-7c96-303a-853c73daade5"
+        "reference": "urn:uuid:d2cf390a-a8b6-7c96-3039-9b5d979aade5"
       } ],
       "addresses": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-4102-fbd63a305d30"
@@ -9616,8 +9616,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8aca-eca87947fe66"
       },
-      "effectiveDateTime": "1968-07-07T21:17:40+06:00",
-      "issued": "1968-07-07T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-07T04:15:52+06:00",
+      "issued": "1968-07-07T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -9671,8 +9671,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1968-07-14T21:17:40+06:00",
-          "end": "1968-07-14T22:32:31+06:00"
+          "start": "1968-07-14T04:15:52+06:00",
+          "end": "1968-07-14T05:30:43+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -9680,8 +9680,8 @@
         }
       } ],
       "period": {
-        "start": "1968-07-14T21:17:40+06:00",
-        "end": "1968-07-14T22:32:31+06:00"
+        "start": "1968-07-14T04:15:52+06:00",
+        "end": "1968-07-14T05:30:43+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -9735,8 +9735,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 8.8208,
         "unit": "g/dL",
@@ -9778,8 +9778,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 29.864,
         "unit": "%",
@@ -9821,8 +9821,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 6.3476,
         "unit": "10*3/uL",
@@ -9864,8 +9864,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 5.3971,
         "unit": "10*6/uL",
@@ -9907,8 +9907,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 85.643,
         "unit": "fL",
@@ -9950,8 +9950,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 29.159,
         "unit": "pg",
@@ -9993,8 +9993,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 34.984,
         "unit": "g/dL",
@@ -10036,8 +10036,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 39.645,
         "unit": "fL",
@@ -10079,8 +10079,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 319.49,
         "unit": "10*3/uL",
@@ -10122,8 +10122,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 488.56,
         "unit": "fL",
@@ -10165,8 +10165,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 11.409,
         "unit": "fL",
@@ -10202,8 +10202,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
       "performedPeriod": {
-        "start": "1968-07-14T21:17:40+06:00",
-        "end": "1968-07-14T21:47:40+06:00"
+        "start": "1968-07-14T04:15:52+06:00",
+        "end": "1968-07-14T04:45:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -10238,8 +10238,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
       "performedPeriod": {
-        "start": "1968-07-14T21:47:40+06:00",
-        "end": "1968-07-14T22:06:36+06:00"
+        "start": "1968-07-14T04:45:52+06:00",
+        "end": "1968-07-14T05:04:48+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -10274,8 +10274,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
       "performedPeriod": {
-        "start": "1968-07-14T22:06:36+06:00",
-        "end": "1968-07-14T22:19:40+06:00"
+        "start": "1968-07-14T05:04:48+06:00",
+        "end": "1968-07-14T05:17:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -10310,8 +10310,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
       "performedPeriod": {
-        "start": "1968-07-14T22:19:40+06:00",
-        "end": "1968-07-14T22:32:31+06:00"
+        "start": "1968-07-14T05:17:52+06:00",
+        "end": "1968-07-14T05:30:43+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -10352,8 +10352,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|aade280a-3b90-3e48-9648-91109a964a63",
         "display": "AP MEDICAL LLC"
@@ -10434,8 +10434,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-8931-938583a85db8"
       },
-      "effectiveDateTime": "1968-07-14T21:17:40+06:00",
-      "issued": "1968-07-14T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-14T04:15:52+06:00",
+      "issued": "1968-07-14T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -10489,8 +10489,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1968-07-21T21:17:40+06:00",
-          "end": "1968-07-21T21:32:40+06:00"
+          "start": "1968-07-21T04:15:52+06:00",
+          "end": "1968-07-21T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -10498,8 +10498,8 @@
         }
       } ],
       "period": {
-        "start": "1968-07-21T21:17:40+06:00",
-        "end": "1968-07-21T21:32:40+06:00"
+        "start": "1968-07-21T04:15:52+06:00",
+        "end": "1968-07-21T04:30:52+06:00"
       },
       "location": [ {
         "location": {
@@ -10540,8 +10540,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-c643-19bbf3d17704"
       },
       "performedPeriod": {
-        "start": "1968-07-21T21:17:40+06:00",
-        "end": "1968-07-21T21:32:40+06:00"
+        "start": "1968-07-21T04:15:52+06:00",
+        "end": "1968-07-21T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -10576,8 +10576,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-c643-19bbf3d17704"
       },
       "performedPeriod": {
-        "start": "1968-07-21T21:17:40+06:00",
-        "end": "1968-07-21T21:32:40+06:00"
+        "start": "1968-07-21T04:15:52+06:00",
+        "end": "1968-07-21T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -10625,8 +10625,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-c643-19bbf3d17704"
       },
-      "effectiveDateTime": "1968-07-21T21:17:40+06:00",
-      "issued": "1968-07-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1968-07-21T04:15:52+06:00",
+      "issued": "1968-07-21T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -10680,8 +10680,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1969-07-13T21:17:40+06:00",
-          "end": "1969-07-13T21:50:09+06:00"
+          "start": "1969-07-13T04:15:52+06:00",
+          "end": "1969-07-13T04:48:21+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
@@ -10689,8 +10689,8 @@
         }
       } ],
       "period": {
-        "start": "1969-07-13T21:17:40+06:00",
-        "end": "1969-07-13T21:50:09+06:00"
+        "start": "1969-07-13T04:15:52+06:00",
+        "end": "1969-07-13T04:48:21+06:00"
       },
       "location": [ {
         "location": {
@@ -10748,9 +10748,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "onsetDateTime": "1969-07-13T21:17:40+06:00",
-      "abatementDateTime": "1969-07-13T21:17:40+06:00",
-      "recordedDate": "1969-07-13T21:17:40+06:00"
+      "onsetDateTime": "1969-07-13T04:15:52+06:00",
+      "abatementDateTime": "1969-07-13T04:15:52+06:00",
+      "recordedDate": "1969-07-13T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -10797,8 +10797,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "onsetDateTime": "1969-07-13T21:50:09+06:00",
-      "recordedDate": "1969-07-13T21:50:09+06:00"
+      "onsetDateTime": "1969-07-13T04:48:21+06:00",
+      "recordedDate": "1969-07-13T04:48:21+06:00"
     },
     "request": {
       "method": "POST",
@@ -10831,8 +10831,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 49.784,
         "unit": "%",
@@ -10874,8 +10874,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 5.93,
         "unit": "%",
@@ -10917,8 +10917,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 164.3,
         "unit": "cm",
@@ -10957,8 +10957,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 2,
         "unit": "{score}",
@@ -11000,8 +11000,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 82.4,
         "unit": "kg",
@@ -11043,8 +11043,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 30.52,
         "unit": "kg/m2",
@@ -11086,8 +11086,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -11154,8 +11154,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 92,
         "unit": "/min",
@@ -11197,8 +11197,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 15,
         "unit": "/min",
@@ -11240,8 +11240,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 80.63,
         "unit": "mg/dL",
@@ -11283,8 +11283,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 15.83,
         "unit": "mg/dL",
@@ -11326,8 +11326,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 1.55,
         "unit": "mg/dL",
@@ -11369,8 +11369,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 10.1,
         "unit": "mg/dL",
@@ -11412,8 +11412,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 140.38,
         "unit": "mmol/L",
@@ -11455,8 +11455,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 4.48,
         "unit": "mmol/L",
@@ -11498,8 +11498,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 109.14,
         "unit": "mmol/L",
@@ -11541,8 +11541,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 23.28,
         "unit": "mmol/L",
@@ -11584,8 +11584,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -11629,8 +11629,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:50:09+06:00",
-      "issued": "1969-07-13T21:50:09.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:48:21+06:00",
+      "issued": "1969-07-13T04:48:21.841+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -12013,8 +12013,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T22:17:23+06:00",
-      "issued": "1969-07-13T22:17:23.602+06:00",
+      "effectiveDateTime": "1969-07-13T05:15:35+06:00",
+      "issued": "1969-07-13T05:15:35.841+06:00",
       "valueQuantity": {
         "value": 0,
         "unit": "{score}",
@@ -12056,8 +12056,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T22:57:10+06:00",
-      "issued": "1969-07-13T22:57:10.602+06:00",
+      "effectiveDateTime": "1969-07-13T05:55:22+06:00",
+      "issued": "1969-07-13T05:55:22.841+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -12099,8 +12099,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T23:35:51+06:00",
-      "issued": "1969-07-13T23:35:51.602+06:00",
+      "effectiveDateTime": "1969-07-13T06:34:03+06:00",
+      "issued": "1969-07-13T06:34:03.841+06:00",
       "valueQuantity": {
         "value": 0,
         "unit": "{score}",
@@ -12136,8 +12136,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
       "performedPeriod": {
-        "start": "1969-07-13T21:17:40+06:00",
-        "end": "1969-07-13T21:32:40+06:00"
+        "start": "1969-07-13T04:15:52+06:00",
+        "end": "1969-07-13T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12176,8 +12176,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
       "performedPeriod": {
-        "start": "1969-07-13T21:17:40+06:00",
-        "end": "1969-07-13T21:32:40+06:00"
+        "start": "1969-07-13T04:15:52+06:00",
+        "end": "1969-07-13T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12212,8 +12212,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
       "performedPeriod": {
-        "start": "1969-07-13T21:17:40+06:00",
-        "end": "1969-07-13T21:50:09+06:00"
+        "start": "1969-07-13T04:15:52+06:00",
+        "end": "1969-07-13T04:48:21+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12248,8 +12248,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
       "performedPeriod": {
-        "start": "1969-07-13T21:50:09+06:00",
-        "end": "1969-07-13T22:17:23+06:00"
+        "start": "1969-07-13T04:48:21+06:00",
+        "end": "1969-07-13T05:15:35+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12284,8 +12284,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
       "performedPeriod": {
-        "start": "1969-07-13T22:17:23+06:00",
-        "end": "1969-07-13T22:29:04+06:00"
+        "start": "1969-07-13T05:15:35+06:00",
+        "end": "1969-07-13T05:27:16+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12320,8 +12320,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
       "performedPeriod": {
-        "start": "1969-07-13T22:29:04+06:00",
-        "end": "1969-07-13T22:57:10+06:00"
+        "start": "1969-07-13T05:27:16+06:00",
+        "end": "1969-07-13T05:55:22+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12356,8 +12356,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
       "performedPeriod": {
-        "start": "1969-07-13T22:57:10+06:00",
-        "end": "1969-07-13T23:07:54+06:00"
+        "start": "1969-07-13T05:55:22+06:00",
+        "end": "1969-07-13T06:06:06+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12392,8 +12392,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
       "performedPeriod": {
-        "start": "1969-07-13T23:07:54+06:00",
-        "end": "1969-07-13T23:35:51+06:00"
+        "start": "1969-07-13T06:06:06+06:00",
+        "end": "1969-07-13T06:34:03+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12428,8 +12428,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
       "performedPeriod": {
-        "start": "1969-07-13T23:35:51+06:00",
-        "end": "1969-07-13T23:40:51+06:00"
+        "start": "1969-07-13T06:34:03+06:00",
+        "end": "1969-07-13T06:39:03+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12469,7 +12469,7 @@
           "text": "Blood glucose testing strips (physical object)"
         }
       },
-      "occurrenceDateTime": "1969-07-13T21:17:40+06:00"
+      "occurrenceDateTime": "1969-07-13T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -12507,7 +12507,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "authoredOn": "1969-07-13T21:17:40+06:00",
+      "authoredOn": "1969-07-13T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -12558,7 +12558,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "authoredOn": "1969-07-13T21:17:40+06:00",
+      "authoredOn": "1969-07-13T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -12595,7 +12595,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "occurrenceDateTime": "1969-07-13T21:17:40+06:00",
+      "occurrenceDateTime": "1969-07-13T04:15:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|3b7b36e7-479b-33c5-91c9-bfc6c54d04fe",
@@ -12636,8 +12636,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|a4b91172-69e7-3895-bd89-b9a0868de5c2",
         "display": "DARTMOUTH PRIMARY MEDICINE, LLC"
@@ -12692,8 +12692,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T22:17:23+06:00",
-      "issued": "1969-07-13T22:17:23.602+06:00",
+      "effectiveDateTime": "1969-07-13T05:15:35+06:00",
+      "issued": "1969-07-13T05:15:35.841+06:00",
       "result": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-d821-b178a3a413e5",
         "display": "Total score [HARK]"
@@ -12723,8 +12723,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T22:57:10+06:00",
-      "issued": "1969-07-13T22:57:10.602+06:00",
+      "effectiveDateTime": "1969-07-13T05:55:22+06:00",
+      "issued": "1969-07-13T05:55:22.841+06:00",
       "result": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-fea0-2af21b107f60",
         "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
@@ -12754,8 +12754,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T23:35:51+06:00",
-      "issued": "1969-07-13T23:35:51.602+06:00",
+      "effectiveDateTime": "1969-07-13T06:34:03+06:00",
+      "issued": "1969-07-13T06:34:03.841+06:00",
       "result": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-f4fb-f5f5b8644791",
         "display": "Total score [DAST-10]"
@@ -12802,8 +12802,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f1c-5ad1748f48c9"
       },
-      "effectiveDateTime": "1969-07-13T21:17:40+06:00",
-      "issued": "1969-07-13T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-13T04:15:52+06:00",
+      "issued": "1969-07-13T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -12857,8 +12857,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1969-07-27T21:17:40+06:00",
-          "end": "1969-07-27T21:32:40+06:00"
+          "start": "1969-07-27T04:15:52+06:00",
+          "end": "1969-07-27T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -12866,8 +12866,8 @@
         }
       } ],
       "period": {
-        "start": "1969-07-27T21:17:40+06:00",
-        "end": "1969-07-27T21:32:40+06:00"
+        "start": "1969-07-27T04:15:52+06:00",
+        "end": "1969-07-27T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -12923,7 +12923,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e59d-97e2f415cdf5"
       },
-      "authoredOn": "1969-07-27T21:17:40+06:00",
+      "authoredOn": "1969-07-27T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -12970,8 +12970,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-e59d-97e2f415cdf5"
       },
-      "effectiveDateTime": "1969-07-27T21:17:40+06:00",
-      "issued": "1969-07-27T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-27T04:15:52+06:00",
+      "issued": "1969-07-27T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -13025,8 +13025,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1969-07-27T21:17:40+06:00",
-          "end": "1969-07-27T22:20:55+06:00"
+          "start": "1969-07-27T04:15:52+06:00",
+          "end": "1969-07-27T05:19:07+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -13034,8 +13034,8 @@
         }
       } ],
       "period": {
-        "start": "1969-07-27T21:17:40+06:00",
-        "end": "1969-07-27T22:20:55+06:00"
+        "start": "1969-07-27T04:15:52+06:00",
+        "end": "1969-07-27T05:19:07+06:00"
       },
       "location": [ {
         "location": {
@@ -13076,8 +13076,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0ed2-a852e3d05029"
       },
       "performedPeriod": {
-        "start": "1969-07-27T21:17:40+06:00",
-        "end": "1969-07-27T22:03:21+06:00"
+        "start": "1969-07-27T04:15:52+06:00",
+        "end": "1969-07-27T05:01:33+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -13112,8 +13112,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0ed2-a852e3d05029"
       },
       "performedPeriod": {
-        "start": "1969-07-27T22:03:21+06:00",
-        "end": "1969-07-27T22:20:55+06:00"
+        "start": "1969-07-27T05:01:33+06:00",
+        "end": "1969-07-27T05:19:07+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -13161,8 +13161,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0ed2-a852e3d05029"
       },
-      "effectiveDateTime": "1969-07-27T21:17:40+06:00",
-      "issued": "1969-07-27T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-07-27T04:15:52+06:00",
+      "issued": "1969-07-27T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -13216,8 +13216,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1969-12-21T21:17:40+06:00",
-          "end": "1969-12-21T22:13:11+06:00"
+          "start": "1969-12-21T04:15:52+06:00",
+          "end": "1969-12-21T05:11:23+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999938191",
@@ -13225,8 +13225,8 @@
         }
       } ],
       "period": {
-        "start": "1969-12-21T21:17:40+06:00",
-        "end": "1969-12-21T22:13:11+06:00"
+        "start": "1969-12-21T04:15:52+06:00",
+        "end": "1969-12-21T05:11:23+06:00"
       },
       "location": [ {
         "location": {
@@ -13284,9 +13284,9 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "onsetDateTime": "1969-12-21T21:17:40+06:00",
-      "abatementDateTime": "1969-12-21T21:17:40+06:00",
-      "recordedDate": "1969-12-21T21:17:40+06:00"
+      "onsetDateTime": "1969-12-21T04:15:52+06:00",
+      "abatementDateTime": "1969-12-21T04:15:52+06:00",
+      "recordedDate": "1969-12-21T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -13319,8 +13319,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 37.498,
         "unit": "%",
@@ -13362,8 +13362,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 6.26,
         "unit": "%",
@@ -13405,8 +13405,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 164.3,
         "unit": "cm",
@@ -13445,8 +13445,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 4,
         "unit": "{score}",
@@ -13488,8 +13488,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 82.4,
         "unit": "kg",
@@ -13531,8 +13531,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 30.52,
         "unit": "kg/m2",
@@ -13574,8 +13574,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -13642,8 +13642,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 72,
         "unit": "/min",
@@ -13685,8 +13685,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 13,
         "unit": "/min",
@@ -13728,8 +13728,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 99.53,
         "unit": "mg/dL",
@@ -13771,8 +13771,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 11.29,
         "unit": "mg/dL",
@@ -13814,8 +13814,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 0.9,
         "unit": "mg/dL",
@@ -13857,8 +13857,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 8.52,
         "unit": "mg/dL",
@@ -13900,8 +13900,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 141.19,
         "unit": "mmol/L",
@@ -13943,8 +13943,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 4.76,
         "unit": "mmol/L",
@@ -13986,8 +13986,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 103.15,
         "unit": "mmol/L",
@@ -14029,8 +14029,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 22.6,
         "unit": "mmol/L",
@@ -14072,8 +14072,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -14117,8 +14117,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T22:13:11+06:00",
-      "issued": "1969-12-21T22:13:11.602+06:00",
+      "effectiveDateTime": "1969-12-21T05:11:23+06:00",
+      "issued": "1969-12-21T05:11:23.841+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -14501,8 +14501,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T22:52:07+06:00",
-      "issued": "1969-12-21T22:52:07.602+06:00",
+      "effectiveDateTime": "1969-12-21T05:50:19+06:00",
+      "issued": "1969-12-21T05:50:19.841+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -14544,8 +14544,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T23:28:31+06:00",
-      "issued": "1969-12-21T23:28:31.602+06:00",
+      "effectiveDateTime": "1969-12-21T06:26:43+06:00",
+      "issued": "1969-12-21T06:26:43.841+06:00",
       "valueQuantity": {
         "value": 0,
         "unit": "{score}",
@@ -14581,8 +14581,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
       "performedPeriod": {
-        "start": "1969-12-21T21:17:40+06:00",
-        "end": "1969-12-21T21:32:40+06:00"
+        "start": "1969-12-21T04:15:52+06:00",
+        "end": "1969-12-21T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|5c001c04-11e5-3efb-aa44-b7214d7b87f5",
@@ -14621,8 +14621,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
       "performedPeriod": {
-        "start": "1969-12-21T21:17:40+06:00",
-        "end": "1969-12-21T21:32:40+06:00"
+        "start": "1969-12-21T04:15:52+06:00",
+        "end": "1969-12-21T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|5c001c04-11e5-3efb-aa44-b7214d7b87f5",
@@ -14657,8 +14657,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
       "performedPeriod": {
-        "start": "1969-12-21T21:17:40+06:00",
-        "end": "1969-12-21T22:13:11+06:00"
+        "start": "1969-12-21T04:15:52+06:00",
+        "end": "1969-12-21T05:11:23+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|5c001c04-11e5-3efb-aa44-b7214d7b87f5",
@@ -14693,8 +14693,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
       "performedPeriod": {
-        "start": "1969-12-21T22:13:11+06:00",
-        "end": "1969-12-21T22:24:07+06:00"
+        "start": "1969-12-21T05:11:23+06:00",
+        "end": "1969-12-21T05:22:19+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|5c001c04-11e5-3efb-aa44-b7214d7b87f5",
@@ -14729,8 +14729,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
       "performedPeriod": {
-        "start": "1969-12-21T22:24:07+06:00",
-        "end": "1969-12-21T22:52:07+06:00"
+        "start": "1969-12-21T05:22:19+06:00",
+        "end": "1969-12-21T05:50:19+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|5c001c04-11e5-3efb-aa44-b7214d7b87f5",
@@ -14765,8 +14765,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
       "performedPeriod": {
-        "start": "1969-12-21T22:52:07+06:00",
-        "end": "1969-12-21T23:02:30+06:00"
+        "start": "1969-12-21T05:50:19+06:00",
+        "end": "1969-12-21T06:00:42+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|5c001c04-11e5-3efb-aa44-b7214d7b87f5",
@@ -14801,8 +14801,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
       "performedPeriod": {
-        "start": "1969-12-21T23:02:30+06:00",
-        "end": "1969-12-21T23:28:31+06:00"
+        "start": "1969-12-21T06:00:42+06:00",
+        "end": "1969-12-21T06:26:43+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|5c001c04-11e5-3efb-aa44-b7214d7b87f5",
@@ -14842,7 +14842,7 @@
           "text": "Blood glucose testing strips (physical object)"
         }
       },
-      "occurrenceDateTime": "1969-12-21T21:17:40+06:00"
+      "occurrenceDateTime": "1969-12-21T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -14880,7 +14880,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "authoredOn": "1969-12-21T21:17:40+06:00",
+      "authoredOn": "1969-12-21T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999938191",
         "display": "Dr. Jewel43 Kassulke119"
@@ -14931,7 +14931,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "authoredOn": "1969-12-21T21:17:40+06:00",
+      "authoredOn": "1969-12-21T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999938191",
         "display": "Dr. Jewel43 Kassulke119"
@@ -14968,7 +14968,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "occurrenceDateTime": "1969-12-21T21:17:40+06:00",
+      "occurrenceDateTime": "1969-12-21T04:15:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|5c001c04-11e5-3efb-aa44-b7214d7b87f5",
@@ -15009,8 +15009,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|1853aeef-5897-326a-80d6-aa4b0459eb6d",
         "display": "BARRINGTON URGENT CARE PC"
@@ -15065,8 +15065,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T22:52:07+06:00",
-      "issued": "1969-12-21T22:52:07.602+06:00",
+      "effectiveDateTime": "1969-12-21T05:50:19+06:00",
+      "issued": "1969-12-21T05:50:19.841+06:00",
       "result": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-2a78-74673305ddf7",
         "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
@@ -15096,8 +15096,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T23:28:31+06:00",
-      "issued": "1969-12-21T23:28:31.602+06:00",
+      "effectiveDateTime": "1969-12-21T06:26:43+06:00",
+      "issued": "1969-12-21T06:26:43.841+06:00",
       "result": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-58e2-2772f1a6de7d",
         "display": "Total score [DAST-10]"
@@ -15144,8 +15144,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6ab1-f74eecb8fa52"
       },
-      "effectiveDateTime": "1969-12-21T21:17:40+06:00",
-      "issued": "1969-12-21T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-21T04:15:52+06:00",
+      "issued": "1969-12-21T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999938191",
         "display": "Dr. Jewel43 Kassulke119"
@@ -15199,8 +15199,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1969-12-28T21:17:40+06:00",
-          "end": "1969-12-28T21:32:40+06:00"
+          "start": "1969-12-28T04:15:52+06:00",
+          "end": "1969-12-28T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
@@ -15208,8 +15208,8 @@
         }
       } ],
       "period": {
-        "start": "1969-12-28T21:17:40+06:00",
-        "end": "1969-12-28T21:32:40+06:00"
+        "start": "1969-12-28T04:15:52+06:00",
+        "end": "1969-12-28T04:30:52+06:00"
       },
       "location": [ {
         "location": {
@@ -15267,8 +15267,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9076-2ff04775d890"
       },
-      "onsetDateTime": "1969-12-28T21:17:40+06:00",
-      "recordedDate": "1969-12-28T21:17:40+06:00"
+      "onsetDateTime": "1969-12-28T04:15:52+06:00",
+      "recordedDate": "1969-12-28T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -15301,8 +15301,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9076-2ff04775d890"
       },
-      "effectiveDateTime": "1969-12-28T21:17:40+06:00",
-      "issued": "1969-12-28T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-28T04:15:52+06:00",
+      "issued": "1969-12-28T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 38.765,
         "unit": "%",
@@ -15344,8 +15344,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9076-2ff04775d890"
       },
-      "effectiveDateTime": "1969-12-28T21:17:40+06:00",
-      "issued": "1969-12-28T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-28T04:15:52+06:00",
+      "issued": "1969-12-28T04:15:52.841+06:00",
       "valueQuantity": {
         "value": 6,
         "unit": "%",
@@ -15381,8 +15381,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9076-2ff04775d890"
       },
       "performedPeriod": {
-        "start": "1969-12-28T21:17:40+06:00",
-        "end": "1969-12-28T21:32:40+06:00"
+        "start": "1969-12-28T04:15:52+06:00",
+        "end": "1969-12-28T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -15426,7 +15426,7 @@
           "text": "Blood glucose testing strips (physical object)"
         }
       },
-      "occurrenceDateTime": "1969-12-28T21:17:40+06:00"
+      "occurrenceDateTime": "1969-12-28T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -15461,7 +15461,7 @@
           "text": "Blood lancet (physical object)"
         }
       },
-      "occurrenceDateTime": "1969-12-28T21:17:40+06:00"
+      "occurrenceDateTime": "1969-12-28T04:15:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -15499,7 +15499,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9076-2ff04775d890"
       },
-      "authoredOn": "1969-12-28T21:17:40+06:00",
+      "authoredOn": "1969-12-28T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -15550,7 +15550,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9076-2ff04775d890"
       },
-      "authoredOn": "1969-12-28T21:17:40+06:00",
+      "authoredOn": "1969-12-28T04:15:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -15587,7 +15587,7 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9076-2ff04775d890"
       },
-      "occurrenceDateTime": "1969-12-28T21:17:40+06:00",
+      "occurrenceDateTime": "1969-12-28T04:15:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|2ac42b29-8d6a-3319-a57a-c9b68dc54c0d",
@@ -15635,8 +15635,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9076-2ff04775d890"
       },
-      "effectiveDateTime": "1969-12-28T21:17:40+06:00",
-      "issued": "1969-12-28T21:17:40.602+06:00",
+      "effectiveDateTime": "1969-12-28T04:15:52+06:00",
+      "issued": "1969-12-28T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999985390",
         "display": "Dr. Johna806 Klein929"
@@ -15690,8 +15690,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1970-01-04T21:17:40+06:00",
-          "end": "1970-01-24T16:17:40+06:00"
+          "start": "1970-01-04T04:15:52+06:00",
+          "end": "1970-01-23T23:15:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999908996",
@@ -15699,8 +15699,8 @@
         }
       } ],
       "period": {
-        "start": "1970-01-04T21:17:40+06:00",
-        "end": "1970-01-24T16:17:40+06:00"
+        "start": "1970-01-04T04:15:52+06:00",
+        "end": "1970-01-23T23:15:52+06:00"
       },
       "location": [ {
         "location": {
@@ -15741,8 +15741,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-04T21:17:40+06:00",
-        "end": "1970-01-04T21:32:40+06:00"
+        "start": "1970-01-04T04:15:52+06:00",
+        "end": "1970-01-04T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -15777,8 +15777,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-04T21:17:40+06:00",
-        "end": "1970-01-04T21:32:40+06:00"
+        "start": "1970-01-04T04:15:52+06:00",
+        "end": "1970-01-04T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -15813,8 +15813,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-04T21:17:40+06:00",
-        "end": "1970-01-04T21:32:40+06:00"
+        "start": "1970-01-04T04:15:52+06:00",
+        "end": "1970-01-04T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -15849,8 +15849,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-04T21:17:40+06:00",
-        "end": "1970-01-04T21:32:40+06:00"
+        "start": "1970-01-04T04:15:52+06:00",
+        "end": "1970-01-04T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -15885,8 +15885,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-04T21:17:40+06:00",
-        "end": "1970-01-04T21:32:40+06:00"
+        "start": "1970-01-04T04:15:52+06:00",
+        "end": "1970-01-04T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -15921,8 +15921,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-05T21:17:40+06:00",
-        "end": "1970-01-05T21:32:40+06:00"
+        "start": "1970-01-05T04:15:52+06:00",
+        "end": "1970-01-05T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -15957,8 +15957,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-06T21:17:40+06:00",
-        "end": "1970-01-06T21:32:40+06:00"
+        "start": "1970-01-06T04:15:52+06:00",
+        "end": "1970-01-06T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -15993,8 +15993,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-07T21:17:40+06:00",
-        "end": "1970-01-07T21:32:40+06:00"
+        "start": "1970-01-07T04:15:52+06:00",
+        "end": "1970-01-07T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16029,8 +16029,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-08T21:17:40+06:00",
-        "end": "1970-01-08T21:32:40+06:00"
+        "start": "1970-01-08T04:15:52+06:00",
+        "end": "1970-01-08T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16065,8 +16065,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-09T21:17:40+06:00",
-        "end": "1970-01-09T21:32:40+06:00"
+        "start": "1970-01-09T04:15:52+06:00",
+        "end": "1970-01-09T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16101,8 +16101,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-10T21:17:40+06:00",
-        "end": "1970-01-10T21:32:40+06:00"
+        "start": "1970-01-10T04:15:52+06:00",
+        "end": "1970-01-10T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16137,8 +16137,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-11T21:17:40+06:00",
-        "end": "1970-01-11T21:32:40+06:00"
+        "start": "1970-01-11T04:15:52+06:00",
+        "end": "1970-01-11T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16173,8 +16173,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-12T21:17:40+06:00",
-        "end": "1970-01-12T21:32:40+06:00"
+        "start": "1970-01-12T04:15:52+06:00",
+        "end": "1970-01-12T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16209,8 +16209,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-13T21:17:40+06:00",
-        "end": "1970-01-13T21:32:40+06:00"
+        "start": "1970-01-13T04:15:52+06:00",
+        "end": "1970-01-13T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16245,8 +16245,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-14T21:17:40+06:00",
-        "end": "1970-01-14T21:32:40+06:00"
+        "start": "1970-01-14T04:15:52+06:00",
+        "end": "1970-01-14T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16281,8 +16281,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-15T21:17:40+06:00",
-        "end": "1970-01-15T21:32:40+06:00"
+        "start": "1970-01-15T04:15:52+06:00",
+        "end": "1970-01-15T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16317,8 +16317,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-16T21:17:40+06:00",
-        "end": "1970-01-16T21:32:40+06:00"
+        "start": "1970-01-16T04:15:52+06:00",
+        "end": "1970-01-16T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16353,8 +16353,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-17T21:17:40+06:00",
-        "end": "1970-01-17T21:32:40+06:00"
+        "start": "1970-01-17T04:15:52+06:00",
+        "end": "1970-01-17T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16389,8 +16389,8 @@
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
       "performedPeriod": {
-        "start": "1970-01-18T21:17:40+06:00",
-        "end": "1970-01-18T21:32:40+06:00"
+        "start": "1970-01-18T04:15:52+06:00",
+        "end": "1970-01-18T04:30:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|94c44028-1f2c-3ee9-8aab-5da11d85b3c7",
@@ -16438,8 +16438,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-cfee-29d57fe08203"
       },
-      "effectiveDateTime": "1970-01-04T21:17:40+06:00",
-      "issued": "1970-01-04T21:17:40.602+06:00",
+      "effectiveDateTime": "1970-01-04T04:15:52+06:00",
+      "issued": "1970-01-04T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999908996",
         "display": "Dr. Francene766 Kuhlman484"
@@ -16493,8 +16493,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "1970-01-25T21:17:40+06:00",
-          "end": "1970-01-25T21:32:40+06:00"
+          "start": "1970-01-25T04:15:52+06:00",
+          "end": "1970-01-25T04:30:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
@@ -16502,8 +16502,8 @@
         }
       } ],
       "period": {
-        "start": "1970-01-25T21:17:40+06:00",
-        "end": "1970-01-25T21:32:40+06:00"
+        "start": "1970-01-25T04:15:52+06:00",
+        "end": "1970-01-25T04:30:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -16557,8 +16557,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-94a2-dbc964e41350"
       },
-      "effectiveDateTime": "1970-01-25T21:17:40+06:00",
-      "issued": "1970-01-25T21:17:40.602+06:00",
+      "effectiveDateTime": "1970-01-25T04:15:52+06:00",
+      "issued": "1970-01-25T04:15:52.841+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -16592,8 +16592,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-94a2-dbc964e41350"
       },
-      "effectiveDateTime": "1970-01-25T21:17:40+06:00",
-      "issued": "1970-01-25T21:17:40.602+06:00",
+      "effectiveDateTime": "1970-01-25T04:15:52+06:00",
+      "issued": "1970-01-25T04:15:52.841+06:00",
       "result": [ {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-3359-6571e720da58",
         "display": "Cause of Death [US Standard Certificate of Death]"
@@ -16640,8 +16640,8 @@
       "encounter": {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-94a2-dbc964e41350"
       },
-      "effectiveDateTime": "1970-01-25T21:17:40+06:00",
-      "issued": "1970-01-25T21:17:40.602+06:00",
+      "effectiveDateTime": "1970-01-25T04:15:52+06:00",
+      "issued": "1970-01-25T04:15:52.841+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999961094",
         "display": "Dr. Salvador46 Wolff180"
@@ -16656,10 +16656,10 @@
       "url": "DiagnosticReport"
     }
   }, {
-    "fullUrl": "urn:uuid:e36d137b-ccfc-371d-04f7-83c26467ad77",
+    "fullUrl": "urn:uuid:e36d137b-ccfc-371d-04f7-83c25d18b695",
     "resource": {
       "resourceType": "Provenance",
-      "id": "e36d137b-ccfc-371d-04f7-83c26467ad77",
+      "id": "e36d137b-ccfc-371d-04f7-83c25d18b695",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-provenance" ]
       },
@@ -16766,7 +16766,7 @@
       }, {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-0f37-785db36709b2"
       }, {
-        "reference": "urn:uuid:91f998f2-ca0e-ee1e-5fc1-b63925307891"
+        "reference": "urn:uuid:91f998f2-ca0e-ee1e-5fba-674243307891"
       }, {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-9aea-b536ad1c121f"
       }, {
@@ -16830,7 +16830,7 @@
       }, {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-987c-90d09d677ffe"
       }, {
-        "reference": "urn:uuid:f0aeb977-13b3-46f2-9f79-dda8620f76d1"
+        "reference": "urn:uuid:f0aeb977-13b3-46f2-c09d-9da8620f75e7"
       }, {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-6e08-ccd655f1e199"
       }, {
@@ -17022,7 +17022,7 @@
       }, {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-fa9c-511ed8d24fd4"
       }, {
-        "reference": "urn:uuid:d2cf390a-a8b6-7c96-303a-853c73daade5"
+        "reference": "urn:uuid:d2cf390a-a8b6-7c96-3039-9b5d979aade5"
       }, {
         "reference": "urn:uuid:6f3ac67f-69ba-3d4d-323f-245eda14b7af"
       }, {
@@ -17320,7 +17320,7 @@
       }, {
         "reference": "urn:uuid:32b744aa-b8ae-3727-eb0d-b6c35fde49ef"
       } ],
-      "recorded": "1970-01-25T21:17:40.602+06:00",
+      "recorded": "1970-01-25T04:15:52.841+06:00",
       "agent": [ {
         "type": {
           "coding": [ {

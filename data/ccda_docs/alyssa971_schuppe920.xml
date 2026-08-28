@@ -62,7 +62,7 @@
               <templateId root="2.16.840.1.113883.10.20.22.4.16"/>
               <statusCode code="active"/>
               <effectiveTime>
-                <low value="20080303"/>
+                <low value="20080302"/>
               </effectiveTime>
               <consumable>
                 <manufacturedProduct classCode="MANU">
@@ -94,7 +94,7 @@
               <templateId root="2.16.840.1.113883.10.20.22.4.49"/>
               <id root="245b5ac1-e700-c7e5-8456-60d76ec60e5f"/>
               <code code="185349003" codeSystem="2.16.840.1.113883.6.96" displayName="Encounter for check up"/>
-              <effectiveTime value="20080220230432"/>
+              <effectiveTime value="20080220060244"/>
             </encounter>
           </entry>
         </section>

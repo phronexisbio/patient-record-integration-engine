@@ -7,14 +7,21 @@ import os
 import pytest
 
 from common.config import SYNTHEA_RAW_DIR, SYNTHEA_POPULATION_SIZE, RANDOM_SEED
+from common.fixture_selection import NON_PATIENT_BUNDLES
 
 FHIR_DIR = os.path.join(SYNTHEA_RAW_DIR, "fhir")
 
 
 def _bundle_files():
+    """Per-patient bundles only -- excludes practitionerInformation.json /
+    hospitalInformation.json, the supporting (non-patient) bundles Phase 1
+    added so patient transaction bundles' Practitioner/Organization
+    references can resolve when loaded into HAPI FHIR."""
     if not os.path.isdir(FHIR_DIR):
         return []
-    return sorted(f for f in os.listdir(FHIR_DIR) if f.endswith(".json"))
+    return sorted(
+        f for f in os.listdir(FHIR_DIR) if f.endswith(".json") and f not in NON_PATIENT_BUNDLES
+    )
 
 
 @pytest.mark.skipif(not os.path.isdir(FHIR_DIR), reason="synthetic cohort not generated (run scripts/bootstrap.sh)")

@@ -201,8 +201,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2010-12-12T18:48:40+06:00",
-          "end": "2010-12-12T20:25:37+06:00"
+          "start": "2010-12-12T01:46:52+06:00",
+          "end": "2010-12-12T03:23:49+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -210,8 +210,8 @@
         }
       } ],
       "period": {
-        "start": "2010-12-12T18:48:40+06:00",
-        "end": "2010-12-12T20:25:37+06:00"
+        "start": "2010-12-12T01:46:52+06:00",
+        "end": "2010-12-12T03:23:49+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -276,9 +276,9 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9cfe-fcdf1756d0c8"
       },
-      "onsetDateTime": "2010-12-12T18:48:40+06:00",
-      "abatementDateTime": "2026-02-15T20:13:12+06:00",
-      "recordedDate": "2010-12-12T18:48:40+06:00"
+      "onsetDateTime": "2010-12-12T01:46:52+06:00",
+      "abatementDateTime": "2026-02-15T03:11:24+06:00",
+      "recordedDate": "2010-12-12T01:46:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -321,8 +321,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9cfe-fcdf1756d0c8"
       },
-      "effectiveDateTime": "2010-12-12T18:48:40+06:00",
-      "issued": "2010-12-12T18:48:40.337+06:00",
+      "effectiveDateTime": "2010-12-12T01:46:52+06:00",
+      "issued": "2010-12-12T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -376,8 +376,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2014-04-09T18:48:40+06:00",
-          "end": "2014-04-09T20:15:40+06:00"
+          "start": "2014-04-09T01:46:52+06:00",
+          "end": "2014-04-09T03:13:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999895797",
@@ -385,8 +385,8 @@
         }
       } ],
       "period": {
-        "start": "2014-04-09T18:48:40+06:00",
-        "end": "2014-04-09T20:15:40+06:00"
+        "start": "2014-04-09T01:46:52+06:00",
+        "end": "2014-04-09T03:13:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -442,7 +442,7 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-4d2b-60913435c734"
       },
-      "authoredOn": "2014-04-09T20:15:40+06:00",
+      "authoredOn": "2014-04-09T03:13:52+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999895797",
         "display": "Dr. Neville893 Schoen8"
@@ -483,7 +483,7 @@
       "identifier": [ {
         "use": "official",
         "system": "urn:ietf:rfc:3986",
-        "value": "urn:oid:1.2.840.99999999.72813474.1397047720337"
+        "value": "urn:oid:1.2.840.99999999.72813474.1396986412576"
       } ],
       "status": "available",
       "subject": {
@@ -492,7 +492,7 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-4d2b-60913435c734"
       },
-      "started": "2014-04-09T18:48:40+06:00",
+      "started": "2014-04-09T01:46:52+06:00",
       "numberOfSeries": 1,
       "numberOfInstances": 1,
       "procedureCode": [ {
@@ -508,7 +508,7 @@
         "display": "MARISTHILL NURSING & REHABILITATION CENTER"
       },
       "series": [ {
-        "uid": "1.2.840.99999999.1.81177277.1397047720337",
+        "uid": "1.2.840.99999999.1.81177277.1396986412576",
         "number": 1,
         "modality": {
           "system": "http://dicom.nema.org/medical/dicom/current/output/chtml/part16/sect_CID_29.html",
@@ -521,9 +521,9 @@
           "code": "51299004",
           "display": "Bone structure of clavicle (body structure)"
         },
-        "started": "2014-04-09T18:48:40+06:00",
+        "started": "2014-04-09T01:46:52+06:00",
         "instance": [ {
-          "uid": "1.2.840.99999999.1.1.40025015.1397047720337",
+          "uid": "1.2.840.99999999.1.1.40025015.1396986412576",
           "sopClass": {
             "system": "urn:ietf:rfc:3986",
             "code": "urn:oid:1.2.840.10008.5.1.4.1.1.1.1"
@@ -574,8 +574,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-4d2b-60913435c734"
       },
-      "effectiveDateTime": "2014-04-09T18:48:40+06:00",
-      "issued": "2014-04-09T18:48:40.337+06:00",
+      "effectiveDateTime": "2014-04-09T01:46:52+06:00",
+      "issued": "2014-04-09T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999895797",
         "display": "Dr. Neville893 Schoen8"
@@ -629,8 +629,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2014-06-15T18:48:40+06:00",
-          "end": "2014-06-15T19:30:21+06:00"
+          "start": "2014-06-15T01:46:52+06:00",
+          "end": "2014-06-15T02:28:33+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -638,8 +638,8 @@
         }
       } ],
       "period": {
-        "start": "2014-06-15T18:48:40+06:00",
-        "end": "2014-06-15T19:30:21+06:00"
+        "start": "2014-06-15T01:46:52+06:00",
+        "end": "2014-06-15T02:28:33+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -704,9 +704,9 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d471-bd3a57ac5d87"
       },
-      "onsetDateTime": "2014-06-15T18:48:40+06:00",
-      "abatementDateTime": "2026-02-15T20:13:12+06:00",
-      "recordedDate": "2014-06-15T18:48:40+06:00"
+      "onsetDateTime": "2014-06-15T01:46:52+06:00",
+      "abatementDateTime": "2026-02-15T03:11:24+06:00",
+      "recordedDate": "2014-06-15T01:46:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -749,8 +749,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d471-bd3a57ac5d87"
       },
-      "effectiveDateTime": "2014-06-15T18:48:40+06:00",
-      "issued": "2014-06-15T18:48:40.337+06:00",
+      "effectiveDateTime": "2014-06-15T01:46:52+06:00",
+      "issued": "2014-06-15T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -804,8 +804,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2019-01-20T18:48:40+06:00",
-          "end": "2019-01-20T19:27:16+06:00"
+          "start": "2019-01-20T01:46:52+06:00",
+          "end": "2019-01-20T02:25:28+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999981498",
@@ -813,8 +813,8 @@
         }
       } ],
       "period": {
-        "start": "2019-01-20T18:48:40+06:00",
-        "end": "2019-01-20T19:27:16+06:00"
+        "start": "2019-01-20T01:46:52+06:00",
+        "end": "2019-01-20T02:25:28+06:00"
       },
       "location": [ {
         "location": {
@@ -872,8 +872,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-2c63-4b085d38ae89"
       },
-      "onsetDateTime": "2019-01-20T19:27:16+06:00",
-      "recordedDate": "2019-01-20T19:27:16+06:00"
+      "onsetDateTime": "2019-01-20T02:25:28+06:00",
+      "recordedDate": "2019-01-20T02:25:28+06:00"
     },
     "request": {
       "method": "POST",
@@ -920,8 +920,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-2c63-4b085d38ae89"
       },
-      "onsetDateTime": "2019-01-20T19:27:16+06:00",
-      "recordedDate": "2019-01-20T19:27:16+06:00"
+      "onsetDateTime": "2019-01-20T02:25:28+06:00",
+      "recordedDate": "2019-01-20T02:25:28+06:00"
     },
     "request": {
       "method": "POST",
@@ -964,8 +964,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-2c63-4b085d38ae89"
       },
-      "effectiveDateTime": "2019-01-20T18:48:40+06:00",
-      "issued": "2019-01-20T18:48:40.337+06:00",
+      "effectiveDateTime": "2019-01-20T01:46:52+06:00",
+      "issued": "2019-01-20T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999981498",
         "display": "Dr. Marshall526 Jenkins714"
@@ -1019,8 +1019,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2020-01-26T18:48:40+06:00",
-          "end": "2020-01-26T19:18:56+06:00"
+          "start": "2020-01-26T01:46:52+06:00",
+          "end": "2020-01-26T02:17:08+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999981498",
@@ -1028,8 +1028,8 @@
         }
       } ],
       "period": {
-        "start": "2020-01-26T18:48:40+06:00",
-        "end": "2020-01-26T19:18:56+06:00"
+        "start": "2020-01-26T01:46:52+06:00",
+        "end": "2020-01-26T02:17:08+06:00"
       },
       "location": [ {
         "location": {
@@ -1087,8 +1087,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d99e-b983d116a0ad"
       },
-      "onsetDateTime": "2020-01-26T19:18:56+06:00",
-      "recordedDate": "2020-01-26T19:18:56+06:00"
+      "onsetDateTime": "2020-01-26T02:17:08+06:00",
+      "recordedDate": "2020-01-26T02:17:08+06:00"
     },
     "request": {
       "method": "POST",
@@ -1131,8 +1131,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d99e-b983d116a0ad"
       },
-      "effectiveDateTime": "2020-01-26T18:48:40+06:00",
-      "issued": "2020-01-26T18:48:40.337+06:00",
+      "effectiveDateTime": "2020-01-26T01:46:52+06:00",
+      "issued": "2020-01-26T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999981498",
         "display": "Dr. Marshall526 Jenkins714"
@@ -1186,8 +1186,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2020-02-09T18:48:40+06:00",
-          "end": "2020-02-09T20:24:05+06:00"
+          "start": "2020-02-09T01:46:52+06:00",
+          "end": "2020-02-09T03:22:17+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -1195,8 +1195,8 @@
         }
       } ],
       "period": {
-        "start": "2020-02-09T18:48:40+06:00",
-        "end": "2020-02-09T20:24:05+06:00"
+        "start": "2020-02-09T01:46:52+06:00",
+        "end": "2020-02-09T03:22:17+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1261,9 +1261,9 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-8765-6e1b8ec4f313"
       },
-      "onsetDateTime": "2020-02-09T18:48:40+06:00",
-      "abatementDateTime": "2026-02-15T20:13:12+06:00",
-      "recordedDate": "2020-02-09T18:48:40+06:00"
+      "onsetDateTime": "2020-02-09T01:46:52+06:00",
+      "abatementDateTime": "2026-02-15T03:11:24+06:00",
+      "recordedDate": "2020-02-09T01:46:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -1306,8 +1306,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-8765-6e1b8ec4f313"
       },
-      "effectiveDateTime": "2020-02-09T18:48:40+06:00",
-      "issued": "2020-02-09T18:48:40.337+06:00",
+      "effectiveDateTime": "2020-02-09T01:46:52+06:00",
+      "issued": "2020-02-09T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -1361,8 +1361,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2020-10-25T19:01:04+06:00",
-          "end": "2020-10-25T19:16:04+06:00"
+          "start": "2020-10-25T01:59:16+06:00",
+          "end": "2020-10-25T02:14:16+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
@@ -1370,8 +1370,8 @@
         }
       } ],
       "period": {
-        "start": "2020-10-25T19:01:04+06:00",
-        "end": "2020-10-25T19:16:04+06:00"
+        "start": "2020-10-25T01:59:16+06:00",
+        "end": "2020-10-25T02:14:16+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1427,7 +1427,7 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-a174-819208bb1516"
       },
-      "authoredOn": "2020-10-25T19:01:04+06:00",
+      "authoredOn": "2020-10-25T01:59:16+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
         "display": "Dr. Lynsey2 Lemke654"
@@ -1474,8 +1474,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-a174-819208bb1516"
       },
-      "effectiveDateTime": "2020-10-25T19:01:04+06:00",
-      "issued": "2020-10-25T19:01:04.337+06:00",
+      "effectiveDateTime": "2020-10-25T01:59:16+06:00",
+      "issued": "2020-10-25T01:59:16.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
         "display": "Dr. Lynsey2 Lemke654"
@@ -1529,8 +1529,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2021-11-28T18:48:40+06:00",
-          "end": "2021-11-28T19:06:22+06:00"
+          "start": "2021-11-28T01:46:52+06:00",
+          "end": "2021-11-28T02:04:34+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
@@ -1538,8 +1538,8 @@
         }
       } ],
       "period": {
-        "start": "2021-11-28T18:48:40+06:00",
-        "end": "2021-11-28T19:06:22+06:00"
+        "start": "2021-11-28T01:46:52+06:00",
+        "end": "2021-11-28T02:04:34+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1587,8 +1587,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-a47c-54981347ac30"
       },
       "performedPeriod": {
-        "start": "2021-11-28T18:48:40+06:00",
-        "end": "2021-11-28T19:06:22+06:00"
+        "start": "2021-11-28T01:46:52+06:00",
+        "end": "2021-11-28T02:04:34+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|29551fe0-34ff-3ae2-bb60-e92b77f4e60d",
@@ -1636,8 +1636,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-a47c-54981347ac30"
       },
-      "effectiveDateTime": "2021-11-28T18:48:40+06:00",
-      "issued": "2021-11-28T18:48:40.337+06:00",
+      "effectiveDateTime": "2021-11-28T01:46:52+06:00",
+      "issued": "2021-11-28T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
         "display": "Dr. Lynsey2 Lemke654"
@@ -1691,8 +1691,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2022-02-27T18:48:40+06:00",
-          "end": "2022-02-27T19:03:40+06:00"
+          "start": "2022-02-27T01:46:52+06:00",
+          "end": "2022-02-27T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
@@ -1700,8 +1700,8 @@
         }
       } ],
       "period": {
-        "start": "2022-02-27T18:48:40+06:00",
-        "end": "2022-02-27T19:03:40+06:00"
+        "start": "2022-02-27T01:46:52+06:00",
+        "end": "2022-02-27T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1755,8 +1755,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ca84-0eabfaa067e0"
       },
-      "effectiveDateTime": "2022-04-03T18:48:40+06:00",
-      "issued": "2022-04-03T18:48:40.337+06:00",
+      "effectiveDateTime": "2022-04-03T01:46:52+06:00",
+      "issued": "2022-04-03T01:46:52.576+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -1794,8 +1794,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ca84-0eabfaa067e0"
       },
       "performedPeriod": {
-        "start": "2022-02-27T18:48:40+06:00",
-        "end": "2022-02-27T19:00:03+06:00"
+        "start": "2022-02-27T01:46:52+06:00",
+        "end": "2022-02-27T01:58:15+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|29551fe0-34ff-3ae2-bb60-e92b77f4e60d",
@@ -1843,8 +1843,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ca84-0eabfaa067e0"
       },
-      "effectiveDateTime": "2022-02-27T18:48:40+06:00",
-      "issued": "2022-02-27T18:48:40.337+06:00",
+      "effectiveDateTime": "2022-02-27T01:46:52+06:00",
+      "issued": "2022-02-27T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
         "display": "Dr. Lynsey2 Lemke654"
@@ -1898,8 +1898,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2022-05-29T18:48:40+06:00",
-          "end": "2022-05-29T19:03:40+06:00"
+          "start": "2022-05-29T01:46:52+06:00",
+          "end": "2022-05-29T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -1907,8 +1907,8 @@
         }
       } ],
       "period": {
-        "start": "2022-05-29T18:48:40+06:00",
-        "end": "2022-05-29T19:03:40+06:00"
+        "start": "2022-05-29T01:46:52+06:00",
+        "end": "2022-05-29T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1973,9 +1973,9 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-1783-8aa5f7851241"
       },
-      "onsetDateTime": "2022-05-29T18:48:40+06:00",
-      "abatementDateTime": "2022-06-23T18:48:40+06:00",
-      "recordedDate": "2022-05-29T18:48:40+06:00"
+      "onsetDateTime": "2022-05-29T01:46:52+06:00",
+      "abatementDateTime": "2022-06-23T01:46:52+06:00",
+      "recordedDate": "2022-05-29T01:46:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -2005,8 +2005,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-1783-8aa5f7851241"
       },
       "performedPeriod": {
-        "start": "2022-05-29T18:48:40+06:00",
-        "end": "2022-05-29T19:03:40+06:00"
+        "start": "2022-05-29T01:46:52+06:00",
+        "end": "2022-05-29T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -2045,8 +2045,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-1783-8aa5f7851241"
       },
       "performedPeriod": {
-        "start": "2022-05-29T18:48:40+06:00",
-        "end": "2022-05-29T19:03:40+06:00"
+        "start": "2022-05-29T01:46:52+06:00",
+        "end": "2022-05-29T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -2098,8 +2098,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-1783-8aa5f7851241"
       },
-      "effectiveDateTime": "2022-05-29T18:48:40+06:00",
-      "issued": "2022-05-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2022-05-29T01:46:52+06:00",
+      "issued": "2022-05-29T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -2153,8 +2153,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2022-06-11T18:48:40+06:00",
-          "end": "2022-06-11T19:03:40+06:00"
+          "start": "2022-06-11T01:46:52+06:00",
+          "end": "2022-06-11T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -2162,8 +2162,8 @@
         }
       } ],
       "period": {
-        "start": "2022-06-11T18:48:40+06:00",
-        "end": "2022-06-11T19:03:40+06:00"
+        "start": "2022-06-11T01:46:52+06:00",
+        "end": "2022-06-11T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -2211,8 +2211,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-70ea-c2840c367124"
       },
       "performedPeriod": {
-        "start": "2022-06-11T18:48:40+06:00",
-        "end": "2022-06-11T19:03:40+06:00"
+        "start": "2022-06-11T01:46:52+06:00",
+        "end": "2022-06-11T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -2251,8 +2251,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-70ea-c2840c367124"
       },
       "performedPeriod": {
-        "start": "2022-06-11T18:48:40+06:00",
-        "end": "2022-06-11T19:03:40+06:00"
+        "start": "2022-06-11T01:46:52+06:00",
+        "end": "2022-06-11T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -2304,8 +2304,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-70ea-c2840c367124"
       },
-      "effectiveDateTime": "2022-06-11T18:48:40+06:00",
-      "issued": "2022-06-11T18:48:40.337+06:00",
+      "effectiveDateTime": "2022-06-11T01:46:52+06:00",
+      "issued": "2022-06-11T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -2359,8 +2359,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2022-06-23T18:48:40+06:00",
-          "end": "2022-06-23T19:03:40+06:00"
+          "start": "2022-06-23T01:46:52+06:00",
+          "end": "2022-06-23T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -2368,8 +2368,8 @@
         }
       } ],
       "period": {
-        "start": "2022-06-23T18:48:40+06:00",
-        "end": "2022-06-23T19:03:40+06:00"
+        "start": "2022-06-23T01:46:52+06:00",
+        "end": "2022-06-23T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -2417,8 +2417,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ae9c-e51cf1413d6f"
       },
       "performedPeriod": {
-        "start": "2022-06-23T18:48:40+06:00",
-        "end": "2022-06-23T19:03:40+06:00"
+        "start": "2022-06-23T01:46:52+06:00",
+        "end": "2022-06-23T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -2457,8 +2457,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ae9c-e51cf1413d6f"
       },
       "performedPeriod": {
-        "start": "2022-06-23T18:48:40+06:00",
-        "end": "2022-06-23T19:03:40+06:00"
+        "start": "2022-06-23T01:46:52+06:00",
+        "end": "2022-06-23T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -2497,8 +2497,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ae9c-e51cf1413d6f"
       },
       "performedPeriod": {
-        "start": "2022-06-23T18:48:40+06:00",
-        "end": "2022-06-23T19:03:40+06:00"
+        "start": "2022-06-23T01:46:52+06:00",
+        "end": "2022-06-23T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -2550,8 +2550,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ae9c-e51cf1413d6f"
       },
-      "effectiveDateTime": "2022-06-23T18:48:40+06:00",
-      "issued": "2022-06-23T18:48:40.337+06:00",
+      "effectiveDateTime": "2022-06-23T01:46:52+06:00",
+      "issued": "2022-06-23T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -2605,8 +2605,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-01-29T18:48:40+06:00",
-          "end": "2023-01-29T19:36:20+06:00"
+          "start": "2023-01-29T01:46:52+06:00",
+          "end": "2023-01-29T02:34:32+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999981498",
@@ -2614,8 +2614,8 @@
         }
       } ],
       "period": {
-        "start": "2023-01-29T18:48:40+06:00",
-        "end": "2023-01-29T19:36:20+06:00"
+        "start": "2023-01-29T01:46:52+06:00",
+        "end": "2023-01-29T02:34:32+06:00"
       },
       "location": [ {
         "location": {
@@ -2673,8 +2673,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "onsetDateTime": "2023-01-29T18:48:40+06:00",
-      "recordedDate": "2023-01-29T18:48:40+06:00"
+      "onsetDateTime": "2023-01-29T01:46:52+06:00",
+      "recordedDate": "2023-01-29T01:46:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -2710,8 +2710,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 164.3,
         "unit": "cm",
@@ -2750,8 +2750,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 0,
         "unit": "{score}",
@@ -2793,8 +2793,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 74,
         "unit": "kg",
@@ -2836,8 +2836,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 27.42,
         "unit": "kg/m2",
@@ -2879,8 +2879,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -2947,8 +2947,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 77,
         "unit": "/min",
@@ -2990,8 +2990,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 15,
         "unit": "/min",
@@ -3033,8 +3033,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 7.4959,
         "unit": "10*3/uL",
@@ -3076,8 +3076,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 4.218,
         "unit": "10*6/uL",
@@ -3119,8 +3119,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 14.493,
         "unit": "g/dL",
@@ -3162,8 +3162,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 48.943,
         "unit": "%",
@@ -3205,8 +3205,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 90.98,
         "unit": "fL",
@@ -3248,8 +3248,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 30.989,
         "unit": "pg",
@@ -3291,8 +3291,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 33.619,
         "unit": "g/dL",
@@ -3334,8 +3334,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 41.113,
         "unit": "fL",
@@ -3377,8 +3377,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 160.62,
         "unit": "10*3/uL",
@@ -3420,8 +3420,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 193.43,
         "unit": "fL",
@@ -3463,8 +3463,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 12.248,
         "unit": "fL",
@@ -3506,8 +3506,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -3551,8 +3551,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T19:36:20+06:00",
-      "issued": "2023-01-29T19:36:20.337+06:00",
+      "effectiveDateTime": "2023-01-29T02:34:32+06:00",
+      "issued": "2023-01-29T02:34:32.576+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -3935,8 +3935,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T20:04:42+06:00",
-      "issued": "2023-01-29T20:04:42.337+06:00",
+      "effectiveDateTime": "2023-01-29T03:02:54+06:00",
+      "issued": "2023-01-29T03:02:54.576+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -3978,8 +3978,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T20:44:57+06:00",
-      "issued": "2023-01-29T20:44:57.337+06:00",
+      "effectiveDateTime": "2023-01-29T03:43:09+06:00",
+      "issued": "2023-01-29T03:43:09.576+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -4021,8 +4021,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T21:21:03+06:00",
-      "issued": "2023-01-29T21:21:03.337+06:00",
+      "effectiveDateTime": "2023-01-29T04:19:15+06:00",
+      "issued": "2023-01-29T04:19:15.576+06:00",
       "valueQuantity": {
         "value": 2,
         "unit": "{score}",
@@ -4064,8 +4064,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-04-30T18:48:40+06:00",
-      "issued": "2023-04-30T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-04-30T01:46:52+06:00",
+      "issued": "2023-04-30T01:46:52.576+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -4103,8 +4103,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
       "performedPeriod": {
-        "start": "2023-01-29T18:48:40+06:00",
-        "end": "2023-01-29T19:36:20+06:00"
+        "start": "2023-01-29T01:46:52+06:00",
+        "end": "2023-01-29T02:34:32+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4139,8 +4139,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
       "performedPeriod": {
-        "start": "2023-01-29T19:36:20+06:00",
-        "end": "2023-01-29T20:04:42+06:00"
+        "start": "2023-01-29T02:34:32+06:00",
+        "end": "2023-01-29T03:02:54+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4175,8 +4175,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
       "performedPeriod": {
-        "start": "2023-01-29T20:04:42+06:00",
-        "end": "2023-01-29T20:17:04+06:00"
+        "start": "2023-01-29T03:02:54+06:00",
+        "end": "2023-01-29T03:15:16+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4211,8 +4211,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
       "performedPeriod": {
-        "start": "2023-01-29T20:17:04+06:00",
-        "end": "2023-01-29T20:44:57+06:00"
+        "start": "2023-01-29T03:15:16+06:00",
+        "end": "2023-01-29T03:43:09+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4247,8 +4247,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
       "performedPeriod": {
-        "start": "2023-01-29T20:44:57+06:00",
-        "end": "2023-01-29T20:59:22+06:00"
+        "start": "2023-01-29T03:43:09+06:00",
+        "end": "2023-01-29T03:57:34+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4283,8 +4283,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
       "performedPeriod": {
-        "start": "2023-01-29T20:59:22+06:00",
-        "end": "2023-01-29T21:21:03+06:00"
+        "start": "2023-01-29T03:57:34+06:00",
+        "end": "2023-01-29T04:19:15+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4318,7 +4318,7 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "occurrenceDateTime": "2023-01-29T18:48:40+06:00",
+      "occurrenceDateTime": "2023-01-29T01:46:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4352,7 +4352,7 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "occurrenceDateTime": "2023-01-29T18:48:40+06:00",
+      "occurrenceDateTime": "2023-01-29T01:46:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4386,7 +4386,7 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "occurrenceDateTime": "2023-01-29T18:48:40+06:00",
+      "occurrenceDateTime": "2023-01-29T01:46:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4420,7 +4420,7 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "occurrenceDateTime": "2023-01-29T18:48:40+06:00",
+      "occurrenceDateTime": "2023-01-29T01:46:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -4461,8 +4461,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|67d2f85b-ddc7-3ed0-b90b-6fa5b7b8358a",
         "display": "CHARLES RIVER COMMUNITY HEALTH, INC"
@@ -4526,8 +4526,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T20:04:42+06:00",
-      "issued": "2023-01-29T20:04:42.337+06:00",
+      "effectiveDateTime": "2023-01-29T03:02:54+06:00",
+      "issued": "2023-01-29T03:02:54.576+06:00",
       "result": [ {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-1b24-3c89a9a64d99",
         "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
@@ -4557,8 +4557,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T20:44:57+06:00",
-      "issued": "2023-01-29T20:44:57.337+06:00",
+      "effectiveDateTime": "2023-01-29T03:43:09+06:00",
+      "issued": "2023-01-29T03:43:09.576+06:00",
       "result": [ {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-8ee2-e9f1b6ac2348",
         "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
@@ -4588,8 +4588,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T21:21:03+06:00",
-      "issued": "2023-01-29T21:21:03.337+06:00",
+      "effectiveDateTime": "2023-01-29T04:19:15+06:00",
+      "issued": "2023-01-29T04:19:15.576+06:00",
       "result": [ {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-e6a3-33fcb90cdda7",
         "display": "Total score [AUDIT-C]"
@@ -4636,8 +4636,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-93f7-731cd9d1b411"
       },
-      "effectiveDateTime": "2023-01-29T18:48:40+06:00",
-      "issued": "2023-01-29T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-01-29T01:46:52+06:00",
+      "issued": "2023-01-29T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999981498",
         "display": "Dr. Marshall526 Jenkins714"
@@ -4691,8 +4691,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-06-25T18:48:40+06:00",
-          "end": "2023-06-25T19:03:40+06:00"
+          "start": "2023-06-25T01:46:52+06:00",
+          "end": "2023-06-25T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -4700,8 +4700,8 @@
         }
       } ],
       "period": {
-        "start": "2023-06-25T18:48:40+06:00",
-        "end": "2023-06-25T19:03:40+06:00"
+        "start": "2023-06-25T01:46:52+06:00",
+        "end": "2023-06-25T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -4766,9 +4766,9 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-6e25-c7cf29ad351a"
       },
-      "onsetDateTime": "2023-06-25T18:48:40+06:00",
-      "abatementDateTime": "2023-07-14T18:48:40+06:00",
-      "recordedDate": "2023-06-25T18:48:40+06:00"
+      "onsetDateTime": "2023-06-25T01:46:52+06:00",
+      "abatementDateTime": "2023-07-14T01:46:52+06:00",
+      "recordedDate": "2023-06-25T01:46:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -4798,8 +4798,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-6e25-c7cf29ad351a"
       },
       "performedPeriod": {
-        "start": "2023-06-25T18:48:40+06:00",
-        "end": "2023-06-25T19:03:40+06:00"
+        "start": "2023-06-25T01:46:52+06:00",
+        "end": "2023-06-25T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -4838,8 +4838,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-6e25-c7cf29ad351a"
       },
       "performedPeriod": {
-        "start": "2023-06-25T18:48:40+06:00",
-        "end": "2023-06-25T19:03:40+06:00"
+        "start": "2023-06-25T01:46:52+06:00",
+        "end": "2023-06-25T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -4891,8 +4891,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-6e25-c7cf29ad351a"
       },
-      "effectiveDateTime": "2023-06-25T18:48:40+06:00",
-      "issued": "2023-06-25T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-06-25T01:46:52+06:00",
+      "issued": "2023-06-25T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -4946,8 +4946,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-07-03T18:48:40+06:00",
-          "end": "2023-07-03T19:03:40+06:00"
+          "start": "2023-07-03T01:46:52+06:00",
+          "end": "2023-07-03T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -4955,8 +4955,8 @@
         }
       } ],
       "period": {
-        "start": "2023-07-03T18:48:40+06:00",
-        "end": "2023-07-03T19:03:40+06:00"
+        "start": "2023-07-03T01:46:52+06:00",
+        "end": "2023-07-03T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -5004,8 +5004,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-78b7-77193d52bcd3"
       },
       "performedPeriod": {
-        "start": "2023-07-03T18:48:40+06:00",
-        "end": "2023-07-03T19:03:40+06:00"
+        "start": "2023-07-03T01:46:52+06:00",
+        "end": "2023-07-03T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5044,8 +5044,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-78b7-77193d52bcd3"
       },
       "performedPeriod": {
-        "start": "2023-07-03T18:48:40+06:00",
-        "end": "2023-07-03T19:03:40+06:00"
+        "start": "2023-07-03T01:46:52+06:00",
+        "end": "2023-07-03T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5097,8 +5097,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-78b7-77193d52bcd3"
       },
-      "effectiveDateTime": "2023-07-03T18:48:40+06:00",
-      "issued": "2023-07-03T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-07-03T01:46:52+06:00",
+      "issued": "2023-07-03T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -5152,8 +5152,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-07-14T18:48:40+06:00",
-          "end": "2023-07-14T19:03:40+06:00"
+          "start": "2023-07-14T01:46:52+06:00",
+          "end": "2023-07-14T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -5161,8 +5161,8 @@
         }
       } ],
       "period": {
-        "start": "2023-07-14T18:48:40+06:00",
-        "end": "2023-07-14T19:03:40+06:00"
+        "start": "2023-07-14T01:46:52+06:00",
+        "end": "2023-07-14T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -5216,8 +5216,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9c50-2f74a9764909"
       },
-      "effectiveDateTime": "2023-09-17T18:48:40+06:00",
-      "issued": "2023-09-17T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-09-17T01:46:52+06:00",
+      "issued": "2023-09-17T01:46:52.576+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -5255,8 +5255,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9c50-2f74a9764909"
       },
       "performedPeriod": {
-        "start": "2023-07-14T18:48:40+06:00",
-        "end": "2023-07-14T19:03:40+06:00"
+        "start": "2023-07-14T01:46:52+06:00",
+        "end": "2023-07-14T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5295,8 +5295,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9c50-2f74a9764909"
       },
       "performedPeriod": {
-        "start": "2023-07-14T18:48:40+06:00",
-        "end": "2023-07-14T19:03:40+06:00"
+        "start": "2023-07-14T01:46:52+06:00",
+        "end": "2023-07-14T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5335,8 +5335,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9c50-2f74a9764909"
       },
       "performedPeriod": {
-        "start": "2023-07-14T18:48:40+06:00",
-        "end": "2023-07-14T19:03:40+06:00"
+        "start": "2023-07-14T01:46:52+06:00",
+        "end": "2023-07-14T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5388,8 +5388,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9c50-2f74a9764909"
       },
-      "effectiveDateTime": "2023-07-14T18:48:40+06:00",
-      "issued": "2023-07-14T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-07-14T01:46:52+06:00",
+      "issued": "2023-07-14T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -5443,8 +5443,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-11-12T18:48:40+06:00",
-          "end": "2023-11-12T19:03:40+06:00"
+          "start": "2023-11-12T01:46:52+06:00",
+          "end": "2023-11-12T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -5452,8 +5452,8 @@
         }
       } ],
       "period": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -5518,9 +5518,9 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
-      "onsetDateTime": "2023-11-12T18:48:40+06:00",
-      "abatementDateTime": "2024-06-16T18:48:40+06:00",
-      "recordedDate": "2023-11-12T18:48:40+06:00"
+      "onsetDateTime": "2023-11-12T01:46:52+06:00",
+      "abatementDateTime": "2024-06-16T01:46:52+06:00",
+      "recordedDate": "2023-11-12T01:46:52+06:00"
     },
     "request": {
       "method": "POST",
@@ -5550,8 +5550,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5590,8 +5590,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5630,8 +5630,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5670,8 +5670,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5710,8 +5710,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5750,8 +5750,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5790,8 +5790,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5830,8 +5830,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5870,8 +5870,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5910,8 +5910,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5950,8 +5950,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -5990,8 +5990,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6030,8 +6030,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6070,8 +6070,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6110,8 +6110,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6150,8 +6150,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6190,8 +6190,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6230,8 +6230,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6270,8 +6270,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6310,8 +6310,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "performedPeriod": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2023-11-12T19:03:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2023-11-12T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6327,10 +6327,10 @@
       "url": "Procedure"
     }
   }, {
-    "fullUrl": "urn:uuid:ccfd6a22-9f32-ec6d-65a5-6edde94a6942",
+    "fullUrl": "urn:uuid:ccfd6a22-9f32-ec6d-65a5-6ecf4b5ca542",
     "resource": {
       "resourceType": "CareTeam",
-      "id": "ccfd6a22-9f32-ec6d-65a5-6edde94a6942",
+      "id": "ccfd6a22-9f32-ec6d-65a5-6ecf4b5ca542",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-careteam" ]
       },
@@ -6342,8 +6342,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "period": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2024-06-16T18:48:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2024-06-16T01:46:52+06:00"
       },
       "participant": [ {
         "role": [ {
@@ -6428,11 +6428,11 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
       "period": {
-        "start": "2023-11-12T18:48:40+06:00",
-        "end": "2024-06-16T18:48:40+06:00"
+        "start": "2023-11-12T01:46:52+06:00",
+        "end": "2024-06-16T01:46:52+06:00"
       },
       "careTeam": [ {
-        "reference": "urn:uuid:ccfd6a22-9f32-ec6d-65a5-6edde94a6942"
+        "reference": "urn:uuid:ccfd6a22-9f32-ec6d-65a5-6ecf4b5ca542"
       } ],
       "activity": [ {
         "detail": {
@@ -6522,8 +6522,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d394-f86e891d08ba"
       },
-      "effectiveDateTime": "2023-11-12T18:48:40+06:00",
-      "issued": "2023-11-12T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-11-12T01:46:52+06:00",
+      "issued": "2023-11-12T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -6577,8 +6577,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-12-10T18:48:40+06:00",
-          "end": "2023-12-10T19:03:40+06:00"
+          "start": "2023-12-10T01:46:52+06:00",
+          "end": "2023-12-10T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -6586,8 +6586,8 @@
         }
       } ],
       "period": {
-        "start": "2023-12-10T18:48:40+06:00",
-        "end": "2023-12-10T19:03:40+06:00"
+        "start": "2023-12-10T01:46:52+06:00",
+        "end": "2023-12-10T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -6635,8 +6635,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ef03-3b64424e3e24"
       },
       "performedPeriod": {
-        "start": "2023-12-10T18:48:40+06:00",
-        "end": "2023-12-10T19:03:40+06:00"
+        "start": "2023-12-10T01:46:52+06:00",
+        "end": "2023-12-10T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6675,8 +6675,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ef03-3b64424e3e24"
       },
       "performedPeriod": {
-        "start": "2023-12-10T18:48:40+06:00",
-        "end": "2023-12-10T19:03:40+06:00"
+        "start": "2023-12-10T01:46:52+06:00",
+        "end": "2023-12-10T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6715,8 +6715,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ef03-3b64424e3e24"
       },
       "performedPeriod": {
-        "start": "2023-12-10T18:48:40+06:00",
-        "end": "2023-12-10T19:03:40+06:00"
+        "start": "2023-12-10T01:46:52+06:00",
+        "end": "2023-12-10T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6768,8 +6768,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ef03-3b64424e3e24"
       },
-      "effectiveDateTime": "2023-12-10T18:48:40+06:00",
-      "issued": "2023-12-10T18:48:40.337+06:00",
+      "effectiveDateTime": "2023-12-10T01:46:52+06:00",
+      "issued": "2023-12-10T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -6823,8 +6823,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-01-07T18:48:40+06:00",
-          "end": "2024-01-07T19:03:40+06:00"
+          "start": "2024-01-07T01:46:52+06:00",
+          "end": "2024-01-07T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -6832,8 +6832,8 @@
         }
       } ],
       "period": {
-        "start": "2024-01-07T18:48:40+06:00",
-        "end": "2024-01-07T19:03:40+06:00"
+        "start": "2024-01-07T01:46:52+06:00",
+        "end": "2024-01-07T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -6881,8 +6881,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-da79-e48669852137"
       },
       "performedPeriod": {
-        "start": "2024-01-07T18:48:40+06:00",
-        "end": "2024-01-07T19:03:40+06:00"
+        "start": "2024-01-07T01:46:52+06:00",
+        "end": "2024-01-07T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6921,8 +6921,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-da79-e48669852137"
       },
       "performedPeriod": {
-        "start": "2024-01-07T18:48:40+06:00",
-        "end": "2024-01-07T19:03:40+06:00"
+        "start": "2024-01-07T01:46:52+06:00",
+        "end": "2024-01-07T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -6961,8 +6961,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-da79-e48669852137"
       },
       "performedPeriod": {
-        "start": "2024-01-07T18:48:40+06:00",
-        "end": "2024-01-07T19:03:40+06:00"
+        "start": "2024-01-07T01:46:52+06:00",
+        "end": "2024-01-07T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7001,8 +7001,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-da79-e48669852137"
       },
       "performedPeriod": {
-        "start": "2024-01-07T18:48:40+06:00",
-        "end": "2024-01-07T19:03:40+06:00"
+        "start": "2024-01-07T01:46:52+06:00",
+        "end": "2024-01-07T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7054,8 +7054,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-da79-e48669852137"
       },
-      "effectiveDateTime": "2024-01-07T18:48:40+06:00",
-      "issued": "2024-01-07T18:48:40.337+06:00",
+      "effectiveDateTime": "2024-01-07T01:46:52+06:00",
+      "issued": "2024-01-07T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -7109,8 +7109,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-02-04T18:48:40+06:00",
-          "end": "2024-02-04T19:03:40+06:00"
+          "start": "2024-02-04T01:46:52+06:00",
+          "end": "2024-02-04T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -7118,8 +7118,8 @@
         }
       } ],
       "period": {
-        "start": "2024-02-04T18:48:40+06:00",
-        "end": "2024-02-04T19:03:40+06:00"
+        "start": "2024-02-04T01:46:52+06:00",
+        "end": "2024-02-04T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -7167,8 +7167,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-58fc-9a686ab2469c"
       },
       "performedPeriod": {
-        "start": "2024-02-04T18:48:40+06:00",
-        "end": "2024-02-04T19:03:40+06:00"
+        "start": "2024-02-04T01:46:52+06:00",
+        "end": "2024-02-04T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7207,8 +7207,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-58fc-9a686ab2469c"
       },
       "performedPeriod": {
-        "start": "2024-02-04T18:48:40+06:00",
-        "end": "2024-02-04T19:03:40+06:00"
+        "start": "2024-02-04T01:46:52+06:00",
+        "end": "2024-02-04T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7260,8 +7260,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-58fc-9a686ab2469c"
       },
-      "effectiveDateTime": "2024-02-04T18:48:40+06:00",
-      "issued": "2024-02-04T18:48:40.337+06:00",
+      "effectiveDateTime": "2024-02-04T01:46:52+06:00",
+      "issued": "2024-02-04T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -7315,8 +7315,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-03-03T18:48:40+06:00",
-          "end": "2024-03-03T19:03:40+06:00"
+          "start": "2024-03-03T01:46:52+06:00",
+          "end": "2024-03-03T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -7324,8 +7324,8 @@
         }
       } ],
       "period": {
-        "start": "2024-03-03T18:48:40+06:00",
-        "end": "2024-03-03T19:03:40+06:00"
+        "start": "2024-03-03T01:46:52+06:00",
+        "end": "2024-03-03T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -7373,8 +7373,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-b69e-ae553b5e6fa7"
       },
       "performedPeriod": {
-        "start": "2024-03-03T18:48:40+06:00",
-        "end": "2024-03-03T19:03:40+06:00"
+        "start": "2024-03-03T01:46:52+06:00",
+        "end": "2024-03-03T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7413,8 +7413,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-b69e-ae553b5e6fa7"
       },
       "performedPeriod": {
-        "start": "2024-03-03T18:48:40+06:00",
-        "end": "2024-03-03T19:03:40+06:00"
+        "start": "2024-03-03T01:46:52+06:00",
+        "end": "2024-03-03T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7466,8 +7466,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-b69e-ae553b5e6fa7"
       },
-      "effectiveDateTime": "2024-03-03T18:48:40+06:00",
-      "issued": "2024-03-03T18:48:40.337+06:00",
+      "effectiveDateTime": "2024-03-03T01:46:52+06:00",
+      "issued": "2024-03-03T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -7521,8 +7521,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-03-31T18:48:40+06:00",
-          "end": "2024-03-31T19:03:40+06:00"
+          "start": "2024-03-31T01:46:52+06:00",
+          "end": "2024-03-31T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -7530,8 +7530,8 @@
         }
       } ],
       "period": {
-        "start": "2024-03-31T18:48:40+06:00",
-        "end": "2024-03-31T19:03:40+06:00"
+        "start": "2024-03-31T01:46:52+06:00",
+        "end": "2024-03-31T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -7579,8 +7579,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-0b3b-2ac053c866cb"
       },
       "performedPeriod": {
-        "start": "2024-03-31T18:48:40+06:00",
-        "end": "2024-03-31T19:03:40+06:00"
+        "start": "2024-03-31T01:46:52+06:00",
+        "end": "2024-03-31T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7619,8 +7619,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-0b3b-2ac053c866cb"
       },
       "performedPeriod": {
-        "start": "2024-03-31T18:48:40+06:00",
-        "end": "2024-03-31T19:03:40+06:00"
+        "start": "2024-03-31T01:46:52+06:00",
+        "end": "2024-03-31T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7659,8 +7659,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-0b3b-2ac053c866cb"
       },
       "performedPeriod": {
-        "start": "2024-03-31T18:48:40+06:00",
-        "end": "2024-03-31T19:03:40+06:00"
+        "start": "2024-03-31T01:46:52+06:00",
+        "end": "2024-03-31T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7699,8 +7699,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-0b3b-2ac053c866cb"
       },
       "performedPeriod": {
-        "start": "2024-03-31T18:48:40+06:00",
-        "end": "2024-03-31T19:03:40+06:00"
+        "start": "2024-03-31T01:46:52+06:00",
+        "end": "2024-03-31T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7739,8 +7739,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-0b3b-2ac053c866cb"
       },
       "performedPeriod": {
-        "start": "2024-03-31T18:48:40+06:00",
-        "end": "2024-03-31T19:03:40+06:00"
+        "start": "2024-03-31T01:46:52+06:00",
+        "end": "2024-03-31T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7792,8 +7792,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-0b3b-2ac053c866cb"
       },
-      "effectiveDateTime": "2024-03-31T18:48:40+06:00",
-      "issued": "2024-03-31T18:48:40.337+06:00",
+      "effectiveDateTime": "2024-03-31T01:46:52+06:00",
+      "issued": "2024-03-31T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -7847,8 +7847,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-04-28T18:48:40+06:00",
-          "end": "2024-04-28T19:03:40+06:00"
+          "start": "2024-04-28T01:46:52+06:00",
+          "end": "2024-04-28T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -7856,8 +7856,8 @@
         }
       } ],
       "period": {
-        "start": "2024-04-28T18:48:40+06:00",
-        "end": "2024-04-28T19:03:40+06:00"
+        "start": "2024-04-28T01:46:52+06:00",
+        "end": "2024-04-28T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -7905,8 +7905,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-c2c2-237217083fd7"
       },
       "performedPeriod": {
-        "start": "2024-04-28T18:48:40+06:00",
-        "end": "2024-04-28T19:03:40+06:00"
+        "start": "2024-04-28T01:46:52+06:00",
+        "end": "2024-04-28T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7945,8 +7945,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-c2c2-237217083fd7"
       },
       "performedPeriod": {
-        "start": "2024-04-28T18:48:40+06:00",
-        "end": "2024-04-28T19:03:40+06:00"
+        "start": "2024-04-28T01:46:52+06:00",
+        "end": "2024-04-28T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -7998,8 +7998,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-c2c2-237217083fd7"
       },
-      "effectiveDateTime": "2024-04-28T18:48:40+06:00",
-      "issued": "2024-04-28T18:48:40.337+06:00",
+      "effectiveDateTime": "2024-04-28T01:46:52+06:00",
+      "issued": "2024-04-28T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -8053,8 +8053,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-05-26T18:48:40+06:00",
-          "end": "2024-05-26T19:03:40+06:00"
+          "start": "2024-05-26T01:46:52+06:00",
+          "end": "2024-05-26T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -8062,8 +8062,8 @@
         }
       } ],
       "period": {
-        "start": "2024-05-26T18:48:40+06:00",
-        "end": "2024-05-26T19:03:40+06:00"
+        "start": "2024-05-26T01:46:52+06:00",
+        "end": "2024-05-26T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -8111,8 +8111,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ece5-a2100f6758c6"
       },
       "performedPeriod": {
-        "start": "2024-05-26T18:48:40+06:00",
-        "end": "2024-05-26T19:03:40+06:00"
+        "start": "2024-05-26T01:46:52+06:00",
+        "end": "2024-05-26T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -8151,8 +8151,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ece5-a2100f6758c6"
       },
       "performedPeriod": {
-        "start": "2024-05-26T18:48:40+06:00",
-        "end": "2024-05-26T19:03:40+06:00"
+        "start": "2024-05-26T01:46:52+06:00",
+        "end": "2024-05-26T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -8191,8 +8191,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ece5-a2100f6758c6"
       },
       "performedPeriod": {
-        "start": "2024-05-26T18:48:40+06:00",
-        "end": "2024-05-26T19:03:40+06:00"
+        "start": "2024-05-26T01:46:52+06:00",
+        "end": "2024-05-26T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -8244,8 +8244,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-ece5-a2100f6758c6"
       },
-      "effectiveDateTime": "2024-05-26T18:48:40+06:00",
-      "issued": "2024-05-26T18:48:40.337+06:00",
+      "effectiveDateTime": "2024-05-26T01:46:52+06:00",
+      "issued": "2024-05-26T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -8299,8 +8299,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-06-09T18:48:40+06:00",
-          "end": "2024-06-09T19:03:40+06:00"
+          "start": "2024-06-09T01:46:52+06:00",
+          "end": "2024-06-09T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -8308,8 +8308,8 @@
         }
       } ],
       "period": {
-        "start": "2024-06-09T18:48:40+06:00",
-        "end": "2024-06-09T19:03:40+06:00"
+        "start": "2024-06-09T01:46:52+06:00",
+        "end": "2024-06-09T02:01:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -8357,8 +8357,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-37fb-40d6f7e2885e"
       },
       "performedPeriod": {
-        "start": "2024-06-09T18:48:40+06:00",
-        "end": "2024-06-09T19:03:40+06:00"
+        "start": "2024-06-09T01:46:52+06:00",
+        "end": "2024-06-09T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -8397,8 +8397,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-37fb-40d6f7e2885e"
       },
       "performedPeriod": {
-        "start": "2024-06-09T18:48:40+06:00",
-        "end": "2024-06-09T19:03:40+06:00"
+        "start": "2024-06-09T01:46:52+06:00",
+        "end": "2024-06-09T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -8450,8 +8450,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-37fb-40d6f7e2885e"
       },
-      "effectiveDateTime": "2024-06-09T18:48:40+06:00",
-      "issued": "2024-06-09T18:48:40.337+06:00",
+      "effectiveDateTime": "2024-06-09T01:46:52+06:00",
+      "issued": "2024-06-09T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -8505,8 +8505,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-06-16T18:48:40+06:00",
-          "end": "2024-06-16T19:48:40+06:00"
+          "start": "2024-06-16T01:46:52+06:00",
+          "end": "2024-06-16T02:46:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999895797",
@@ -8514,8 +8514,8 @@
         }
       } ],
       "period": {
-        "start": "2024-06-16T18:48:40+06:00",
-        "end": "2024-06-16T19:48:40+06:00"
+        "start": "2024-06-16T01:46:52+06:00",
+        "end": "2024-06-16T02:46:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -8563,8 +8563,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9a0c-e5f42316c00d"
       },
       "performedPeriod": {
-        "start": "2024-06-16T18:48:40+06:00",
-        "end": "2024-06-16T19:03:40+06:00"
+        "start": "2024-06-16T01:46:52+06:00",
+        "end": "2024-06-16T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|ab1e9a87-beb2-38c7-90a8-da5c3a9d084d",
@@ -8603,8 +8603,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9a0c-e5f42316c00d"
       },
       "performedPeriod": {
-        "start": "2024-06-16T18:48:40+06:00",
-        "end": "2024-06-16T19:03:40+06:00"
+        "start": "2024-06-16T01:46:52+06:00",
+        "end": "2024-06-16T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|ab1e9a87-beb2-38c7-90a8-da5c3a9d084d",
@@ -8656,8 +8656,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-9a0c-e5f42316c00d"
       },
-      "effectiveDateTime": "2024-06-16T18:48:40+06:00",
-      "issued": "2024-06-16T18:48:40.337+06:00",
+      "effectiveDateTime": "2024-06-16T01:46:52+06:00",
+      "issued": "2024-06-16T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999895797",
         "display": "Dr. Neville893 Schoen8"
@@ -8711,8 +8711,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-07-28T18:48:40+06:00",
-          "end": "2024-07-28T19:03:40+06:00"
+          "start": "2024-07-28T01:46:52+06:00",
+          "end": "2024-07-28T02:01:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -8720,8 +8720,8 @@
         }
       } ],
       "period": {
-        "start": "2024-07-28T18:48:40+06:00",
-        "end": "2024-07-28T19:03:40+06:00"
+        "start": "2024-07-28T01:46:52+06:00",
+        "end": "2024-07-28T02:01:52+06:00"
       },
       "location": [ {
         "location": {
@@ -8762,8 +8762,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-5c30-3b27e718a656"
       },
       "performedPeriod": {
-        "start": "2024-07-28T18:48:40+06:00",
-        "end": "2024-07-28T19:03:40+06:00"
+        "start": "2024-07-28T01:46:52+06:00",
+        "end": "2024-07-28T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -8798,8 +8798,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-5c30-3b27e718a656"
       },
       "performedPeriod": {
-        "start": "2024-07-28T18:48:40+06:00",
-        "end": "2024-07-28T19:03:40+06:00"
+        "start": "2024-07-28T01:46:52+06:00",
+        "end": "2024-07-28T02:01:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -8847,8 +8847,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-5c30-3b27e718a656"
       },
-      "effectiveDateTime": "2024-07-28T18:48:40+06:00",
-      "issued": "2024-07-28T18:48:40.337+06:00",
+      "effectiveDateTime": "2024-07-28T01:46:52+06:00",
+      "issued": "2024-07-28T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -8902,8 +8902,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2026-02-01T18:48:40+06:00",
-          "end": "2026-02-01T19:31:13+06:00"
+          "start": "2026-02-01T01:46:52+06:00",
+          "end": "2026-02-01T02:29:25+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999981498",
@@ -8911,8 +8911,8 @@
         }
       } ],
       "period": {
-        "start": "2026-02-01T18:48:40+06:00",
-        "end": "2026-02-01T19:31:13+06:00"
+        "start": "2026-02-01T01:46:52+06:00",
+        "end": "2026-02-01T02:29:25+06:00"
       },
       "location": [ {
         "location": {
@@ -8970,8 +8970,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "onsetDateTime": "2026-02-01T19:31:13+06:00",
-      "recordedDate": "2026-02-01T19:31:13+06:00"
+      "onsetDateTime": "2026-02-01T02:29:25+06:00",
+      "recordedDate": "2026-02-01T02:29:25+06:00"
     },
     "request": {
       "method": "POST",
@@ -9018,8 +9018,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "onsetDateTime": "2026-02-01T19:31:13+06:00",
-      "recordedDate": "2026-02-01T19:31:13+06:00"
+      "onsetDateTime": "2026-02-01T02:29:25+06:00",
+      "recordedDate": "2026-02-01T02:29:25+06:00"
     },
     "request": {
       "method": "POST",
@@ -9066,9 +9066,9 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "onsetDateTime": "2026-02-01T21:21:57+06:00",
-      "abatementDateTime": "2026-02-15T20:13:12+06:00",
-      "recordedDate": "2026-02-01T21:21:57+06:00"
+      "onsetDateTime": "2026-02-01T04:20:09+06:00",
+      "abatementDateTime": "2026-02-15T03:11:24+06:00",
+      "recordedDate": "2026-02-01T04:20:09+06:00"
     },
     "request": {
       "method": "POST",
@@ -9104,8 +9104,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T18:48:40+06:00",
-      "issued": "2026-02-01T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-01T01:46:52+06:00",
+      "issued": "2026-02-01T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 164.3,
         "unit": "cm",
@@ -9144,8 +9144,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T18:48:40+06:00",
-      "issued": "2026-02-01T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-01T01:46:52+06:00",
+      "issued": "2026-02-01T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 3,
         "unit": "{score}",
@@ -9187,8 +9187,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T18:48:40+06:00",
-      "issued": "2026-02-01T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-01T01:46:52+06:00",
+      "issued": "2026-02-01T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 78.7,
         "unit": "kg",
@@ -9230,8 +9230,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T18:48:40+06:00",
-      "issued": "2026-02-01T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-01T01:46:52+06:00",
+      "issued": "2026-02-01T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 29.16,
         "unit": "kg/m2",
@@ -9273,8 +9273,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T18:48:40+06:00",
-      "issued": "2026-02-01T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-01T01:46:52+06:00",
+      "issued": "2026-02-01T01:46:52.576+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -9341,8 +9341,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T18:48:40+06:00",
-      "issued": "2026-02-01T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-01T01:46:52+06:00",
+      "issued": "2026-02-01T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 85,
         "unit": "/min",
@@ -9384,8 +9384,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T18:48:40+06:00",
-      "issued": "2026-02-01T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-01T01:46:52+06:00",
+      "issued": "2026-02-01T01:46:52.576+06:00",
       "valueQuantity": {
         "value": 13,
         "unit": "/min",
@@ -9427,8 +9427,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T18:48:40+06:00",
-      "issued": "2026-02-01T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-01T01:46:52+06:00",
+      "issued": "2026-02-01T01:46:52.576+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -9472,8 +9472,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T19:31:13+06:00",
-      "issued": "2026-02-01T19:31:13.337+06:00",
+      "effectiveDateTime": "2026-02-01T02:29:25+06:00",
+      "issued": "2026-02-01T02:29:25.576+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -9856,8 +9856,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T20:09:35+06:00",
-      "issued": "2026-02-01T20:09:35.337+06:00",
+      "effectiveDateTime": "2026-02-01T03:07:47+06:00",
+      "issued": "2026-02-01T03:07:47.576+06:00",
       "valueQuantity": {
         "value": 0,
         "unit": "{score}",
@@ -9899,8 +9899,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T20:45:50+06:00",
-      "issued": "2026-02-01T20:45:50.337+06:00",
+      "effectiveDateTime": "2026-02-01T03:44:02+06:00",
+      "issued": "2026-02-01T03:44:02.576+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -9942,8 +9942,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T21:21:57+06:00",
-      "issued": "2026-02-01T21:21:57.337+06:00",
+      "effectiveDateTime": "2026-02-01T04:20:09+06:00",
+      "issued": "2026-02-01T04:20:09.576+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -9979,8 +9979,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
       "performedPeriod": {
-        "start": "2026-02-01T18:48:40+06:00",
-        "end": "2026-02-01T19:31:13+06:00"
+        "start": "2026-02-01T01:46:52+06:00",
+        "end": "2026-02-01T02:29:25+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -10015,8 +10015,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
       "performedPeriod": {
-        "start": "2026-02-01T19:31:13+06:00",
-        "end": "2026-02-01T20:09:35+06:00"
+        "start": "2026-02-01T02:29:25+06:00",
+        "end": "2026-02-01T03:07:47+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -10051,8 +10051,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
       "performedPeriod": {
-        "start": "2026-02-01T20:09:35+06:00",
-        "end": "2026-02-01T20:19:38+06:00"
+        "start": "2026-02-01T03:07:47+06:00",
+        "end": "2026-02-01T03:17:50+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -10087,8 +10087,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
       "performedPeriod": {
-        "start": "2026-02-01T20:19:38+06:00",
-        "end": "2026-02-01T20:45:50+06:00"
+        "start": "2026-02-01T03:17:50+06:00",
+        "end": "2026-02-01T03:44:02+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -10123,8 +10123,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
       "performedPeriod": {
-        "start": "2026-02-01T20:45:50+06:00",
-        "end": "2026-02-01T20:58:14+06:00"
+        "start": "2026-02-01T03:44:02+06:00",
+        "end": "2026-02-01T03:56:26+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -10159,8 +10159,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
       "performedPeriod": {
-        "start": "2026-02-01T20:58:14+06:00",
-        "end": "2026-02-01T21:21:57+06:00"
+        "start": "2026-02-01T03:56:26+06:00",
+        "end": "2026-02-01T04:20:09+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -10195,8 +10195,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
       "performedPeriod": {
-        "start": "2026-02-01T21:21:57+06:00",
-        "end": "2026-02-01T21:34:53+06:00"
+        "start": "2026-02-01T04:20:09+06:00",
+        "end": "2026-02-01T04:33:05+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -10234,7 +10234,7 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "occurrenceDateTime": "2026-02-01T18:48:40+06:00",
+      "occurrenceDateTime": "2026-02-01T01:46:52+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6e394cee-dc9e-347a-9da1-7de7c803bda6",
@@ -10265,8 +10265,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T20:09:35+06:00",
-      "issued": "2026-02-01T20:09:35.337+06:00",
+      "effectiveDateTime": "2026-02-01T03:07:47+06:00",
+      "issued": "2026-02-01T03:07:47.576+06:00",
       "result": [ {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-d9df-7092f0c0651f",
         "display": "Total score [HARK]"
@@ -10296,8 +10296,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T20:45:50+06:00",
-      "issued": "2026-02-01T20:45:50.337+06:00",
+      "effectiveDateTime": "2026-02-01T03:44:02+06:00",
+      "issued": "2026-02-01T03:44:02.576+06:00",
       "result": [ {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-b1f3-161c8d65b3b4",
         "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
@@ -10327,8 +10327,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T21:21:57+06:00",
-      "issued": "2026-02-01T21:21:57.337+06:00",
+      "effectiveDateTime": "2026-02-01T04:20:09+06:00",
+      "issued": "2026-02-01T04:20:09.576+06:00",
       "result": [ {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-4216-9a0e4eb56419",
         "display": "Total score [AUDIT-C]"
@@ -10375,8 +10375,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-393a-36b880e643cc"
       },
-      "effectiveDateTime": "2026-02-01T18:48:40+06:00",
-      "issued": "2026-02-01T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-01T01:46:52+06:00",
+      "issued": "2026-02-01T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999981498",
         "display": "Dr. Marshall526 Jenkins714"
@@ -10430,8 +10430,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2026-02-15T18:48:40+06:00",
-          "end": "2026-02-15T20:13:12+06:00"
+          "start": "2026-02-15T01:46:52+06:00",
+          "end": "2026-02-15T03:11:24+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
@@ -10439,8 +10439,8 @@
         }
       } ],
       "period": {
-        "start": "2026-02-15T18:48:40+06:00",
-        "end": "2026-02-15T20:13:12+06:00"
+        "start": "2026-02-15T01:46:52+06:00",
+        "end": "2026-02-15T03:11:24+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -10488,8 +10488,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-4839-75c1bb9ae4c5"
       },
       "performedPeriod": {
-        "start": "2026-02-15T18:48:40+06:00",
-        "end": "2026-02-15T19:29:23+06:00"
+        "start": "2026-02-15T01:46:52+06:00",
+        "end": "2026-02-15T02:27:35+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -10524,8 +10524,8 @@
         "reference": "urn:uuid:cad9d78a-94c1-33b2-4839-75c1bb9ae4c5"
       },
       "performedPeriod": {
-        "start": "2026-02-15T19:29:23+06:00",
-        "end": "2026-02-15T20:13:12+06:00"
+        "start": "2026-02-15T02:27:35+06:00",
+        "end": "2026-02-15T03:11:24+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|f2f85e63-e43d-33fb-8755-0eee7d41e7e9",
@@ -10573,8 +10573,8 @@
       "encounter": {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-4839-75c1bb9ae4c5"
       },
-      "effectiveDateTime": "2026-02-15T18:48:40+06:00",
-      "issued": "2026-02-15T18:48:40.337+06:00",
+      "effectiveDateTime": "2026-02-15T01:46:52+06:00",
+      "issued": "2026-02-15T01:46:52.576+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999996496",
         "display": "Dr. Paris331 Ruecker817"
@@ -10589,10 +10589,10 @@
       "url": "DiagnosticReport"
     }
   }, {
-    "fullUrl": "urn:uuid:9aab3592-230a-23e6-04f7-88431b8bbfa5",
+    "fullUrl": "urn:uuid:9aab3592-230a-23e6-04f7-8843143cc8c3",
     "resource": {
       "resourceType": "Provenance",
-      "id": "9aab3592-230a-23e6-04f7-88431b8bbfa5",
+      "id": "9aab3592-230a-23e6-04f7-8843143cc8c3",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-provenance" ]
       },
@@ -10843,7 +10843,7 @@
       }, {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-f1d2-cffd6dd2dcc9"
       }, {
-        "reference": "urn:uuid:ccfd6a22-9f32-ec6d-65a5-6edde94a6942"
+        "reference": "urn:uuid:ccfd6a22-9f32-ec6d-65a5-6ecf4b5ca542"
       }, {
         "reference": "urn:uuid:cad9d78a-94c1-33b2-f798-a8a9a04089f2"
       }, {
@@ -11007,7 +11007,7 @@
       }, {
         "reference": "urn:uuid:200de521-f0b1-31ac-cd75-beabb755f6ba"
       } ],
-      "recorded": "2026-08-30T18:48:40.337+06:00",
+      "recorded": "2026-08-30T01:46:52.576+06:00",
       "agent": [ {
         "type": {
           "coding": [ {

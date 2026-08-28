@@ -190,8 +190,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2008-02-20T23:04:32+06:00",
-          "end": "2008-02-20T23:19:32+06:00"
+          "start": "2008-02-20T06:02:44+06:00",
+          "end": "2008-02-20T06:17:44+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
@@ -199,8 +199,8 @@
         }
       } ],
       "period": {
-        "start": "2008-02-20T23:04:32+06:00",
-        "end": "2008-02-20T23:19:32+06:00"
+        "start": "2008-02-20T06:02:44+06:00",
+        "end": "2008-02-20T06:17:44+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -225,10 +225,10 @@
       "url": "Encounter"
     }
   }, {
-    "fullUrl": "urn:uuid:b56d5778-3c05-5e1c-7f86-f5e07779f2e7",
+    "fullUrl": "urn:uuid:b56d5778-3c05-5e1c-7f12-06725779f2e7",
     "resource": {
       "resourceType": "CareTeam",
-      "id": "b56d5778-3c05-5e1c-7f86-f5e07779f2e7",
+      "id": "b56d5778-3c05-5e1c-7f12-06725779f2e7",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-careteam" ]
       },
@@ -240,7 +240,7 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8456-60d76ec60e5f"
       },
       "period": {
-        "start": "2008-02-20T23:04:32+06:00"
+        "start": "2008-02-20T06:02:44+06:00"
       },
       "participant": [ {
         "role": [ {
@@ -325,10 +325,10 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8456-60d76ec60e5f"
       },
       "period": {
-        "start": "2008-02-20T23:04:32+06:00"
+        "start": "2008-02-20T06:02:44+06:00"
       },
       "careTeam": [ {
-        "reference": "urn:uuid:b56d5778-3c05-5e1c-7f86-f5e07779f2e7"
+        "reference": "urn:uuid:b56d5778-3c05-5e1c-7f12-06725779f2e7"
       } ],
       "activity": [ {
         "detail": {
@@ -403,8 +403,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8456-60d76ec60e5f"
       },
-      "effectiveDateTime": "2008-02-20T23:04:32+06:00",
-      "issued": "2008-02-20T23:04:32.551+06:00",
+      "effectiveDateTime": "2008-02-20T06:02:44+06:00",
+      "issued": "2008-02-20T06:02:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -458,8 +458,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2008-03-03T04:41:32+06:00",
-          "end": "2008-03-03T05:07:58+06:00"
+          "start": "2008-03-02T11:39:44+06:00",
+          "end": "2008-03-02T12:06:10+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
@@ -467,8 +467,8 @@
         }
       } ],
       "period": {
-        "start": "2008-03-03T04:41:32+06:00",
-        "end": "2008-03-03T05:07:58+06:00"
+        "start": "2008-03-02T11:39:44+06:00",
+        "end": "2008-03-02T12:06:10+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -526,7 +526,7 @@
       "patient": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8f7f-4407ad4b9113"
       },
-      "recordedDate": "2008-03-03T04:41:32+06:00"
+      "recordedDate": "2008-03-02T11:39:44+06:00"
     },
     "request": {
       "method": "POST",
@@ -566,7 +566,7 @@
       "patient": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8f7f-4407ad4b9113"
       },
-      "recordedDate": "2008-03-03T04:41:32+06:00",
+      "recordedDate": "2008-03-02T11:39:44+06:00",
       "reaction": [ {
         "manifestation": [ {
           "coding": [ {
@@ -625,7 +625,7 @@
       "patient": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8f7f-4407ad4b9113"
       },
-      "recordedDate": "2008-03-03T04:41:32+06:00"
+      "recordedDate": "2008-03-02T11:39:44+06:00"
     },
     "request": {
       "method": "POST",
@@ -665,7 +665,7 @@
       "patient": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8f7f-4407ad4b9113"
       },
-      "recordedDate": "2008-03-03T04:41:32+06:00",
+      "recordedDate": "2008-03-02T11:39:44+06:00",
       "reaction": [ {
         "manifestation": [ {
           "coding": [ {
@@ -715,7 +715,7 @@
       "patient": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8f7f-4407ad4b9113"
       },
-      "recordedDate": "2008-03-03T04:41:32+06:00"
+      "recordedDate": "2008-03-02T11:39:44+06:00"
     },
     "request": {
       "method": "POST",
@@ -755,7 +755,7 @@
       "patient": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8f7f-4407ad4b9113"
       },
-      "recordedDate": "2008-03-03T04:41:32+06:00"
+      "recordedDate": "2008-03-02T11:39:44+06:00"
     },
     "request": {
       "method": "POST",
@@ -795,7 +795,7 @@
       "patient": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8f7f-4407ad4b9113"
       },
-      "recordedDate": "2008-03-03T04:41:32+06:00"
+      "recordedDate": "2008-03-02T11:39:44+06:00"
     },
     "request": {
       "method": "POST",
@@ -835,7 +835,7 @@
       "patient": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8f7f-4407ad4b9113"
       },
-      "recordedDate": "2008-03-03T04:41:32+06:00",
+      "recordedDate": "2008-03-02T11:39:44+06:00",
       "reaction": [ {
         "manifestation": [ {
           "coding": [ {
@@ -946,7 +946,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-d5c5-17038b556a26"
       },
-      "authoredOn": "2008-03-03T05:07:58+06:00",
+      "authoredOn": "2008-03-02T12:06:10+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -993,7 +993,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-d5c5-17038b556a26"
       },
-      "authoredOn": "2008-03-03T05:07:58+06:00",
+      "authoredOn": "2008-03-02T12:06:10+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -1045,15 +1045,15 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-d5c5-17038b556a26"
       },
-      "effectiveDateTime": "2008-03-03T04:41:32+06:00",
-      "issued": "2008-03-03T04:41:32.551+06:00",
+      "effectiveDateTime": "2008-03-02T11:39:44+06:00",
+      "issued": "2008-03-02T11:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMDgtMDMtMDMKCiMgQ2hpZWYgQ29tcGxhaW50Ci0gTmFzYWwgQ29uZ2VzdGlvbgoKCiMgSGlzdG9yeSBvZiBQcmVzZW50IElsbG5lc3MKQWx5c3NhOTcxIGlzIGEgMSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBmZW1hbGUuCgojIFNvY2lhbCBIaXN0b3J5CiBQYXRpZW50IGhhcyBuZXZlciBzbW9rZWQuCgoKUGF0aWVudCBjb21lcyBmcm9tIGEgbWlkZGxlIHNvY2lvZWNvbm9taWMgYmFja2dyb3VuZC4KClBhdGllbnQgY3VycmVudGx5IGhhcyBCbHVlIENyb3NzIEJsdWUgU2hpZWxkLgoKIyBBbGxlcmdpZXMKTm8gS25vd24gQWxsZXJnaWVzLgoKIyBNZWRpY2F0aW9ucwpObyBBY3RpdmUgTWVkaWNhdGlvbnMuCgojIEFzc2Vzc21lbnQgYW5kIFBsYW4KUGF0aWVudCBpcyBwcmVzZW50aW5nIHdpdGggYWxsZXJnaWMgZGlzcG9zaXRpb24gKGZpbmRpbmcpLCBtb2xkIChvcmdhbmlzbSksIGhvdXNlIGR1c3QgbWl0ZSAob3JnYW5pc20pLCBhbmltYWwgZGFuZGVyIChzdWJzdGFuY2UpLCBncmFzcyBwb2xsZW4gKHN1YnN0YW5jZSksIHRyZWUgcG9sbGVuIChzdWJzdGFuY2UpLCBhc3BpcmluLCB0cmVlIG51dCAoc3Vic3RhbmNlKS4gCgoKIyMgUGxhbgoKVGhlIHBhdGllbnQgd2FzIHByZXNjcmliZWQgdGhlIGZvbGxvd2luZyBtZWRpY2F0aW9uczoKLSBsb3JhdGFkaW5lIDUgbWcgY2hld2FibGUgdGFibGV0Ci0gbmRhMDIwODAwIDAuMyBtbCBlcGluZXBocmluZSAxIG1nL21sIGF1dG8taW5qZWN0b3IK"
+        "data": "CjIwMDgtMDMtMDIKCiMgQ2hpZWYgQ29tcGxhaW50Ci0gTmFzYWwgQ29uZ2VzdGlvbgoKCiMgSGlzdG9yeSBvZiBQcmVzZW50IElsbG5lc3MKQWx5c3NhOTcxIGlzIGEgMSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBmZW1hbGUuCgojIFNvY2lhbCBIaXN0b3J5CiBQYXRpZW50IGhhcyBuZXZlciBzbW9rZWQuCgoKUGF0aWVudCBjb21lcyBmcm9tIGEgbWlkZGxlIHNvY2lvZWNvbm9taWMgYmFja2dyb3VuZC4KClBhdGllbnQgY3VycmVudGx5IGhhcyBCbHVlIENyb3NzIEJsdWUgU2hpZWxkLgoKIyBBbGxlcmdpZXMKTm8gS25vd24gQWxsZXJnaWVzLgoKIyBNZWRpY2F0aW9ucwpObyBBY3RpdmUgTWVkaWNhdGlvbnMuCgojIEFzc2Vzc21lbnQgYW5kIFBsYW4KUGF0aWVudCBpcyBwcmVzZW50aW5nIHdpdGggYWxsZXJnaWMgZGlzcG9zaXRpb24gKGZpbmRpbmcpLCBtb2xkIChvcmdhbmlzbSksIGhvdXNlIGR1c3QgbWl0ZSAob3JnYW5pc20pLCBhbmltYWwgZGFuZGVyIChzdWJzdGFuY2UpLCBncmFzcyBwb2xsZW4gKHN1YnN0YW5jZSksIHRyZWUgcG9sbGVuIChzdWJzdGFuY2UpLCBhc3BpcmluLCB0cmVlIG51dCAoc3Vic3RhbmNlKS4gCgoKIyMgUGxhbgoKVGhlIHBhdGllbnQgd2FzIHByZXNjcmliZWQgdGhlIGZvbGxvd2luZyBtZWRpY2F0aW9uczoKLSBsb3JhdGFkaW5lIDUgbWcgY2hld2FibGUgdGFibGV0Ci0gbmRhMDIwODAwIDAuMyBtbCBlcGluZXBocmluZSAxIG1nL21sIGF1dG8taW5qZWN0b3IK"
       } ]
     },
     "request": {
@@ -1100,8 +1100,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2009-04-03T22:41:32+06:00",
-          "end": "2009-04-03T22:56:32+06:00"
+          "start": "2009-04-03T05:39:44+06:00",
+          "end": "2009-04-03T05:54:44+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
@@ -1109,8 +1109,8 @@
         }
       } ],
       "period": {
-        "start": "2009-04-03T22:41:32+06:00",
-        "end": "2009-04-03T22:56:32+06:00"
+        "start": "2009-04-03T05:39:44+06:00",
+        "end": "2009-04-03T05:54:44+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1175,9 +1175,9 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-7f2f-394c9bda18b0"
       },
-      "onsetDateTime": "2009-04-03T22:41:32+06:00",
-      "abatementDateTime": "2025-11-29T22:41:32+06:00",
-      "recordedDate": "2009-04-03T22:41:32+06:00"
+      "onsetDateTime": "2009-04-03T05:39:44+06:00",
+      "abatementDateTime": "2025-11-29T05:39:44+06:00",
+      "recordedDate": "2009-04-03T05:39:44+06:00"
     },
     "request": {
       "method": "POST",
@@ -1220,8 +1220,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-7f2f-394c9bda18b0"
       },
-      "effectiveDateTime": "2009-04-03T22:41:32+06:00",
-      "issued": "2009-04-03T22:41:32.551+06:00",
+      "effectiveDateTime": "2009-04-03T05:39:44+06:00",
+      "issued": "2009-04-03T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -1275,8 +1275,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2011-06-18T22:41:32+06:00",
-          "end": "2011-06-18T22:56:32+06:00"
+          "start": "2011-06-18T05:39:44+06:00",
+          "end": "2011-06-18T05:54:44+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
@@ -1284,8 +1284,8 @@
         }
       } ],
       "period": {
-        "start": "2011-06-18T22:41:32+06:00",
-        "end": "2011-06-18T22:56:32+06:00"
+        "start": "2011-06-18T05:39:44+06:00",
+        "end": "2011-06-18T05:54:44+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1350,19 +1350,19 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-c695-52f169321606"
       },
-      "onsetDateTime": "2011-06-18T22:41:32+06:00",
-      "abatementDateTime": "2026-04-14T11:41:32+06:00",
-      "recordedDate": "2011-06-18T22:41:32+06:00"
+      "onsetDateTime": "2011-06-18T05:39:44+06:00",
+      "abatementDateTime": "2026-04-13T18:39:44+06:00",
+      "recordedDate": "2011-06-18T05:39:44+06:00"
     },
     "request": {
       "method": "POST",
       "url": "Condition"
     }
   }, {
-    "fullUrl": "urn:uuid:a1b586dc-846f-7582-7408-be3ad485c6f0",
+    "fullUrl": "urn:uuid:a1b586dc-846f-7582-7408-be3900c80e70",
     "resource": {
       "resourceType": "CareTeam",
-      "id": "a1b586dc-846f-7582-7408-be3ad485c6f0",
+      "id": "a1b586dc-846f-7582-7408-be3900c80e70",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-careteam" ]
       },
@@ -1374,7 +1374,7 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-c695-52f169321606"
       },
       "period": {
-        "start": "2011-06-18T22:41:32+06:00"
+        "start": "2011-06-18T05:39:44+06:00"
       },
       "participant": [ {
         "role": [ {
@@ -1467,10 +1467,10 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-c695-52f169321606"
       },
       "period": {
-        "start": "2011-06-18T22:41:32+06:00"
+        "start": "2011-06-18T05:39:44+06:00"
       },
       "careTeam": [ {
-        "reference": "urn:uuid:a1b586dc-846f-7582-7408-be3ad485c6f0"
+        "reference": "urn:uuid:a1b586dc-846f-7582-7408-be3900c80e70"
       } ],
       "addresses": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-7537-c9a01fe3cb21"
@@ -1572,8 +1572,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-c695-52f169321606"
       },
-      "effectiveDateTime": "2011-06-18T22:41:32+06:00",
-      "issued": "2011-06-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2011-06-18T05:39:44+06:00",
+      "issued": "2011-06-18T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -1627,8 +1627,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2014-11-29T22:41:32+06:00",
-          "end": "2014-11-29T23:09:34+06:00"
+          "start": "2014-11-29T05:39:44+06:00",
+          "end": "2014-11-29T06:07:46+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
@@ -1636,8 +1636,8 @@
         }
       } ],
       "period": {
-        "start": "2014-11-29T22:41:32+06:00",
-        "end": "2014-11-29T23:09:34+06:00"
+        "start": "2014-11-29T05:39:44+06:00",
+        "end": "2014-11-29T06:07:46+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1702,9 +1702,9 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-1045-440fd6455617"
       },
-      "onsetDateTime": "2014-11-29T22:41:32+06:00",
-      "abatementDateTime": "2026-02-07T22:59:08+06:00",
-      "recordedDate": "2014-11-29T22:41:32+06:00"
+      "onsetDateTime": "2014-11-29T05:39:44+06:00",
+      "abatementDateTime": "2026-02-07T05:57:20+06:00",
+      "recordedDate": "2014-11-29T05:39:44+06:00"
     },
     "request": {
       "method": "POST",
@@ -1747,8 +1747,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-1045-440fd6455617"
       },
-      "effectiveDateTime": "2014-11-29T22:41:32+06:00",
-      "issued": "2014-11-29T22:41:32.551+06:00",
+      "effectiveDateTime": "2014-11-29T05:39:44+06:00",
+      "issued": "2014-11-29T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -1802,8 +1802,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2020-01-04T22:41:32+06:00",
-          "end": "2020-01-05T00:03:21+06:00"
+          "start": "2020-01-04T05:39:44+06:00",
+          "end": "2020-01-04T07:01:33+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
@@ -1811,8 +1811,8 @@
         }
       } ],
       "period": {
-        "start": "2020-01-04T22:41:32+06:00",
-        "end": "2020-01-05T00:03:21+06:00"
+        "start": "2020-01-04T05:39:44+06:00",
+        "end": "2020-01-04T07:01:33+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1877,9 +1877,9 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-fd57-045b7d18fae6"
       },
-      "onsetDateTime": "2020-01-04T22:41:32+06:00",
-      "abatementDateTime": "2026-02-07T22:59:08+06:00",
-      "recordedDate": "2020-01-04T22:41:32+06:00"
+      "onsetDateTime": "2020-01-04T05:39:44+06:00",
+      "abatementDateTime": "2026-02-07T05:57:20+06:00",
+      "recordedDate": "2020-01-04T05:39:44+06:00"
     },
     "request": {
       "method": "POST",
@@ -1922,8 +1922,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-fd57-045b7d18fae6"
       },
-      "effectiveDateTime": "2020-01-04T22:41:32+06:00",
-      "issued": "2020-01-04T22:41:32.551+06:00",
+      "effectiveDateTime": "2020-01-04T05:39:44+06:00",
+      "issued": "2020-01-04T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -1977,8 +1977,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2020-12-26T22:41:32+06:00",
-          "end": "2020-12-26T22:57:17+06:00"
+          "start": "2020-12-26T05:39:44+06:00",
+          "end": "2020-12-26T05:55:29+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
@@ -1986,8 +1986,8 @@
         }
       } ],
       "period": {
-        "start": "2020-12-26T22:41:32+06:00",
-        "end": "2020-12-26T22:57:17+06:00"
+        "start": "2020-12-26T05:39:44+06:00",
+        "end": "2020-12-26T05:55:29+06:00"
       },
       "location": [ {
         "location": {
@@ -2036,7 +2036,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0745-2b08fb3ec66b"
       },
-      "authoredOn": "2020-12-26T22:41:32+06:00",
+      "authoredOn": "2020-12-26T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -2087,7 +2087,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0745-2b08fb3ec66b"
       },
-      "authoredOn": "2020-12-26T22:41:32+06:00",
+      "authoredOn": "2020-12-26T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -2143,8 +2143,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0745-2b08fb3ec66b"
       },
-      "effectiveDateTime": "2020-12-26T22:41:32+06:00",
-      "issued": "2020-12-26T22:41:32.551+06:00",
+      "effectiveDateTime": "2020-12-26T05:39:44+06:00",
+      "issued": "2020-12-26T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -2198,8 +2198,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2022-01-01T22:41:32+06:00",
-          "end": "2022-01-01T22:57:30+06:00"
+          "start": "2022-01-01T05:39:44+06:00",
+          "end": "2022-01-01T05:55:42+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
@@ -2207,8 +2207,8 @@
         }
       } ],
       "period": {
-        "start": "2022-01-01T22:41:32+06:00",
-        "end": "2022-01-01T22:57:30+06:00"
+        "start": "2022-01-01T05:39:44+06:00",
+        "end": "2022-01-01T05:55:42+06:00"
       },
       "location": [ {
         "location": {
@@ -2266,8 +2266,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "onsetDateTime": "2022-01-01T22:41:32+06:00",
-      "recordedDate": "2022-01-01T22:41:32+06:00"
+      "onsetDateTime": "2022-01-01T05:39:44+06:00",
+      "recordedDate": "2022-01-01T05:39:44+06:00"
     },
     "request": {
       "method": "POST",
@@ -2303,8 +2303,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 166,
         "unit": "cm",
@@ -2343,8 +2343,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 4,
         "unit": "{score}",
@@ -2386,8 +2386,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 60,
         "unit": "kg",
@@ -2429,8 +2429,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 21.8,
         "unit": "kg/m2",
@@ -2472,8 +2472,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 70.286,
         "unit": "%",
@@ -2515,8 +2515,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -2583,8 +2583,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 69,
         "unit": "/min",
@@ -2626,8 +2626,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 13,
         "unit": "/min",
@@ -2669,8 +2669,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -2714,8 +2714,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:57:30+06:00",
-      "issued": "2022-01-01T22:57:30.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:55:42+06:00",
+      "issued": "2022-01-01T05:55:42.790+06:00",
       "valueQuantity": {
         "value": 3,
         "unit": "{score}",
@@ -2751,8 +2751,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
       "performedPeriod": {
-        "start": "2022-01-01T22:41:32+06:00",
-        "end": "2022-01-01T22:57:30+06:00"
+        "start": "2022-01-01T05:39:44+06:00",
+        "end": "2022-01-01T05:55:42+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -2787,8 +2787,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
       "performedPeriod": {
-        "start": "2022-01-01T22:57:30+06:00",
-        "end": "2022-01-01T23:08:20+06:00"
+        "start": "2022-01-01T05:55:42+06:00",
+        "end": "2022-01-01T06:06:32+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -2823,8 +2823,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
       "performedPeriod": {
-        "start": "2022-01-01T23:08:20+06:00",
-        "end": "2022-01-01T23:21:14+06:00"
+        "start": "2022-01-01T06:06:32+06:00",
+        "end": "2022-01-01T06:19:26+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -2859,8 +2859,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
       "performedPeriod": {
-        "start": "2022-01-01T23:21:14+06:00",
-        "end": "2022-01-01T23:30:41+06:00"
+        "start": "2022-01-01T06:19:26+06:00",
+        "end": "2022-01-01T06:28:53+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -2903,7 +2903,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "authoredOn": "2022-01-01T22:41:32+06:00",
+      "authoredOn": "2022-01-01T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -2954,7 +2954,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "authoredOn": "2022-01-01T22:41:32+06:00",
+      "authoredOn": "2022-01-01T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -2996,7 +2996,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "occurrenceDateTime": "2022-01-01T22:41:32+06:00",
+      "occurrenceDateTime": "2022-01-01T05:39:44+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -3027,8 +3027,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:57:30+06:00",
-      "issued": "2022-01-01T22:57:30.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:55:42+06:00",
+      "issued": "2022-01-01T05:55:42.790+06:00",
       "result": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8b37-bb324ec75c46",
         "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
@@ -3075,8 +3075,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0c2b-07e22b5ab493"
       },
-      "effectiveDateTime": "2022-01-01T22:41:32+06:00",
-      "issued": "2022-01-01T22:41:32.551+06:00",
+      "effectiveDateTime": "2022-01-01T05:39:44+06:00",
+      "issued": "2022-01-01T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -3130,8 +3130,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-01-07T22:41:32+06:00",
-          "end": "2023-01-07T22:56:32+06:00"
+          "start": "2023-01-07T05:39:44+06:00",
+          "end": "2023-01-07T05:54:44+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
@@ -3139,8 +3139,8 @@
         }
       } ],
       "period": {
-        "start": "2023-01-07T22:41:32+06:00",
-        "end": "2023-01-07T22:56:32+06:00"
+        "start": "2023-01-07T05:39:44+06:00",
+        "end": "2023-01-07T05:54:44+06:00"
       },
       "location": [ {
         "location": {
@@ -3198,9 +3198,9 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "onsetDateTime": "2023-01-07T23:58:21+06:00",
-      "abatementDateTime": "2024-01-13T23:54:14+06:00",
-      "recordedDate": "2023-01-07T23:58:21+06:00"
+      "onsetDateTime": "2023-01-07T06:56:33+06:00",
+      "abatementDateTime": "2024-01-13T06:52:26+06:00",
+      "recordedDate": "2023-01-07T06:56:33+06:00"
     },
     "request": {
       "method": "POST",
@@ -3247,9 +3247,9 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "onsetDateTime": "2023-01-08T00:16:03+06:00",
-      "abatementDateTime": "2023-01-21T23:10:02+06:00",
-      "recordedDate": "2023-01-08T00:16:03+06:00"
+      "onsetDateTime": "2023-01-07T07:14:15+06:00",
+      "abatementDateTime": "2023-01-21T06:08:14+06:00",
+      "recordedDate": "2023-01-07T07:14:15+06:00"
     },
     "request": {
       "method": "POST",
@@ -3285,8 +3285,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 166.6,
         "unit": "cm",
@@ -3325,8 +3325,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 3,
         "unit": "{score}",
@@ -3368,8 +3368,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 64.5,
         "unit": "kg",
@@ -3411,8 +3411,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 23.24,
         "unit": "kg/m2",
@@ -3454,8 +3454,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 77.038,
         "unit": "%",
@@ -3497,8 +3497,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -3565,8 +3565,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 93,
         "unit": "/min",
@@ -3608,8 +3608,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 13,
         "unit": "/min",
@@ -3651,8 +3651,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 8.9275,
         "unit": "10*3/uL",
@@ -3694,8 +3694,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 5.3132,
         "unit": "10*6/uL",
@@ -3737,8 +3737,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 12.362,
         "unit": "g/dL",
@@ -3780,8 +3780,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 49.276,
         "unit": "%",
@@ -3823,8 +3823,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 82.058,
         "unit": "fL",
@@ -3866,8 +3866,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 30.522,
         "unit": "pg",
@@ -3909,8 +3909,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 33.508,
         "unit": "g/dL",
@@ -3952,8 +3952,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 42.194,
         "unit": "fL",
@@ -3995,8 +3995,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 185.69,
         "unit": "10*3/uL",
@@ -4038,8 +4038,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 517.84,
         "unit": "fL",
@@ -4081,8 +4081,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 9.7151,
         "unit": "fL",
@@ -4124,8 +4124,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -4169,8 +4169,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T23:16:36+06:00",
-      "issued": "2023-01-07T23:16:36.551+06:00",
+      "effectiveDateTime": "2023-01-07T06:14:48+06:00",
+      "issued": "2023-01-07T06:14:48.790+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -4206,8 +4206,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
       "performedPeriod": {
-        "start": "2023-01-07T22:41:32+06:00",
-        "end": "2023-01-07T22:55:07+06:00"
+        "start": "2023-01-07T05:39:44+06:00",
+        "end": "2023-01-07T05:53:19+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -4242,8 +4242,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
       "performedPeriod": {
-        "start": "2023-01-07T22:55:07+06:00",
-        "end": "2023-01-07T23:16:36+06:00"
+        "start": "2023-01-07T05:53:19+06:00",
+        "end": "2023-01-07T06:14:48+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -4278,8 +4278,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
       "performedPeriod": {
-        "start": "2023-01-07T23:16:36+06:00",
-        "end": "2023-01-07T23:29:52+06:00"
+        "start": "2023-01-07T06:14:48+06:00",
+        "end": "2023-01-07T06:28:04+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -4314,8 +4314,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
       "performedPeriod": {
-        "start": "2023-01-07T23:29:52+06:00",
-        "end": "2023-01-07T23:58:21+06:00"
+        "start": "2023-01-07T06:28:04+06:00",
+        "end": "2023-01-07T06:56:33+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -4350,8 +4350,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
       "performedPeriod": {
-        "start": "2023-01-07T23:58:21+06:00",
-        "end": "2023-01-08T00:16:03+06:00"
+        "start": "2023-01-07T06:56:33+06:00",
+        "end": "2023-01-07T07:14:15+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -4390,8 +4390,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
       "performedPeriod": {
-        "start": "2023-01-08T00:16:03+06:00",
-        "end": "2023-01-08T00:34:22+06:00"
+        "start": "2023-01-07T07:14:15+06:00",
+        "end": "2023-01-07T07:32:34+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -4438,7 +4438,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "authoredOn": "2023-01-07T22:41:32+06:00",
+      "authoredOn": "2023-01-07T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -4489,7 +4489,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "authoredOn": "2023-01-07T22:41:32+06:00",
+      "authoredOn": "2023-01-07T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -4531,7 +4531,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "occurrenceDateTime": "2023-01-07T22:41:32+06:00",
+      "occurrenceDateTime": "2023-01-07T05:39:44+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -4565,7 +4565,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "occurrenceDateTime": "2023-01-07T22:41:32+06:00",
+      "occurrenceDateTime": "2023-01-07T05:39:44+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -4606,8 +4606,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|f1664435-2eca-3eff-bd1a-13701e7ad1bd",
         "display": "STANFORD HEALTH CARE"
@@ -4671,8 +4671,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T23:16:36+06:00",
-      "issued": "2023-01-07T23:16:36.551+06:00",
+      "effectiveDateTime": "2023-01-07T06:14:48+06:00",
+      "issued": "2023-01-07T06:14:48.790+06:00",
       "result": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-e33c-b0f16d2dd1d5",
         "display": "Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen]"
@@ -4719,8 +4719,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9daa-bc185645e3a2"
       },
-      "effectiveDateTime": "2023-01-07T22:41:32+06:00",
-      "issued": "2023-01-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-07T05:39:44+06:00",
+      "issued": "2023-01-07T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -4774,8 +4774,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-01-21T22:41:32+06:00",
-          "end": "2023-01-21T23:10:02+06:00"
+          "start": "2023-01-21T05:39:44+06:00",
+          "end": "2023-01-21T06:08:14+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
@@ -4783,8 +4783,8 @@
         }
       } ],
       "period": {
-        "start": "2023-01-21T22:41:32+06:00",
-        "end": "2023-01-21T23:10:02+06:00"
+        "start": "2023-01-21T05:39:44+06:00",
+        "end": "2023-01-21T06:08:14+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -4832,8 +4832,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9ed2-1556ad30121c"
       },
       "performedPeriod": {
-        "start": "2023-01-21T22:41:32+06:00",
-        "end": "2023-01-21T23:10:02+06:00"
+        "start": "2023-01-21T05:39:44+06:00",
+        "end": "2023-01-21T06:08:14+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|d11f97b5-721f-3bcd-8c00-973ba1f8f1b3",
@@ -4881,8 +4881,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-9ed2-1556ad30121c"
       },
-      "effectiveDateTime": "2023-01-21T22:41:32+06:00",
-      "issued": "2023-01-21T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-01-21T05:39:44+06:00",
+      "issued": "2023-01-21T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -4936,8 +4936,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-11-09T22:41:32+06:00",
-          "end": "2023-11-09T22:56:32+06:00"
+          "start": "2023-11-09T05:39:44+06:00",
+          "end": "2023-11-09T05:54:44+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
@@ -4945,8 +4945,8 @@
         }
       } ],
       "period": {
-        "start": "2023-11-09T22:41:32+06:00",
-        "end": "2023-11-09T22:56:32+06:00"
+        "start": "2023-11-09T05:39:44+06:00",
+        "end": "2023-11-09T05:54:44+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -5002,7 +5002,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-af2e-ab1a0dd3586e"
       },
-      "authoredOn": "2023-11-09T22:41:32+06:00",
+      "authoredOn": "2023-11-09T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
         "display": "Dr. Lynsey2 Lemke654"
@@ -5049,8 +5049,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-af2e-ab1a0dd3586e"
       },
-      "effectiveDateTime": "2023-11-09T22:41:32+06:00",
-      "issued": "2023-11-09T22:41:32.551+06:00",
+      "effectiveDateTime": "2023-11-09T05:39:44+06:00",
+      "issued": "2023-11-09T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994590",
         "display": "Dr. Lynsey2 Lemke654"
@@ -5104,8 +5104,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-01-13T22:41:32+06:00",
-          "end": "2024-01-13T22:56:32+06:00"
+          "start": "2024-01-13T05:39:44+06:00",
+          "end": "2024-01-13T05:54:44+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
@@ -5113,8 +5113,8 @@
         }
       } ],
       "period": {
-        "start": "2024-01-13T22:41:32+06:00",
-        "end": "2024-01-13T22:56:32+06:00"
+        "start": "2024-01-13T05:39:44+06:00",
+        "end": "2024-01-13T05:54:44+06:00"
       },
       "location": [ {
         "location": {
@@ -5161,8 +5161,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 166.9,
         "unit": "cm",
@@ -5201,8 +5201,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 3,
         "unit": "{score}",
@@ -5244,8 +5244,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 63.1,
         "unit": "kg",
@@ -5287,8 +5287,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 22.64,
         "unit": "kg/m2",
@@ -5330,8 +5330,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 68.631,
         "unit": "%",
@@ -5373,8 +5373,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -5441,8 +5441,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 81,
         "unit": "/min",
@@ -5484,8 +5484,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 16,
         "unit": "/min",
@@ -5527,8 +5527,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -5572,8 +5572,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T23:25:08+06:00",
-      "issued": "2024-01-13T23:25:08.551+06:00",
+      "effectiveDateTime": "2024-01-13T06:23:20+06:00",
+      "issued": "2024-01-13T06:23:20.790+06:00",
       "valueQuantity": {
         "value": 2,
         "unit": "{score}",
@@ -5609,8 +5609,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
       "performedPeriod": {
-        "start": "2024-01-13T22:41:32+06:00",
-        "end": "2024-01-13T22:56:20+06:00"
+        "start": "2024-01-13T05:39:44+06:00",
+        "end": "2024-01-13T05:54:32+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -5645,8 +5645,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
       "performedPeriod": {
-        "start": "2024-01-13T22:56:20+06:00",
-        "end": "2024-01-13T23:25:08+06:00"
+        "start": "2024-01-13T05:54:32+06:00",
+        "end": "2024-01-13T06:23:20+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -5681,8 +5681,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
       "performedPeriod": {
-        "start": "2024-01-13T23:25:08+06:00",
-        "end": "2024-01-13T23:38:01+06:00"
+        "start": "2024-01-13T06:23:20+06:00",
+        "end": "2024-01-13T06:36:13+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -5717,8 +5717,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
       "performedPeriod": {
-        "start": "2024-01-13T23:38:01+06:00",
-        "end": "2024-01-13T23:54:14+06:00"
+        "start": "2024-01-13T06:36:13+06:00",
+        "end": "2024-01-13T06:52:26+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -5753,8 +5753,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
       "performedPeriod": {
-        "start": "2024-01-13T23:54:14+06:00",
-        "end": "2024-01-14T00:03:32+06:00"
+        "start": "2024-01-13T06:52:26+06:00",
+        "end": "2024-01-13T07:01:44+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -5789,8 +5789,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
       "performedPeriod": {
-        "start": "2024-01-14T00:03:32+06:00",
-        "end": "2024-01-14T00:08:32+06:00"
+        "start": "2024-01-13T07:01:44+06:00",
+        "end": "2024-01-13T07:06:44+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -5833,7 +5833,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "authoredOn": "2024-01-13T22:41:32+06:00",
+      "authoredOn": "2024-01-13T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -5884,7 +5884,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "authoredOn": "2024-01-13T22:41:32+06:00",
+      "authoredOn": "2024-01-13T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -5926,7 +5926,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "occurrenceDateTime": "2024-01-13T22:41:32+06:00",
+      "occurrenceDateTime": "2024-01-13T05:39:44+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -5957,8 +5957,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T23:25:08+06:00",
-      "issued": "2024-01-13T23:25:08.551+06:00",
+      "effectiveDateTime": "2024-01-13T06:23:20+06:00",
+      "issued": "2024-01-13T06:23:20.790+06:00",
       "result": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-b2e1-0d2a37ec751d",
         "display": "Patient Health Questionnaire-9: Modified for Teens total score [Reported.PHQ.Teen]"
@@ -6005,8 +6005,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f38f-db8ccaf77fff"
       },
-      "effectiveDateTime": "2024-01-13T22:41:32+06:00",
-      "issued": "2024-01-13T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-13T05:39:44+06:00",
+      "issued": "2024-01-13T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -6060,8 +6060,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-01-27T22:41:32+06:00",
-          "end": "2024-01-27T23:27:40+06:00"
+          "start": "2024-01-27T05:39:44+06:00",
+          "end": "2024-01-27T06:25:52+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
@@ -6069,8 +6069,8 @@
         }
       } ],
       "period": {
-        "start": "2024-01-27T22:41:32+06:00",
-        "end": "2024-01-27T23:27:40+06:00"
+        "start": "2024-01-27T05:39:44+06:00",
+        "end": "2024-01-27T06:25:52+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -6118,8 +6118,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-3f47-d0d3a4b1ff68"
       },
       "performedPeriod": {
-        "start": "2024-01-27T22:41:32+06:00",
-        "end": "2024-01-27T23:27:40+06:00"
+        "start": "2024-01-27T05:39:44+06:00",
+        "end": "2024-01-27T06:25:52+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|d11f97b5-721f-3bcd-8c00-973ba1f8f1b3",
@@ -6167,8 +6167,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-3f47-d0d3a4b1ff68"
       },
-      "effectiveDateTime": "2024-01-27T22:41:32+06:00",
-      "issued": "2024-01-27T22:41:32.551+06:00",
+      "effectiveDateTime": "2024-01-27T05:39:44+06:00",
+      "issued": "2024-01-27T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -6222,8 +6222,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2025-01-18T22:41:32+06:00",
-          "end": "2025-01-18T23:24:54+06:00"
+          "start": "2025-01-18T05:39:44+06:00",
+          "end": "2025-01-18T06:23:06+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
@@ -6231,8 +6231,8 @@
         }
       } ],
       "period": {
-        "start": "2025-01-18T22:41:32+06:00",
-        "end": "2025-01-18T23:24:54+06:00"
+        "start": "2025-01-18T05:39:44+06:00",
+        "end": "2025-01-18T06:23:06+06:00"
       },
       "location": [ {
         "location": {
@@ -6290,8 +6290,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "onsetDateTime": "2025-01-18T23:24:54+06:00",
-      "recordedDate": "2025-01-18T23:24:54+06:00"
+      "onsetDateTime": "2025-01-18T06:23:06+06:00",
+      "recordedDate": "2025-01-18T06:23:06+06:00"
     },
     "request": {
       "method": "POST",
@@ -6338,9 +6338,9 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "onsetDateTime": "2025-01-18T23:24:54+06:00",
-      "abatementDateTime": "2026-01-24T23:40:28+06:00",
-      "recordedDate": "2025-01-18T23:24:54+06:00"
+      "onsetDateTime": "2025-01-18T06:23:06+06:00",
+      "abatementDateTime": "2026-01-24T06:38:40+06:00",
+      "recordedDate": "2025-01-18T06:23:06+06:00"
     },
     "request": {
       "method": "POST",
@@ -6387,8 +6387,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "onsetDateTime": "2025-01-18T23:24:54+06:00",
-      "recordedDate": "2025-01-18T23:24:54+06:00"
+      "onsetDateTime": "2025-01-18T06:23:06+06:00",
+      "recordedDate": "2025-01-18T06:23:06+06:00"
     },
     "request": {
       "method": "POST",
@@ -6435,8 +6435,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "onsetDateTime": "2025-01-18T23:24:54+06:00",
-      "recordedDate": "2025-01-18T23:24:54+06:00"
+      "onsetDateTime": "2025-01-18T06:23:06+06:00",
+      "recordedDate": "2025-01-18T06:23:06+06:00"
     },
     "request": {
       "method": "POST",
@@ -6472,8 +6472,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 167.1,
         "unit": "cm",
@@ -6512,8 +6512,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 2,
         "unit": "{score}",
@@ -6555,8 +6555,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 62.8,
         "unit": "kg",
@@ -6598,8 +6598,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 22.5,
         "unit": "kg/m2",
@@ -6641,8 +6641,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 63.677,
         "unit": "%",
@@ -6684,8 +6684,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -6752,8 +6752,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 88,
         "unit": "/min",
@@ -6795,8 +6795,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 16,
         "unit": "/min",
@@ -6838,8 +6838,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -6883,8 +6883,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T23:24:54+06:00",
-      "issued": "2025-01-18T23:24:54.551+06:00",
+      "effectiveDateTime": "2025-01-18T06:23:06+06:00",
+      "issued": "2025-01-18T06:23:06.790+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -7267,8 +7267,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T23:57:19+06:00",
-      "issued": "2025-01-18T23:57:19.551+06:00",
+      "effectiveDateTime": "2025-01-18T06:55:31+06:00",
+      "issued": "2025-01-18T06:55:31.790+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -7310,8 +7310,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-19T00:32:25+06:00",
-      "issued": "2025-01-19T00:32:25.551+06:00",
+      "effectiveDateTime": "2025-01-18T07:30:37+06:00",
+      "issued": "2025-01-18T07:30:37.790+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -7347,8 +7347,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
       "performedPeriod": {
-        "start": "2025-01-18T22:41:32+06:00",
-        "end": "2025-01-18T23:24:54+06:00"
+        "start": "2025-01-18T05:39:44+06:00",
+        "end": "2025-01-18T06:23:06+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -7383,8 +7383,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
       "performedPeriod": {
-        "start": "2025-01-18T23:24:54+06:00",
-        "end": "2025-01-18T23:35:05+06:00"
+        "start": "2025-01-18T06:23:06+06:00",
+        "end": "2025-01-18T06:33:17+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -7419,8 +7419,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
       "performedPeriod": {
-        "start": "2025-01-18T23:35:05+06:00",
-        "end": "2025-01-18T23:57:19+06:00"
+        "start": "2025-01-18T06:33:17+06:00",
+        "end": "2025-01-18T06:55:31+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -7455,8 +7455,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
       "performedPeriod": {
-        "start": "2025-01-18T23:57:19+06:00",
-        "end": "2025-01-19T00:11:55+06:00"
+        "start": "2025-01-18T06:55:31+06:00",
+        "end": "2025-01-18T07:10:07+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -7491,8 +7491,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
       "performedPeriod": {
-        "start": "2025-01-19T00:11:55+06:00",
-        "end": "2025-01-19T00:32:25+06:00"
+        "start": "2025-01-18T07:10:07+06:00",
+        "end": "2025-01-18T07:30:37+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -7535,7 +7535,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "authoredOn": "2025-01-18T22:41:32+06:00",
+      "authoredOn": "2025-01-18T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -7586,7 +7586,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "authoredOn": "2025-01-18T22:41:32+06:00",
+      "authoredOn": "2025-01-18T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -7628,7 +7628,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "occurrenceDateTime": "2025-01-18T22:41:32+06:00",
+      "occurrenceDateTime": "2025-01-18T05:39:44+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -7659,8 +7659,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T23:57:19+06:00",
-      "issued": "2025-01-18T23:57:19.551+06:00",
+      "effectiveDateTime": "2025-01-18T06:55:31+06:00",
+      "issued": "2025-01-18T06:55:31.790+06:00",
       "result": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-4d54-f4bb28639df7",
         "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
@@ -7690,8 +7690,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-19T00:32:25+06:00",
-      "issued": "2025-01-19T00:32:25.551+06:00",
+      "effectiveDateTime": "2025-01-18T07:30:37+06:00",
+      "issued": "2025-01-18T07:30:37.790+06:00",
       "result": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-1aac-29b34692a533",
         "display": "Total score [DAST-10]"
@@ -7738,8 +7738,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-46c7-022b034ccb15"
       },
-      "effectiveDateTime": "2025-01-18T22:41:32+06:00",
-      "issued": "2025-01-18T22:41:32.551+06:00",
+      "effectiveDateTime": "2025-01-18T05:39:44+06:00",
+      "issued": "2025-01-18T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -7793,8 +7793,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2026-01-24T22:41:32+06:00",
-          "end": "2026-01-24T23:40:28+06:00"
+          "start": "2026-01-24T05:39:44+06:00",
+          "end": "2026-01-24T06:38:40+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
@@ -7802,8 +7802,8 @@
         }
       } ],
       "period": {
-        "start": "2026-01-24T22:41:32+06:00",
-        "end": "2026-01-24T23:40:28+06:00"
+        "start": "2026-01-24T05:39:44+06:00",
+        "end": "2026-01-24T06:38:40+06:00"
       },
       "location": [ {
         "location": {
@@ -7861,8 +7861,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "onsetDateTime": "2026-01-24T23:40:28+06:00",
-      "recordedDate": "2026-01-24T23:40:28+06:00"
+      "onsetDateTime": "2026-01-24T06:38:40+06:00",
+      "recordedDate": "2026-01-24T06:38:40+06:00"
     },
     "request": {
       "method": "POST",
@@ -7909,8 +7909,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "onsetDateTime": "2026-01-24T23:40:28+06:00",
-      "recordedDate": "2026-01-24T23:40:28+06:00"
+      "onsetDateTime": "2026-01-24T06:38:40+06:00",
+      "recordedDate": "2026-01-24T06:38:40+06:00"
     },
     "request": {
       "method": "POST",
@@ -7946,8 +7946,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 167.2,
         "unit": "cm",
@@ -7986,8 +7986,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 3,
         "unit": "{score}",
@@ -8029,8 +8029,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 71.7,
         "unit": "kg",
@@ -8072,8 +8072,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 25.65,
         "unit": "kg/m2",
@@ -8115,8 +8115,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 83.002,
         "unit": "%",
@@ -8158,8 +8158,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -8226,8 +8226,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 75,
         "unit": "/min",
@@ -8269,8 +8269,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "valueQuantity": {
         "value": 13,
         "unit": "/min",
@@ -8312,8 +8312,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -8357,8 +8357,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T23:40:28+06:00",
-      "issued": "2026-01-24T23:40:28.551+06:00",
+      "effectiveDateTime": "2026-01-24T06:38:40+06:00",
+      "issued": "2026-01-24T06:38:40.790+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -8741,8 +8741,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-25T00:00:16+06:00",
-      "issued": "2026-01-25T00:00:16.551+06:00",
+      "effectiveDateTime": "2026-01-24T06:58:28+06:00",
+      "issued": "2026-01-24T06:58:28.790+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -8784,8 +8784,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-25T00:25:46+06:00",
-      "issued": "2026-01-25T00:25:46.551+06:00",
+      "effectiveDateTime": "2026-01-24T07:23:58+06:00",
+      "issued": "2026-01-24T07:23:58.790+06:00",
       "valueQuantity": {
         "value": 0,
         "unit": "{score}",
@@ -8827,8 +8827,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-25T01:01:34+06:00",
-      "issued": "2026-01-25T01:01:34.551+06:00",
+      "effectiveDateTime": "2026-01-24T07:59:46+06:00",
+      "issued": "2026-01-24T07:59:46.790+06:00",
       "valueQuantity": {
         "value": 2,
         "unit": "{score}",
@@ -8870,8 +8870,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-25T01:35:23+06:00",
-      "issued": "2026-01-25T01:35:23.551+06:00",
+      "effectiveDateTime": "2026-01-24T08:33:35+06:00",
+      "issued": "2026-01-24T08:33:35.790+06:00",
       "valueQuantity": {
         "value": 1,
         "unit": "{score}",
@@ -8907,8 +8907,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
       "performedPeriod": {
-        "start": "2026-01-24T22:41:32+06:00",
-        "end": "2026-01-24T23:40:28+06:00"
+        "start": "2026-01-24T05:39:44+06:00",
+        "end": "2026-01-24T06:38:40+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -8943,8 +8943,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
       "performedPeriod": {
-        "start": "2026-01-24T23:40:28+06:00",
-        "end": "2026-01-25T00:00:16+06:00"
+        "start": "2026-01-24T06:38:40+06:00",
+        "end": "2026-01-24T06:58:28+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -8979,8 +8979,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
       "performedPeriod": {
-        "start": "2026-01-25T00:00:16+06:00",
-        "end": "2026-01-25T00:25:46+06:00"
+        "start": "2026-01-24T06:58:28+06:00",
+        "end": "2026-01-24T07:23:58+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -9015,8 +9015,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
       "performedPeriod": {
-        "start": "2026-01-25T00:25:46+06:00",
-        "end": "2026-01-25T00:36:22+06:00"
+        "start": "2026-01-24T07:23:58+06:00",
+        "end": "2026-01-24T07:34:34+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -9051,8 +9051,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
       "performedPeriod": {
-        "start": "2026-01-25T00:36:22+06:00",
-        "end": "2026-01-25T01:01:34+06:00"
+        "start": "2026-01-24T07:34:34+06:00",
+        "end": "2026-01-24T07:59:46+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -9087,8 +9087,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
       "performedPeriod": {
-        "start": "2026-01-25T01:01:34+06:00",
-        "end": "2026-01-25T01:12:34+06:00"
+        "start": "2026-01-24T07:59:46+06:00",
+        "end": "2026-01-24T08:10:46+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -9123,8 +9123,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
       "performedPeriod": {
-        "start": "2026-01-25T01:12:34+06:00",
-        "end": "2026-01-25T01:35:23+06:00"
+        "start": "2026-01-24T08:10:46+06:00",
+        "end": "2026-01-24T08:33:35+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -9159,8 +9159,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
       "performedPeriod": {
-        "start": "2026-01-25T01:35:23+06:00",
-        "end": "2026-01-25T01:52:22+06:00"
+        "start": "2026-01-24T08:33:35+06:00",
+        "end": "2026-01-24T08:50:34+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -9203,7 +9203,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "authoredOn": "2026-01-24T22:41:32+06:00",
+      "authoredOn": "2026-01-24T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -9254,7 +9254,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "authoredOn": "2026-01-24T22:41:32+06:00",
+      "authoredOn": "2026-01-24T05:39:44+06:00",
       "requester": {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -9296,7 +9296,7 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "occurrenceDateTime": "2026-01-24T22:41:32+06:00",
+      "occurrenceDateTime": "2026-01-24T05:39:44+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|6700c70b-6981-31a9-b860-d57a4c9c8e17",
@@ -9327,8 +9327,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-25T00:00:16+06:00",
-      "issued": "2026-01-25T00:00:16.551+06:00",
+      "effectiveDateTime": "2026-01-24T06:58:28+06:00",
+      "issued": "2026-01-24T06:58:28.790+06:00",
       "result": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-da22-5b4997ded679",
         "display": "Generalized anxiety disorder 7 item (GAD-7) total score [Reported.PHQ]"
@@ -9358,8 +9358,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-25T00:25:46+06:00",
-      "issued": "2026-01-25T00:25:46.551+06:00",
+      "effectiveDateTime": "2026-01-24T07:23:58+06:00",
+      "issued": "2026-01-24T07:23:58.790+06:00",
       "result": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-3547-dafa552d168a",
         "display": "Total score [HARK]"
@@ -9389,8 +9389,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-25T01:01:34+06:00",
-      "issued": "2026-01-25T01:01:34.551+06:00",
+      "effectiveDateTime": "2026-01-24T07:59:46+06:00",
+      "issued": "2026-01-24T07:59:46.790+06:00",
       "result": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-6c63-0fc4f7501516",
         "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
@@ -9420,8 +9420,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-25T01:35:23+06:00",
-      "issued": "2026-01-25T01:35:23.551+06:00",
+      "effectiveDateTime": "2026-01-24T08:33:35+06:00",
+      "issued": "2026-01-24T08:33:35.790+06:00",
       "result": [ {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-752d-ce1bfac3d9c6",
         "display": "Total score [AUDIT-C]"
@@ -9468,8 +9468,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-f2db-15b9146ff686"
       },
-      "effectiveDateTime": "2026-01-24T22:41:32+06:00",
-      "issued": "2026-01-24T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-01-24T05:39:44+06:00",
+      "issued": "2026-01-24T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999944199",
         "display": "Dr. Elvin140 Marks830"
@@ -9523,8 +9523,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2026-02-07T22:41:32+06:00",
-          "end": "2026-02-07T22:59:08+06:00"
+          "start": "2026-02-07T05:39:44+06:00",
+          "end": "2026-02-07T05:57:20+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
@@ -9532,8 +9532,8 @@
         }
       } ],
       "period": {
-        "start": "2026-02-07T22:41:32+06:00",
-        "end": "2026-02-07T22:59:08+06:00"
+        "start": "2026-02-07T05:39:44+06:00",
+        "end": "2026-02-07T05:57:20+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -9581,8 +9581,8 @@
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0ff6-6e4b92d1c195"
       },
       "performedPeriod": {
-        "start": "2026-02-07T22:41:32+06:00",
-        "end": "2026-02-07T22:59:08+06:00"
+        "start": "2026-02-07T05:39:44+06:00",
+        "end": "2026-02-07T05:57:20+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|d11f97b5-721f-3bcd-8c00-973ba1f8f1b3",
@@ -9630,8 +9630,8 @@
       "encounter": {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-0ff6-6e4b92d1c195"
       },
-      "effectiveDateTime": "2026-02-07T22:41:32+06:00",
-      "issued": "2026-02-07T22:41:32.551+06:00",
+      "effectiveDateTime": "2026-02-07T05:39:44+06:00",
+      "issued": "2026-02-07T05:39:44.790+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999995092",
         "display": "Dr. Cristi782 Leannon79"
@@ -9646,10 +9646,10 @@
       "url": "DiagnosticReport"
     }
   }, {
-    "fullUrl": "urn:uuid:4dae3c00-c789-4c4d-04f7-889b39843591",
+    "fullUrl": "urn:uuid:4dae3c00-c789-4c4d-04f7-889b32353eaf",
     "resource": {
       "resourceType": "Provenance",
-      "id": "4dae3c00-c789-4c4d-04f7-889b39843591",
+      "id": "4dae3c00-c789-4c4d-04f7-889b32353eaf",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-provenance" ]
       },
@@ -9658,7 +9658,7 @@
       }, {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-8456-60d76ec60e5f"
       }, {
-        "reference": "urn:uuid:b56d5778-3c05-5e1c-7f86-f5e07779f2e7"
+        "reference": "urn:uuid:b56d5778-3c05-5e1c-7f12-06725779f2e7"
       }, {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-7cd2-0696000cb4a8"
       }, {
@@ -9698,7 +9698,7 @@
       }, {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-7537-c9a01fe3cb21"
       }, {
-        "reference": "urn:uuid:a1b586dc-846f-7582-7408-be3ad485c6f0"
+        "reference": "urn:uuid:a1b586dc-846f-7582-7408-be3900c80e70"
       }, {
         "reference": "urn:uuid:245b5ac1-e700-c7e5-1f7c-0c5a6f375123"
       }, {
@@ -10030,7 +10030,7 @@
       }, {
         "reference": "urn:uuid:deef0a20-a758-8dfa-652e-d8275e41b74a"
       } ],
-      "recorded": "2026-08-29T22:41:32.551+06:00",
+      "recorded": "2026-08-29T05:39:44.790+06:00",
       "agent": [ {
         "type": {
           "coding": [ {

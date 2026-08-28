@@ -94,7 +94,7 @@
               <templateId root="2.16.840.1.113883.10.20.22.4.49"/>
               <id root="b53d1d00-0d43-cb5c-4686-0e8a3987fba9"/>
               <code code="185349003" codeSystem="2.16.840.1.113883.6.96" displayName="Encounter for check up"/>
-              <effectiveTime value="20210629190457"/>
+              <effectiveTime value="20210629020309"/>
             </encounter>
           </entry>
         </section>

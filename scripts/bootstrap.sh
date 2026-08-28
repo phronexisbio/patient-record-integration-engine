@@ -56,24 +56,8 @@ done
 #    committed fixtures, not a fresh Synthea draw)
 # ---------------------------------------------------------------------------
 if [ "${REGENERATE_SYNTHEA:-0}" = "1" ] || [ ! -d data/synthea_raw/fhir ] || [ -z "$(ls -A data/synthea_raw/fhir 2>/dev/null)" ]; then
-  log "Generating synthetic cohort with Synthea (pinned version, fixed seed)"
-  SYNTHEA_JAR="${SYNTHEA_JAR:-.synthea_bin/synthea-with-dependencies.jar}"
-  if [ ! -f "$SYNTHEA_JAR" ]; then
-    scripts/fetch_synthea.sh
-  fi
-  SEED="$(python3 -c 'import sys; sys.path.insert(0, "src"); from common.config import RANDOM_SEED, SYNTHEA_POPULATION_SIZE, SYNTHEA_STATE; print(RANDOM_SEED, SYNTHEA_POPULATION_SIZE, SYNTHEA_STATE)')"
-  read -r SEED_VAL POP_VAL STATE_VAL <<< "$SEED"
-  rm -rf data/synthea_raw
-  java -jar "$SYNTHEA_JAR" \
-    -s "$SEED_VAL" -cs "$SEED_VAL" -p "$POP_VAL" \
-    --exporter.baseDirectory="data/synthea_raw/" \
-    --exporter.fhir.export=true \
-    --exporter.fhir.excluded_resources="ExplanationOfBenefit,Claim,DocumentReference" \
-    --exporter.hospital.fhir.export=false \
-    --exporter.practitioner.fhir.export=false \
-    --exporter.csv.export=false \
-    --exporter.years_of_history=5 \
-    "$STATE_VAL"
+  log "Generating synthetic cohort with Synthea (pinned version, fixed seed, fixed reference date)"
+  scripts/generate_synthea_cohort.sh
   log "Deriving HL7v2/CCDA fixtures from the synthetic cohort"
   uv run python scripts/generate_fixtures.py
 else

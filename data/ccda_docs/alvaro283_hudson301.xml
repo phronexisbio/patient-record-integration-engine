@@ -25,7 +25,7 @@
           <family>Hudson301</family>
         </name>
         <administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1"/>
-        <birthTime value="19740205"/>
+        <birthTime value="19740204"/>
       </patient>
     </patientRole>
   </recordTarget>
@@ -43,7 +43,7 @@
                   <templateId root="2.16.840.1.113883.10.20.22.4.4"/>
                   <code code="55607006" codeSystem="2.16.840.1.113883.6.96" displayName="Problem"/>
                   <effectiveTime>
-                    <low value="19920331"/>
+                    <low value="19920330"/>
                   </effectiveTime>
                   <value xsi:type="CD" code="224299000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Received higher education (finding)"/>
                 </observation>
@@ -62,7 +62,7 @@
               <templateId root="2.16.840.1.113883.10.20.22.4.16"/>
               <statusCode code="completed"/>
               <effectiveTime>
-                <low value="20210622"/>
+                <low value="20210621"/>
               </effectiveTime>
               <consumable>
                 <manufacturedProduct classCode="MANU">
@@ -94,7 +94,7 @@
               <templateId root="2.16.840.1.113883.10.20.22.4.49"/>
               <id root="1984dc2c-3b9b-3612-33ab-166bfd8eae48"/>
               <code code="185349003" codeSystem="2.16.840.1.113883.6.96" displayName="Encounter for check up"/>
-              <effectiveTime value="19920331142241"/>
+              <effectiveTime value="19920330212053"/>
             </encounter>
           </entry>
         </section>

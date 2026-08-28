@@ -23,47 +23,21 @@ committed to data/hl7v2_feeds/ and data/ccda_docs/ as a fixed fixture set.
 
 from __future__ import annotations
 
-import json
 import os
 import sys
-from collections import Counter
-from datetime import datetime, timezone
 from xml.sax.saxutils import escape
 
 from hl7apy.core import Message
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
-from common.config import SYNTHEA_RAW_DIR, HL7V2_FEEDS_DIR, CCDA_DOCS_DIR  # noqa: E402
-
-FHIR_DIR = os.path.join(SYNTHEA_RAW_DIR, "fhir")
-
-
-def load_bundle(filename: str) -> dict:
-    with open(os.path.join(FHIR_DIR, filename), encoding="utf-8") as fh:
-        return json.load(fh)
-
-
-def resources_of_type(bundle: dict, resource_type: str) -> list[dict]:
-    return [e["resource"] for e in bundle["entry"] if e["resource"]["resourceType"] == resource_type]
-
-
-def select_patients(limit: int = 5) -> list[str]:
-    """Deterministic selection: sorted filenames, alive patients with
-    >=3 encounters, >=1 condition, >=1 medication request."""
-    candidates = []
-    for filename in sorted(os.listdir(FHIR_DIR)):
-        if not filename.endswith(".json"):
-            continue
-        bundle = load_bundle(filename)
-        patient = resources_of_type(bundle, "Patient")[0]
-        if "deceasedDateTime" in patient or "deceasedBoolean" in patient:
-            continue
-        counts = Counter(e["resource"]["resourceType"] for e in bundle["entry"])
-        if counts.get("Encounter", 0) >= 3 and counts.get("Condition", 0) >= 1 and counts.get("MedicationRequest", 0) >= 1:
-            candidates.append(filename)
-        if len(candidates) == limit:
-            break
-    return candidates
+from common.config import HL7V2_FEEDS_DIR, CCDA_DOCS_DIR  # noqa: E402
+from common.fixture_selection import (  # noqa: E402
+    FHIR_DIR,
+    load_bundle,
+    resources_of_type,
+    select_patients,
+    base_name_for,
+)
 
 
 def get_identifier(patient: dict, type_code: str) -> str | None:
@@ -482,8 +456,7 @@ def main() -> None:
         identity = patient_identity(patient)
         identity = apply_discrepancy_profile(index, identity)
 
-        slug = filename[: -len(".json")].split("_")
-        base_name = "_".join(slug[:2]).lower()
+        base_name = base_name_for(filename)
 
         control_id = f"{base_name}-adt"
         adt_msg = build_adt_a01(identity, control_id=control_id)

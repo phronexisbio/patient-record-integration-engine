@@ -96,7 +96,7 @@
         "use": "home"
       } ],
       "gender": "male",
-      "birthDate": "2016-07-23",
+      "birthDate": "2016-07-22",
       "address": [ {
         "extension": [ {
           "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
@@ -139,181 +139,6 @@
       "url": "Patient"
     }
   }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-dc4e-7ff512a3ec86",
-    "resource": {
-      "resourceType": "Encounter",
-      "id": "3c13f8aa-9bfe-1069-dc4e-7ff512a3ec86",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter" ]
-      },
-      "identifier": [ {
-        "use": "official",
-        "system": "https://github.com/synthetichealth/synthea",
-        "value": "3c13f8aa-9bfe-1069-dc4e-7ff512a3ec86"
-      } ],
-      "status": "finished",
-      "class": {
-        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
-        "code": "AMB"
-      },
-      "type": [ {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "185345009",
-          "display": "Encounter for symptom (procedure)"
-        } ],
-        "text": "Encounter for symptom (procedure)"
-      } ],
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47",
-        "display": "Moshe758 Gulgowski816"
-      },
-      "participant": [ {
-        "type": [ {
-          "coding": [ {
-            "system": "http://terminology.hl7.org/CodeSystem/v3-ParticipationType",
-            "code": "PPRF",
-            "display": "primary performer"
-          } ],
-          "text": "primary performer"
-        } ],
-        "period": {
-          "start": "2021-08-02T07:31:48+06:00",
-          "end": "2021-08-02T07:46:48+06:00"
-        },
-        "individual": {
-          "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994194",
-          "display": "Dr. Silva841 Grimes165"
-        }
-      } ],
-      "period": {
-        "start": "2021-08-02T07:31:48+06:00",
-        "end": "2021-08-02T07:46:48+06:00"
-      },
-      "reasonCode": [ {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "65363002",
-          "display": "Otitis media (disorder)"
-        } ]
-      } ],
-      "location": [ {
-        "location": {
-          "reference": "Location?identifier=https://github.com/synthetichealth/synthea|c9417148-bdee-3a02-bd00-01d6b6c823d8",
-          "display": "ANNA JAQUES HOSPITAL SUBACUTE UNIT"
-        }
-      } ],
-      "serviceProvider": {
-        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|18a96051-91f4-3cba-af96-056ea14dfee0",
-        "display": "ANNA JAQUES HOSPITAL SUBACUTE UNIT"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Encounter"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-d35c-9a5bcdd8641a",
-    "resource": {
-      "resourceType": "Condition",
-      "id": "3c13f8aa-9bfe-1069-d35c-9a5bcdd8641a",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-condition-encounter-diagnosis" ]
-      },
-      "clinicalStatus": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
-          "code": "resolved"
-        } ]
-      },
-      "verificationStatus": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
-          "code": "confirmed"
-        } ]
-      },
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
-          "code": "encounter-diagnosis",
-          "display": "Encounter Diagnosis"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "65363002",
-          "display": "Otitis media (disorder)"
-        } ],
-        "text": "Otitis media (disorder)"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-dc4e-7ff512a3ec86"
-      },
-      "onsetDateTime": "2021-08-02T07:31:48+06:00",
-      "abatementDateTime": "2021-09-04T07:31:48+06:00",
-      "recordedDate": "2021-08-02T07:31:48+06:00"
-    },
-    "request": {
-      "method": "POST",
-      "url": "Condition"
-    }
-  }, {
-    "fullUrl": "urn:uuid:2f95f73d-0e15-3fb6-fb77-ed40b8c740ad",
-    "resource": {
-      "resourceType": "DiagnosticReport",
-      "id": "2f95f73d-0e15-3fb6-fb77-ed40b8c740ad",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-diagnosticreport-note" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "34117-2",
-          "display": "History and physical note"
-        }, {
-          "system": "http://loinc.org",
-          "code": "51847-2",
-          "display": "Evaluation + Plan note"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "34117-2",
-          "display": "History and physical note"
-        }, {
-          "system": "http://loinc.org",
-          "code": "51847-2",
-          "display": "Evaluation + Plan note"
-        } ]
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-dc4e-7ff512a3ec86"
-      },
-      "effectiveDateTime": "2021-08-02T07:31:48+06:00",
-      "issued": "2021-08-02T07:31:48.004+06:00",
-      "performer": [ {
-        "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994194",
-        "display": "Dr. Silva841 Grimes165"
-      } ],
-      "presentedForm": [ {
-        "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMjEtMDgtMDIKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLgoKIyBTb2NpYWwgSGlzdG9yeQogUGF0aWVudCBoYXMgbmV2ZXIgc21va2VkLgoKClBhdGllbnQgY29tZXMgZnJvbSBhIGhpZ2ggc29jaW9lY29ub21pYyBiYWNrZ3JvdW5kLgoKUGF0aWVudCBjdXJyZW50bHkgaGFzIEJsdWUgQ3Jvc3MgQmx1ZSBTaGllbGQuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgpQYXRpZW50IGlzIHByZXNlbnRpbmcgd2l0aCBvdGl0aXMgbWVkaWEgKGRpc29yZGVyKS4gCgoKIyMgUGxhbgoK"
-      } ]
-    },
-    "request": {
-      "method": "POST",
-      "url": "DiagnosticReport"
-    }
-  }, {
     "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe",
     "resource": {
       "resourceType": "Encounter",
@@ -353,8 +178,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2021-09-04T07:31:48+06:00",
-          "end": "2021-09-04T07:46:48+06:00"
+          "start": "2021-09-03T14:30:00+06:00",
+          "end": "2021-09-03T14:45:00+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994194",
@@ -362,8 +187,8 @@
         }
       } ],
       "period": {
-        "start": "2021-09-04T07:31:48+06:00",
-        "end": "2021-09-04T07:46:48+06:00"
+        "start": "2021-09-03T14:30:00+06:00",
+        "end": "2021-09-03T14:45:00+06:00"
       },
       "location": [ {
         "location": {
@@ -421,1008 +246,13 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
       },
-      "onsetDateTime": "2021-09-04T07:31:48+06:00",
-      "abatementDateTime": "2025-07-26T07:31:48+06:00",
-      "recordedDate": "2021-09-04T07:31:48+06:00"
+      "onsetDateTime": "2021-09-03T14:30:00+06:00",
+      "abatementDateTime": "2025-07-25T14:30:00+06:00",
+      "recordedDate": "2021-09-03T14:30:00+06:00"
     },
     "request": {
       "method": "POST",
       "url": "Condition"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-b591-ddca54901694",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-b591-ddca54901694",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-body-height" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "vital-signs",
-          "display": "Vital signs"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "8302-2",
-          "display": "Body Height"
-        } ],
-        "text": "Body Height"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 109.5,
-        "unit": "cm",
-        "system": "http://unitsofmeasure.org",
-        "code": "cm"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-d761-98a51790de4e",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-d761-98a51790de4e",
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "vital-signs",
-          "display": "Vital signs"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "72514-3",
-          "display": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
-        } ],
-        "text": "Pain severity - 0-10 verbal numeric rating [Score] - Reported"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 1,
-        "unit": "{score}",
-        "system": "http://unitsofmeasure.org",
-        "code": "{score}"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-2677-4c29a99523a5",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-2677-4c29a99523a5",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-body-weight" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "vital-signs",
-          "display": "Vital signs"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "29463-7",
-          "display": "Body Weight"
-        } ],
-        "text": "Body Weight"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 16.7,
-        "unit": "kg",
-        "system": "http://unitsofmeasure.org",
-        "code": "kg"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-fd64-4e9c0b99ce73",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-fd64-4e9c0b99ce73",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-bmi" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "vital-signs",
-          "display": "Vital signs"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "39156-5",
-          "display": "Body mass index (BMI) [Ratio]"
-        } ],
-        "text": "Body mass index (BMI) [Ratio]"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 13.92,
-        "unit": "kg/m2",
-        "system": "http://unitsofmeasure.org",
-        "code": "kg/m2"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-4e27-b7cc2fe09655",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-4e27-b7cc2fe09655",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/pediatric-bmi-for-age" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "vital-signs",
-          "display": "Vital signs"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "59576-9",
-          "display": "Body mass index (BMI) [Percentile] Per age and sex"
-        } ],
-        "text": "Body mass index (BMI) [Percentile] Per age and sex"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 6.3476,
-        "unit": "%",
-        "system": "http://unitsofmeasure.org",
-        "code": "%"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-1fa6-7e6c67149766",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-1fa6-7e6c67149766",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-blood-pressure" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "vital-signs",
-          "display": "Vital signs"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "85354-9",
-          "display": "Blood pressure panel with all children optional"
-        } ],
-        "text": "Blood pressure panel with all children optional"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "component": [ {
-        "code": {
-          "coding": [ {
-            "system": "http://loinc.org",
-            "code": "8462-4",
-            "display": "Diastolic Blood Pressure"
-          } ],
-          "text": "Diastolic Blood Pressure"
-        },
-        "valueQuantity": {
-          "value": 95,
-          "unit": "mm[Hg]",
-          "system": "http://unitsofmeasure.org",
-          "code": "mm[Hg]"
-        }
-      }, {
-        "code": {
-          "coding": [ {
-            "system": "http://loinc.org",
-            "code": "8480-6",
-            "display": "Systolic Blood Pressure"
-          } ],
-          "text": "Systolic Blood Pressure"
-        },
-        "valueQuantity": {
-          "value": 120,
-          "unit": "mm[Hg]",
-          "system": "http://unitsofmeasure.org",
-          "code": "mm[Hg]"
-        }
-      } ]
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-c91d-98cd3d3d6ea2",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-c91d-98cd3d3d6ea2",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-heart-rate" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "vital-signs",
-          "display": "Vital signs"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "8867-4",
-          "display": "Heart rate"
-        } ],
-        "text": "Heart rate"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 75,
-        "unit": "/min",
-        "system": "http://unitsofmeasure.org",
-        "code": "/min"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-91c5-4b14b41f0669",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-91c5-4b14b41f0669",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-respiratory-rate" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "vital-signs",
-          "display": "Vital signs"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "9279-1",
-          "display": "Respiratory rate"
-        } ],
-        "text": "Respiratory rate"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 14,
-        "unit": "/min",
-        "system": "http://unitsofmeasure.org",
-        "code": "/min"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-7074-a443ee6398a5",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-7074-a443ee6398a5",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "6690-2",
-          "display": "Leukocytes [#/volume] in Blood by Automated count"
-        } ],
-        "text": "Leukocytes [#/volume] in Blood by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 3.5307,
-        "unit": "10*3/uL",
-        "system": "http://unitsofmeasure.org",
-        "code": "10*3/uL"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-b041-f8e2028387dd",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-b041-f8e2028387dd",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "789-8",
-          "display": "Erythrocytes [#/volume] in Blood by Automated count"
-        } ],
-        "text": "Erythrocytes [#/volume] in Blood by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 4.9767,
-        "unit": "10*6/uL",
-        "system": "http://unitsofmeasure.org",
-        "code": "10*6/uL"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-450a-b7d2ca567528",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-450a-b7d2ca567528",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "718-7",
-          "display": "Hemoglobin [Mass/volume] in Blood"
-        } ],
-        "text": "Hemoglobin [Mass/volume] in Blood"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 12.871,
-        "unit": "g/dL",
-        "system": "http://unitsofmeasure.org",
-        "code": "g/dL"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-27a5-0d14726e6805",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-27a5-0d14726e6805",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "4544-3",
-          "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
-        } ],
-        "text": "Hematocrit [Volume Fraction] of Blood by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 35.376,
-        "unit": "%",
-        "system": "http://unitsofmeasure.org",
-        "code": "%"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-0256-53ebb311267e",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-0256-53ebb311267e",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "787-2",
-          "display": "MCV [Entitic mean volume] in Red Blood Cells by Automated count"
-        } ],
-        "text": "MCV [Entitic mean volume] in Red Blood Cells by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 92.745,
-        "unit": "fL",
-        "system": "http://unitsofmeasure.org",
-        "code": "fL"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-6601-f86002ac6b8a",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-6601-f86002ac6b8a",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "785-6",
-          "display": "MCH [Entitic mass] by Automated count"
-        } ],
-        "text": "MCH [Entitic mass] by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 32.838,
-        "unit": "pg",
-        "system": "http://unitsofmeasure.org",
-        "code": "pg"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-63e0-7beae4ec9fb3",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-63e0-7beae4ec9fb3",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "786-4",
-          "display": "MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count"
-        } ],
-        "text": "MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 33.757,
-        "unit": "g/dL",
-        "system": "http://unitsofmeasure.org",
-        "code": "g/dL"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-2855-916d91f3f7f8",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-2855-916d91f3f7f8",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "788-0",
-          "display": "Erythrocyte [DistWidth] in Blood by Automated count"
-        } ],
-        "text": "Erythrocyte [DistWidth] in Blood by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 43.089,
-        "unit": "fL",
-        "system": "http://unitsofmeasure.org",
-        "code": "fL"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-f177-8464d0aa1ef3",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-f177-8464d0aa1ef3",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "777-3",
-          "display": "Platelets [#/volume] in Blood by Automated count"
-        } ],
-        "text": "Platelets [#/volume] in Blood by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 395.72,
-        "unit": "10*3/uL",
-        "system": "http://unitsofmeasure.org",
-        "code": "10*3/uL"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-9649-5f5ad3facc3e",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-9649-5f5ad3facc3e",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "32207-3",
-          "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
-        } ],
-        "text": "Platelet distribution width [Entitic volume] in Blood by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 309.34,
-        "unit": "fL",
-        "system": "http://unitsofmeasure.org",
-        "code": "fL"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-9dcc-859ea75bee13",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-9dcc-859ea75bee13",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "laboratory",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "32623-1",
-          "display": "Platelet [Entitic mean volume] in Blood by Automated count"
-        } ],
-        "text": "Platelet [Entitic mean volume] in Blood by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueQuantity": {
-        "value": 10.077,
-        "unit": "fL",
-        "system": "http://unitsofmeasure.org",
-        "code": "fL"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-6625-b437915a4932",
-    "resource": {
-      "resourceType": "Observation",
-      "id": "3c13f8aa-9bfe-1069-6625-b437915a4932",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-smokingstatus", "http://hl7.org/fhir/us/core/StructureDefinition/us-core-simple-observation" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
-          "code": "social-history",
-          "display": "Social history"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "72166-2",
-          "display": "Tobacco smoking status"
-        } ],
-        "text": "Tobacco smoking status"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "valueCodeableConcept": {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "266919005",
-          "display": "Never smoked tobacco (finding)"
-        } ],
-        "text": "Never smoked tobacco (finding)"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Observation"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-cfc9-ca9ab55ec348",
-    "resource": {
-      "resourceType": "Procedure",
-      "id": "3c13f8aa-9bfe-1069-cfc9-ca9ab55ec348",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-procedure" ]
-      },
-      "status": "completed",
-      "code": {
-        "coding": [ {
-          "system": "http://snomed.info/sct",
-          "code": "103697008",
-          "display": "Patient referral for dental care (procedure)"
-        } ],
-        "text": "Patient referral for dental care (procedure)"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "performedPeriod": {
-        "start": "2021-09-04T07:31:48+06:00",
-        "end": "2021-09-04T07:41:42+06:00"
-      },
-      "location": {
-        "reference": "Location?identifier=https://github.com/synthetichealth/synthea|c9417148-bdee-3a02-bd00-01d6b6c823d8",
-        "display": "ANNA JAQUES HOSPITAL SUBACUTE UNIT"
-      }
-    },
-    "request": {
-      "method": "POST",
-      "url": "Procedure"
-    }
-  }, {
-    "fullUrl": "urn:uuid:3c13f8aa-9bfe-1069-bbc1-3a443a71e4a5",
-    "resource": {
-      "resourceType": "DiagnosticReport",
-      "id": "3c13f8aa-9bfe-1069-bbc1-3a443a71e4a5",
-      "meta": {
-        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-diagnosticreport-lab" ]
-      },
-      "status": "final",
-      "category": [ {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
-          "code": "LAB",
-          "display": "Laboratory"
-        } ]
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://loinc.org",
-          "code": "58410-2",
-          "display": "CBC panel - Blood by Automated count"
-        } ],
-        "text": "CBC panel - Blood by Automated count"
-      },
-      "subject": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
-      },
-      "encounter": {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
-      },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
-      "performer": [ {
-        "reference": "Organization?identifier=https://github.com/synthetichealth/synthea|18a96051-91f4-3cba-af96-056ea14dfee0",
-        "display": "ANNA JAQUES HOSPITAL SUBACUTE UNIT"
-      } ],
-      "result": [ {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-7074-a443ee6398a5",
-        "display": "Leukocytes [#/volume] in Blood by Automated count"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-b041-f8e2028387dd",
-        "display": "Erythrocytes [#/volume] in Blood by Automated count"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-450a-b7d2ca567528",
-        "display": "Hemoglobin [Mass/volume] in Blood"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-27a5-0d14726e6805",
-        "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-0256-53ebb311267e",
-        "display": "MCV [Entitic mean volume] in Red Blood Cells by Automated count"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-6601-f86002ac6b8a",
-        "display": "MCH [Entitic mass] by Automated count"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-63e0-7beae4ec9fb3",
-        "display": "MCHC [Entitic Mass/volume] in Red Blood Cells by Automated count"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-2855-916d91f3f7f8",
-        "display": "Erythrocyte [DistWidth] in Blood by Automated count"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-f177-8464d0aa1ef3",
-        "display": "Platelets [#/volume] in Blood by Automated count"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-9649-5f5ad3facc3e",
-        "display": "Platelet distribution width [Entitic volume] in Blood by Automated count"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-9dcc-859ea75bee13",
-        "display": "Platelet [Entitic mean volume] in Blood by Automated count"
-      } ]
-    },
-    "request": {
-      "method": "POST",
-      "url": "DiagnosticReport"
     }
   }, {
     "fullUrl": "urn:uuid:5afa69bc-6af2-8385-db38-5c94e8736e31",
@@ -1461,15 +291,15 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
       },
-      "effectiveDateTime": "2021-09-04T07:31:48+06:00",
-      "issued": "2021-09-04T07:31:48.004+06:00",
+      "effectiveDateTime": "2021-09-03T14:30:00+06:00",
+      "issued": "2021-09-03T14:30:00.243+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994194",
         "display": "Dr. Silva841 Grimes165"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMjEtMDktMDQKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2Ygb3RpdGlzIG1lZGlhIChkaXNvcmRlcikuCgojIFNvY2lhbCBIaXN0b3J5CiBQYXRpZW50IGhhcyBuZXZlciBzbW9rZWQuCgoKUGF0aWVudCBjb21lcyBmcm9tIGEgaGlnaCBzb2Npb2Vjb25vbWljIGJhY2tncm91bmQuCgpQYXRpZW50IGN1cnJlbnRseSBoYXMgQmx1ZSBDcm9zcyBCbHVlIFNoaWVsZC4KCiMgQWxsZXJnaWVzCk5vIEtub3duIEFsbGVyZ2llcy4KCiMgTWVkaWNhdGlvbnMKTm8gQWN0aXZlIE1lZGljYXRpb25zLgoKIyBBc3Nlc3NtZW50IGFuZCBQbGFuClBhdGllbnQgaXMgcHJlc2VudGluZyB3aXRoIG1lZGljYXRpb24gcmV2aWV3IGR1ZSAoc2l0dWF0aW9uKS4gCgoKIyMgUGxhbgoKVGhlIGZvbGxvd2luZyBwcm9jZWR1cmVzIHdlcmUgY29uZHVjdGVkOgotIHBhdGllbnQgcmVmZXJyYWwgZm9yIGRlbnRhbCBjYXJlIChwcm9jZWR1cmUpClRoZSBmb2xsb3dpbmcgbGFiIHJlcG9ydHMgd2VyZSBjb21wbGV0ZWQ6Ci0gY2JjIHBhbmVsIC0gYmxvb2QgYnkgYXV0b21hdGVkIGNvdW50Cg=="
+        "data": "CjIwMjEtMDktMDMKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLgoKIyBTb2NpYWwgSGlzdG9yeQogUGF0aWVudCBoYXMgbmV2ZXIgc21va2VkLgoKClBhdGllbnQgY29tZXMgZnJvbSBhIGhpZ2ggc29jaW9lY29ub21pYyBiYWNrZ3JvdW5kLgoKUGF0aWVudCBjdXJyZW50bHkgaGFzIEJsdWUgQ3Jvc3MgQmx1ZSBTaGllbGQuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgpQYXRpZW50IGlzIHByZXNlbnRpbmcgd2l0aCBtZWRpY2F0aW9uIHJldmlldyBkdWUgKHNpdHVhdGlvbikuIAoKCiMjIFBsYW4KCg=="
       } ]
     },
     "request": {
@@ -1516,8 +346,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2021-09-11T07:31:48+06:00",
-          "end": "2021-09-11T08:04:05+06:00"
+          "start": "2021-09-10T14:30:00+06:00",
+          "end": "2021-09-10T15:02:17+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994194",
@@ -1525,8 +355,8 @@
         }
       } ],
       "period": {
-        "start": "2021-09-11T07:31:48+06:00",
-        "end": "2021-09-11T08:04:05+06:00"
+        "start": "2021-09-10T14:30:00+06:00",
+        "end": "2021-09-10T15:02:17+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1574,8 +404,8 @@
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-f261-32c0b786ba8a"
       },
       "performedPeriod": {
-        "start": "2021-09-11T07:31:48+06:00",
-        "end": "2021-09-11T08:04:05+06:00"
+        "start": "2021-09-10T14:30:00+06:00",
+        "end": "2021-09-10T15:02:17+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|c9417148-bdee-3a02-bd00-01d6b6c823d8",
@@ -1623,15 +453,15 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-f261-32c0b786ba8a"
       },
-      "effectiveDateTime": "2021-09-11T07:31:48+06:00",
-      "issued": "2021-09-11T07:31:48.004+06:00",
+      "effectiveDateTime": "2021-09-10T14:30:00+06:00",
+      "issued": "2021-09-10T14:30:00.243+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994194",
         "display": "Dr. Silva841 Grimes165"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMjEtMDktMTEKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBvdGl0aXMgbWVkaWEgKGRpc29yZGVyKS4KCiMgU29jaWFsIEhpc3RvcnkKIFBhdGllbnQgaGFzIG5ldmVyIHNtb2tlZC4KCgpQYXRpZW50IGNvbWVzIGZyb20gYSBoaWdoIHNvY2lvZWNvbm9taWMgYmFja2dyb3VuZC4KClBhdGllbnQgY3VycmVudGx5IGhhcyBCbHVlIENyb3NzIEJsdWUgU2hpZWxkLgoKIyBBbGxlcmdpZXMKTm8gS25vd24gQWxsZXJnaWVzLgoKIyBNZWRpY2F0aW9ucwpObyBBY3RpdmUgTWVkaWNhdGlvbnMuCgojIEFzc2Vzc21lbnQgYW5kIFBsYW4KCgoKIyMgUGxhbgoKVGhlIGZvbGxvd2luZyBwcm9jZWR1cmVzIHdlcmUgY29uZHVjdGVkOgotIG9yYWwgZXZhbHVhdGlvbiBmb3IgYSBwYXRpZW50IHVuZGVyIHRocmVlIHllYXJzIG9mIGFnZSBhbmQgY291bnNlbGluZyB3aXRoIHByaW1hcnkgY2FyZWdpdmVyCg=="
+        "data": "CjIwMjEtMDktMTAKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLgoKIyBTb2NpYWwgSGlzdG9yeQogUGF0aWVudCBoYXMgbmV2ZXIgc21va2VkLgoKClBhdGllbnQgY29tZXMgZnJvbSBhIGhpZ2ggc29jaW9lY29ub21pYyBiYWNrZ3JvdW5kLgoKUGF0aWVudCBjdXJyZW50bHkgaGFzIEJsdWUgQ3Jvc3MgQmx1ZSBTaGllbGQuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgoKCgojIyBQbGFuCgpUaGUgZm9sbG93aW5nIHByb2NlZHVyZXMgd2VyZSBjb25kdWN0ZWQ6Ci0gb3JhbCBldmFsdWF0aW9uIGZvciBhIHBhdGllbnQgdW5kZXIgdGhyZWUgeWVhcnMgb2YgYWdlIGFuZCBjb3Vuc2VsaW5nIHdpdGggcHJpbWFyeSBjYXJlZ2l2ZXIK"
       } ]
     },
     "request": {
@@ -1678,8 +508,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2021-09-18T07:31:48+06:00",
-          "end": "2021-09-18T07:46:48+06:00"
+          "start": "2021-09-17T14:30:00+06:00",
+          "end": "2021-09-17T14:45:00+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994194",
@@ -1687,8 +517,8 @@
         }
       } ],
       "period": {
-        "start": "2021-09-18T07:31:48+06:00",
-        "end": "2021-09-18T07:46:48+06:00"
+        "start": "2021-09-17T14:30:00+06:00",
+        "end": "2021-09-17T14:45:00+06:00"
       },
       "reasonCode": [ {
         "coding": [ {
@@ -1753,9 +583,9 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-b685-4ee878ae772a"
       },
-      "onsetDateTime": "2021-09-18T07:31:48+06:00",
-      "abatementDateTime": "2021-09-28T23:31:48+06:00",
-      "recordedDate": "2021-09-18T07:31:48+06:00"
+      "onsetDateTime": "2021-09-17T14:30:00+06:00",
+      "abatementDateTime": "2021-09-28T06:30:00+06:00",
+      "recordedDate": "2021-09-17T14:30:00+06:00"
     },
     "request": {
       "method": "POST",
@@ -1792,8 +622,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-b685-4ee878ae772a"
       },
-      "effectiveDateTime": "2021-09-18T07:31:48+06:00",
-      "issued": "2021-09-18T07:31:48.004+06:00",
+      "effectiveDateTime": "2021-09-17T14:30:00+06:00",
+      "issued": "2021-09-17T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 37.248,
         "unit": "Cel",
@@ -1829,8 +659,8 @@
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-b685-4ee878ae772a"
       },
       "performedPeriod": {
-        "start": "2021-09-18T07:31:48+06:00",
-        "end": "2021-09-18T07:46:48+06:00"
+        "start": "2021-09-17T14:30:00+06:00",
+        "end": "2021-09-17T14:45:00+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|c9417148-bdee-3a02-bd00-01d6b6c823d8",
@@ -1882,15 +712,15 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-b685-4ee878ae772a"
       },
-      "effectiveDateTime": "2021-09-18T07:31:48+06:00",
-      "issued": "2021-09-18T07:31:48.004+06:00",
+      "effectiveDateTime": "2021-09-17T14:30:00+06:00",
+      "issued": "2021-09-17T14:30:00.243+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999994194",
         "display": "Dr. Silva841 Grimes165"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMjEtMDktMTgKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBvdGl0aXMgbWVkaWEgKGRpc29yZGVyKS4KCiMgU29jaWFsIEhpc3RvcnkKIFBhdGllbnQgaGFzIG5ldmVyIHNtb2tlZC4KCgpQYXRpZW50IGNvbWVzIGZyb20gYSBoaWdoIHNvY2lvZWNvbm9taWMgYmFja2dyb3VuZC4KClBhdGllbnQgY3VycmVudGx5IGhhcyBCbHVlIENyb3NzIEJsdWUgU2hpZWxkLgoKIyBBbGxlcmdpZXMKTm8gS25vd24gQWxsZXJnaWVzLgoKIyBNZWRpY2F0aW9ucwpObyBBY3RpdmUgTWVkaWNhdGlvbnMuCgojIEFzc2Vzc21lbnQgYW5kIFBsYW4KUGF0aWVudCBpcyBwcmVzZW50aW5nIHdpdGggYWN1dGUgdmlyYWwgcGhhcnluZ2l0aXMgKGRpc29yZGVyKS4gCgoKIyMgUGxhbgoKVGhlIGZvbGxvd2luZyBwcm9jZWR1cmVzIHdlcmUgY29uZHVjdGVkOgotIHRocm9hdCBjdWx0dXJlIChwcm9jZWR1cmUpCg=="
+        "data": "CjIwMjEtMDktMTcKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLgoKIyBTb2NpYWwgSGlzdG9yeQogUGF0aWVudCBoYXMgbmV2ZXIgc21va2VkLgoKClBhdGllbnQgY29tZXMgZnJvbSBhIGhpZ2ggc29jaW9lY29ub21pYyBiYWNrZ3JvdW5kLgoKUGF0aWVudCBjdXJyZW50bHkgaGFzIEJsdWUgQ3Jvc3MgQmx1ZSBTaGllbGQuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgpQYXRpZW50IGlzIHByZXNlbnRpbmcgd2l0aCBhY3V0ZSB2aXJhbCBwaGFyeW5naXRpcyAoZGlzb3JkZXIpLiAKCgojIyBQbGFuCgpUaGUgZm9sbG93aW5nIHByb2NlZHVyZXMgd2VyZSBjb25kdWN0ZWQ6Ci0gdGhyb2F0IGN1bHR1cmUgKHByb2NlZHVyZSkK"
       } ]
     },
     "request": {
@@ -1937,8 +767,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2022-07-09T07:31:48+06:00",
-          "end": "2022-07-09T07:46:48+06:00"
+          "start": "2022-07-08T14:30:00+06:00",
+          "end": "2022-07-08T14:45:00+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
@@ -1946,8 +776,8 @@
         }
       } ],
       "period": {
-        "start": "2022-07-09T07:31:48+06:00",
-        "end": "2022-07-09T07:46:48+06:00"
+        "start": "2022-07-08T14:30:00+06:00",
+        "end": "2022-07-08T14:45:00+06:00"
       },
       "location": [ {
         "location": {
@@ -1994,8 +824,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 114.9,
         "unit": "cm",
@@ -2034,8 +864,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 3,
         "unit": "{score}",
@@ -2077,8 +907,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 19,
         "unit": "kg",
@@ -2120,8 +950,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 14.38,
         "unit": "kg/m2",
@@ -2163,8 +993,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 18.033,
         "unit": "%",
@@ -2206,8 +1036,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -2274,8 +1104,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 80,
         "unit": "/min",
@@ -2317,8 +1147,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 15,
         "unit": "/min",
@@ -2360,8 +1190,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -2398,7 +1228,7 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "occurrenceDateTime": "2022-07-09T07:31:48+06:00",
+      "occurrenceDateTime": "2022-07-08T14:30:00+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|81e19a33-7722-395c-bac9-06965c557f2a",
@@ -2446,15 +1276,15 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-502a-e8b2e967ec48"
       },
-      "effectiveDateTime": "2022-07-09T07:31:48+06:00",
-      "issued": "2022-07-09T07:31:48.004+06:00",
+      "effectiveDateTime": "2022-07-08T14:30:00+06:00",
+      "issued": "2022-07-08T14:30:00.243+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
         "display": "Dr. Son314 MacGyver246"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMjItMDctMDkKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBhY3V0ZSB2aXJhbCBwaGFyeW5naXRpcyAoZGlzb3JkZXIpLCBvdGl0aXMgbWVkaWEgKGRpc29yZGVyKS4KCiMgU29jaWFsIEhpc3RvcnkKIFBhdGllbnQgaGFzIG5ldmVyIHNtb2tlZC4KCgpQYXRpZW50IGNvbWVzIGZyb20gYSBoaWdoIHNvY2lvZWNvbm9taWMgYmFja2dyb3VuZC4KClBhdGllbnQgY3VycmVudGx5IGhhcyBCbHVlIENyb3NzIEJsdWUgU2hpZWxkLgoKIyBBbGxlcmdpZXMKTm8gS25vd24gQWxsZXJnaWVzLgoKIyBNZWRpY2F0aW9ucwpObyBBY3RpdmUgTWVkaWNhdGlvbnMuCgojIEFzc2Vzc21lbnQgYW5kIFBsYW4KCgoKIyMgUGxhbgpQYXRpZW50IHdhcyBnaXZlbiB0aGUgZm9sbG93aW5nIGltbXVuaXphdGlvbnM6IGluZmx1ZW56YSwgc3BsaXQgdmlydXMsIHRyaXZhbGVudCwgcGYuIAo="
+        "data": "CjIwMjItMDctMDgKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBhY3V0ZSB2aXJhbCBwaGFyeW5naXRpcyAoZGlzb3JkZXIpLgoKIyBTb2NpYWwgSGlzdG9yeQogUGF0aWVudCBoYXMgbmV2ZXIgc21va2VkLgoKClBhdGllbnQgY29tZXMgZnJvbSBhIGhpZ2ggc29jaW9lY29ub21pYyBiYWNrZ3JvdW5kLgoKUGF0aWVudCBjdXJyZW50bHkgaGFzIEJsdWUgQ3Jvc3MgQmx1ZSBTaGllbGQuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgoKCgojIyBQbGFuClBhdGllbnQgd2FzIGdpdmVuIHRoZSBmb2xsb3dpbmcgaW1tdW5pemF0aW9uczogaW5mbHVlbnphLCBzcGxpdCB2aXJ1cywgdHJpdmFsZW50LCBwZi4gCg=="
       } ]
     },
     "request": {
@@ -2501,8 +1331,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2023-07-15T07:31:48+06:00",
-          "end": "2023-07-15T07:46:48+06:00"
+          "start": "2023-07-14T14:30:00+06:00",
+          "end": "2023-07-14T14:45:00+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
@@ -2510,8 +1340,8 @@
         }
       } ],
       "period": {
-        "start": "2023-07-15T07:31:48+06:00",
-        "end": "2023-07-15T07:46:48+06:00"
+        "start": "2023-07-14T14:30:00+06:00",
+        "end": "2023-07-14T14:45:00+06:00"
       },
       "location": [ {
         "location": {
@@ -2558,8 +1388,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 121.2,
         "unit": "cm",
@@ -2598,8 +1428,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 4,
         "unit": "{score}",
@@ -2641,8 +1471,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 22.7,
         "unit": "kg",
@@ -2684,8 +1514,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 15.47,
         "unit": "kg/m2",
@@ -2727,8 +1557,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 49.363,
         "unit": "%",
@@ -2770,8 +1600,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -2838,8 +1668,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 76,
         "unit": "/min",
@@ -2881,8 +1711,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 14,
         "unit": "/min",
@@ -2924,8 +1754,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -2962,7 +1792,7 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "occurrenceDateTime": "2023-07-15T07:31:48+06:00",
+      "occurrenceDateTime": "2023-07-14T14:30:00+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|81e19a33-7722-395c-bac9-06965c557f2a",
@@ -3010,15 +1840,15 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-6c89-0d8a4fdfeabf"
       },
-      "effectiveDateTime": "2023-07-15T07:31:48+06:00",
-      "issued": "2023-07-15T07:31:48.004+06:00",
+      "effectiveDateTime": "2023-07-14T14:30:00+06:00",
+      "issued": "2023-07-14T14:30:00.243+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
         "display": "Dr. Son314 MacGyver246"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMjMtMDctMTUKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNiB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBhY3V0ZSB2aXJhbCBwaGFyeW5naXRpcyAoZGlzb3JkZXIpLCBvdGl0aXMgbWVkaWEgKGRpc29yZGVyKS4KCiMgU29jaWFsIEhpc3RvcnkKIFBhdGllbnQgaGFzIG5ldmVyIHNtb2tlZC4KCgpQYXRpZW50IGNvbWVzIGZyb20gYSBoaWdoIHNvY2lvZWNvbm9taWMgYmFja2dyb3VuZC4KClBhdGllbnQgY3VycmVudGx5IGhhcyBCbHVlIENyb3NzIEJsdWUgU2hpZWxkLgoKIyBBbGxlcmdpZXMKTm8gS25vd24gQWxsZXJnaWVzLgoKIyBNZWRpY2F0aW9ucwpObyBBY3RpdmUgTWVkaWNhdGlvbnMuCgojIEFzc2Vzc21lbnQgYW5kIFBsYW4KCgoKIyMgUGxhbgpQYXRpZW50IHdhcyBnaXZlbiB0aGUgZm9sbG93aW5nIGltbXVuaXphdGlvbnM6IGluZmx1ZW56YSwgc3BsaXQgdmlydXMsIHRyaXZhbGVudCwgcGYuIAo="
+        "data": "CjIwMjMtMDctMTQKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNiB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBhY3V0ZSB2aXJhbCBwaGFyeW5naXRpcyAoZGlzb3JkZXIpLgoKIyBTb2NpYWwgSGlzdG9yeQogUGF0aWVudCBoYXMgbmV2ZXIgc21va2VkLgoKClBhdGllbnQgY29tZXMgZnJvbSBhIGhpZ2ggc29jaW9lY29ub21pYyBiYWNrZ3JvdW5kLgoKUGF0aWVudCBjdXJyZW50bHkgaGFzIEJsdWUgQ3Jvc3MgQmx1ZSBTaGllbGQuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgoKCgojIyBQbGFuClBhdGllbnQgd2FzIGdpdmVuIHRoZSBmb2xsb3dpbmcgaW1tdW5pemF0aW9uczogaW5mbHVlbnphLCBzcGxpdCB2aXJ1cywgdHJpdmFsZW50LCBwZi4gCg=="
       } ]
     },
     "request": {
@@ -3065,8 +1895,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2024-07-20T07:31:48+06:00",
-          "end": "2024-07-20T07:46:48+06:00"
+          "start": "2024-07-19T14:30:00+06:00",
+          "end": "2024-07-19T14:45:00+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
@@ -3074,8 +1904,8 @@
         }
       } ],
       "period": {
-        "start": "2024-07-20T07:31:48+06:00",
-        "end": "2024-07-20T07:46:48+06:00"
+        "start": "2024-07-19T14:30:00+06:00",
+        "end": "2024-07-19T14:45:00+06:00"
       },
       "location": [ {
         "location": {
@@ -3122,8 +1952,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 127.3,
         "unit": "cm",
@@ -3162,8 +1992,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 3,
         "unit": "{score}",
@@ -3205,8 +2035,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 26.4,
         "unit": "kg",
@@ -3248,8 +2078,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 16.28,
         "unit": "kg/m2",
@@ -3291,8 +2121,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 62.074,
         "unit": "%",
@@ -3334,8 +2164,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -3402,8 +2232,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 62,
         "unit": "/min",
@@ -3445,8 +2275,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 15,
         "unit": "/min",
@@ -3488,8 +2318,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -3526,7 +2356,7 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "occurrenceDateTime": "2024-07-20T07:31:48+06:00",
+      "occurrenceDateTime": "2024-07-19T14:30:00+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|81e19a33-7722-395c-bac9-06965c557f2a",
@@ -3574,15 +2404,15 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-ee55-f61200715de4"
       },
-      "effectiveDateTime": "2024-07-20T07:31:48+06:00",
-      "issued": "2024-07-20T07:31:48.004+06:00",
+      "effectiveDateTime": "2024-07-19T14:30:00+06:00",
+      "issued": "2024-07-19T14:30:00.243+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
         "display": "Dr. Son314 MacGyver246"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMjQtMDctMjAKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNyB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBhY3V0ZSB2aXJhbCBwaGFyeW5naXRpcyAoZGlzb3JkZXIpLCBvdGl0aXMgbWVkaWEgKGRpc29yZGVyKS4KCiMgU29jaWFsIEhpc3RvcnkKIFBhdGllbnQgaGFzIG5ldmVyIHNtb2tlZC4KCgpQYXRpZW50IGNvbWVzIGZyb20gYSBoaWdoIHNvY2lvZWNvbm9taWMgYmFja2dyb3VuZC4KClBhdGllbnQgY3VycmVudGx5IGhhcyBCbHVlIENyb3NzIEJsdWUgU2hpZWxkLgoKIyBBbGxlcmdpZXMKTm8gS25vd24gQWxsZXJnaWVzLgoKIyBNZWRpY2F0aW9ucwpObyBBY3RpdmUgTWVkaWNhdGlvbnMuCgojIEFzc2Vzc21lbnQgYW5kIFBsYW4KCgoKIyMgUGxhbgpQYXRpZW50IHdhcyBnaXZlbiB0aGUgZm9sbG93aW5nIGltbXVuaXphdGlvbnM6IGluZmx1ZW56YSwgc3BsaXQgdmlydXMsIHRyaXZhbGVudCwgcGYuIAo="
+        "data": "CjIwMjQtMDctMTkKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgNyB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBhY3V0ZSB2aXJhbCBwaGFyeW5naXRpcyAoZGlzb3JkZXIpLgoKIyBTb2NpYWwgSGlzdG9yeQogUGF0aWVudCBoYXMgbmV2ZXIgc21va2VkLgoKClBhdGllbnQgY29tZXMgZnJvbSBhIGhpZ2ggc29jaW9lY29ub21pYyBiYWNrZ3JvdW5kLgoKUGF0aWVudCBjdXJyZW50bHkgaGFzIEJsdWUgQ3Jvc3MgQmx1ZSBTaGllbGQuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgoKCgojIyBQbGFuClBhdGllbnQgd2FzIGdpdmVuIHRoZSBmb2xsb3dpbmcgaW1tdW5pemF0aW9uczogaW5mbHVlbnphLCBzcGxpdCB2aXJ1cywgdHJpdmFsZW50LCBwZi4gCg=="
       } ]
     },
     "request": {
@@ -3629,8 +2459,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2025-07-26T07:31:48+06:00",
-          "end": "2025-07-26T07:46:48+06:00"
+          "start": "2025-07-25T14:30:00+06:00",
+          "end": "2025-07-25T14:45:00+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
@@ -3638,8 +2468,8 @@
         }
       } ],
       "period": {
-        "start": "2025-07-26T07:31:48+06:00",
-        "end": "2025-07-26T07:46:48+06:00"
+        "start": "2025-07-25T14:30:00+06:00",
+        "end": "2025-07-25T14:45:00+06:00"
       },
       "location": [ {
         "location": {
@@ -3686,8 +2516,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 133.4,
         "unit": "cm",
@@ -3726,8 +2556,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 0,
         "unit": "{score}",
@@ -3769,8 +2599,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 30.2,
         "unit": "kg",
@@ -3812,8 +2642,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 16.97,
         "unit": "kg/m2",
@@ -3855,8 +2685,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 65.685,
         "unit": "%",
@@ -3898,8 +2728,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -3966,8 +2796,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 62,
         "unit": "/min",
@@ -4009,8 +2839,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 13,
         "unit": "/min",
@@ -4052,8 +2882,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -4091,8 +2921,8 @@
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
       "performedPeriod": {
-        "start": "2025-07-26T07:31:48+06:00",
-        "end": "2025-07-26T07:46:48+06:00"
+        "start": "2025-07-25T14:30:00+06:00",
+        "end": "2025-07-25T14:45:00+06:00"
       },
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|81e19a33-7722-395c-bac9-06965c557f2a",
@@ -4126,7 +2956,7 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "occurrenceDateTime": "2025-07-26T07:31:48+06:00",
+      "occurrenceDateTime": "2025-07-25T14:30:00+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|81e19a33-7722-395c-bac9-06965c557f2a",
@@ -4174,15 +3004,15 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-0087-7f13a98066fb"
       },
-      "effectiveDateTime": "2025-07-26T07:31:48+06:00",
-      "issued": "2025-07-26T07:31:48.004+06:00",
+      "effectiveDateTime": "2025-07-25T14:30:00+06:00",
+      "issued": "2025-07-25T14:30:00.243+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
         "display": "Dr. Son314 MacGyver246"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMjUtMDctMjYKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgOSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBhY3V0ZSB2aXJhbCBwaGFyeW5naXRpcyAoZGlzb3JkZXIpLCBvdGl0aXMgbWVkaWEgKGRpc29yZGVyKS4KCiMgU29jaWFsIEhpc3RvcnkKIFBhdGllbnQgaGFzIG5ldmVyIHNtb2tlZC4KCgpQYXRpZW50IGNvbWVzIGZyb20gYSBoaWdoIHNvY2lvZWNvbm9taWMgYmFja2dyb3VuZC4KClBhdGllbnQgY3VycmVudGx5IGhhcyBCbHVlIENyb3NzIEJsdWUgU2hpZWxkLgoKIyBBbGxlcmdpZXMKTm8gS25vd24gQWxsZXJnaWVzLgoKIyBNZWRpY2F0aW9ucwpObyBBY3RpdmUgTWVkaWNhdGlvbnMuCgojIEFzc2Vzc21lbnQgYW5kIFBsYW4KCgoKIyMgUGxhbgpQYXRpZW50IHdhcyBnaXZlbiB0aGUgZm9sbG93aW5nIGltbXVuaXphdGlvbnM6IGluZmx1ZW56YSwgc3BsaXQgdmlydXMsIHRyaXZhbGVudCwgcGYuIApUaGUgZm9sbG93aW5nIHByb2NlZHVyZXMgd2VyZSBjb25kdWN0ZWQ6Ci0gbWVkaWNhdGlvbiByZWNvbmNpbGlhdGlvbiAocHJvY2VkdXJlKQo="
+        "data": "CjIwMjUtMDctMjUKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgOSB5ZWFyLW9sZCBub25oaXNwYW5pYyB3aGl0ZSBtYWxlLiBQYXRpZW50IGhhcyBhIGhpc3Rvcnkgb2YgbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLCBhY3V0ZSB2aXJhbCBwaGFyeW5naXRpcyAoZGlzb3JkZXIpLgoKIyBTb2NpYWwgSGlzdG9yeQogUGF0aWVudCBoYXMgbmV2ZXIgc21va2VkLgoKClBhdGllbnQgY29tZXMgZnJvbSBhIGhpZ2ggc29jaW9lY29ub21pYyBiYWNrZ3JvdW5kLgoKUGF0aWVudCBjdXJyZW50bHkgaGFzIEJsdWUgQ3Jvc3MgQmx1ZSBTaGllbGQuCgojIEFsbGVyZ2llcwpObyBLbm93biBBbGxlcmdpZXMuCgojIE1lZGljYXRpb25zCk5vIEFjdGl2ZSBNZWRpY2F0aW9ucy4KCiMgQXNzZXNzbWVudCBhbmQgUGxhbgoKCgojIyBQbGFuClBhdGllbnQgd2FzIGdpdmVuIHRoZSBmb2xsb3dpbmcgaW1tdW5pemF0aW9uczogaW5mbHVlbnphLCBzcGxpdCB2aXJ1cywgdHJpdmFsZW50LCBwZi4gClRoZSBmb2xsb3dpbmcgcHJvY2VkdXJlcyB3ZXJlIGNvbmR1Y3RlZDoKLSBtZWRpY2F0aW9uIHJlY29uY2lsaWF0aW9uIChwcm9jZWR1cmUpCg=="
       } ]
     },
     "request": {
@@ -4229,8 +3059,8 @@
           "text": "primary performer"
         } ],
         "period": {
-          "start": "2026-08-01T07:31:48+06:00",
-          "end": "2026-08-01T07:46:48+06:00"
+          "start": "2026-07-31T14:30:00+06:00",
+          "end": "2026-07-31T14:45:00+06:00"
         },
         "individual": {
           "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
@@ -4238,8 +3068,8 @@
         }
       } ],
       "period": {
-        "start": "2026-08-01T07:31:48+06:00",
-        "end": "2026-08-01T07:46:48+06:00"
+        "start": "2026-07-31T14:30:00+06:00",
+        "end": "2026-07-31T14:45:00+06:00"
       },
       "location": [ {
         "location": {
@@ -4297,8 +3127,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "onsetDateTime": "2026-08-01T07:31:48+06:00",
-      "recordedDate": "2026-08-01T07:31:48+06:00"
+      "onsetDateTime": "2026-07-31T14:30:00+06:00",
+      "recordedDate": "2026-07-31T14:30:00+06:00"
     },
     "request": {
       "method": "POST",
@@ -4334,8 +3164,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 138.5,
         "unit": "cm",
@@ -4374,8 +3204,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 3,
         "unit": "{score}",
@@ -4417,8 +3247,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 33.6,
         "unit": "kg",
@@ -4460,8 +3290,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 17.54,
         "unit": "kg/m2",
@@ -4503,8 +3333,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 65.778,
         "unit": "%",
@@ -4546,8 +3376,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "component": [ {
         "code": {
           "coding": [ {
@@ -4614,8 +3444,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 89,
         "unit": "/min",
@@ -4657,8 +3487,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "valueQuantity": {
         "value": 13,
         "unit": "/min",
@@ -4700,8 +3530,8 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "valueCodeableConcept": {
         "coding": [ {
           "system": "http://snomed.info/sct",
@@ -4738,7 +3568,7 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "occurrenceDateTime": "2026-08-01T07:31:48+06:00",
+      "occurrenceDateTime": "2026-07-31T14:30:00+06:00",
       "primarySource": true,
       "location": {
         "reference": "Location?identifier=https://github.com/synthetichealth/synthea|81e19a33-7722-395c-bac9-06965c557f2a",
@@ -4786,15 +3616,15 @@
       "encounter": {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-a841-804d40eb1a26"
       },
-      "effectiveDateTime": "2026-08-01T07:31:48+06:00",
-      "issued": "2026-08-01T07:31:48.004+06:00",
+      "effectiveDateTime": "2026-07-31T14:30:00+06:00",
+      "issued": "2026-07-31T14:30:00.243+06:00",
       "performer": [ {
         "reference": "Practitioner?identifier=http://hl7.org/fhir/sid/us-npi|9999955799",
         "display": "Dr. Son314 MacGyver246"
       } ],
       "presentedForm": [ {
         "contentType": "text/plain; charset=utf-8",
-        "data": "CjIwMjYtMDgtMDEKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgMTAgeWVhci1vbGQgbm9uaGlzcGFuaWMgd2hpdGUgbWFsZS4gUGF0aWVudCBoYXMgYSBoaXN0b3J5IG9mIG1lZGljYXRpb24gcmV2aWV3IGR1ZSAoc2l0dWF0aW9uKSwgYWN1dGUgdmlyYWwgcGhhcnluZ2l0aXMgKGRpc29yZGVyKSwgb3RpdGlzIG1lZGlhIChkaXNvcmRlcikuCgojIFNvY2lhbCBIaXN0b3J5CiBQYXRpZW50IGhhcyBuZXZlciBzbW9rZWQuCgoKUGF0aWVudCBjb21lcyBmcm9tIGEgaGlnaCBzb2Npb2Vjb25vbWljIGJhY2tncm91bmQuCgpQYXRpZW50IGN1cnJlbnRseSBoYXMgQmx1ZSBDcm9zcyBCbHVlIFNoaWVsZC4KCiMgQWxsZXJnaWVzCk5vIEtub3duIEFsbGVyZ2llcy4KCiMgTWVkaWNhdGlvbnMKTm8gQWN0aXZlIE1lZGljYXRpb25zLgoKIyBBc3Nlc3NtZW50IGFuZCBQbGFuClBhdGllbnQgaXMgcHJlc2VudGluZyB3aXRoIG1lZGljYXRpb24gcmV2aWV3IGR1ZSAoc2l0dWF0aW9uKS4gCgoKIyMgUGxhbgpQYXRpZW50IHdhcyBnaXZlbiB0aGUgZm9sbG93aW5nIGltbXVuaXphdGlvbnM6IGluZmx1ZW56YSwgc3BsaXQgdmlydXMsIHRyaXZhbGVudCwgcGYuIAo="
+        "data": "CjIwMjYtMDctMzEKCiMgQ2hpZWYgQ29tcGxhaW50Ck5vIGNvbXBsYWludHMuCgojIEhpc3Rvcnkgb2YgUHJlc2VudCBJbGxuZXNzCk1vc2hlNzU4IGlzIGEgMTAgeWVhci1vbGQgbm9uaGlzcGFuaWMgd2hpdGUgbWFsZS4gUGF0aWVudCBoYXMgYSBoaXN0b3J5IG9mIG1lZGljYXRpb24gcmV2aWV3IGR1ZSAoc2l0dWF0aW9uKSwgYWN1dGUgdmlyYWwgcGhhcnluZ2l0aXMgKGRpc29yZGVyKS4KCiMgU29jaWFsIEhpc3RvcnkKIFBhdGllbnQgaGFzIG5ldmVyIHNtb2tlZC4KCgpQYXRpZW50IGNvbWVzIGZyb20gYSBoaWdoIHNvY2lvZWNvbm9taWMgYmFja2dyb3VuZC4KClBhdGllbnQgY3VycmVudGx5IGhhcyBCbHVlIENyb3NzIEJsdWUgU2hpZWxkLgoKIyBBbGxlcmdpZXMKTm8gS25vd24gQWxsZXJnaWVzLgoKIyBNZWRpY2F0aW9ucwpObyBBY3RpdmUgTWVkaWNhdGlvbnMuCgojIEFzc2Vzc21lbnQgYW5kIFBsYW4KUGF0aWVudCBpcyBwcmVzZW50aW5nIHdpdGggbWVkaWNhdGlvbiByZXZpZXcgZHVlIChzaXR1YXRpb24pLiAKCgojIyBQbGFuClBhdGllbnQgd2FzIGdpdmVuIHRoZSBmb2xsb3dpbmcgaW1tdW5pemF0aW9uczogaW5mbHVlbnphLCBzcGxpdCB2aXJ1cywgdHJpdmFsZW50LCBwZi4gCg=="
       } ]
     },
     "request": {
@@ -4802,69 +3632,19 @@
       "url": "DiagnosticReport"
     }
   }, {
-    "fullUrl": "urn:uuid:7d1f77d2-3183-dd55-04f7-8929244a2bcb",
+    "fullUrl": "urn:uuid:7d1f77d2-3183-dd55-04f7-89291cfb34e9",
     "resource": {
       "resourceType": "Provenance",
-      "id": "7d1f77d2-3183-dd55-04f7-8929244a2bcb",
+      "id": "7d1f77d2-3183-dd55-04f7-89291cfb34e9",
       "meta": {
         "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-provenance" ]
       },
       "target": [ {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-15de-9d6566e1db47"
       }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-dc4e-7ff512a3ec86"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-d35c-9a5bcdd8641a"
-      }, {
-        "reference": "urn:uuid:2f95f73d-0e15-3fb6-fb77-ed40b8c740ad"
-      }, {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fc6-0061f0fb3ffe"
       }, {
         "reference": "urn:uuid:3c13f8aa-9bfe-1069-b2f8-b6171516e407"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-b591-ddca54901694"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-d761-98a51790de4e"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-2677-4c29a99523a5"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-fd64-4e9c0b99ce73"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-4e27-b7cc2fe09655"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-1fa6-7e6c67149766"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-c91d-98cd3d3d6ea2"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-91c5-4b14b41f0669"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-7074-a443ee6398a5"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-b041-f8e2028387dd"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-450a-b7d2ca567528"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-27a5-0d14726e6805"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-0256-53ebb311267e"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-6601-f86002ac6b8a"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-63e0-7beae4ec9fb3"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-2855-916d91f3f7f8"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-f177-8464d0aa1ef3"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-9649-5f5ad3facc3e"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-9dcc-859ea75bee13"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-6625-b437915a4932"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-cfc9-ca9ab55ec348"
-      }, {
-        "reference": "urn:uuid:3c13f8aa-9bfe-1069-bbc1-3a443a71e4a5"
       }, {
         "reference": "urn:uuid:5afa69bc-6af2-8385-db38-5c94e8736e31"
       }, {
@@ -5008,7 +3788,7 @@
       }, {
         "reference": "urn:uuid:18cb7e5d-b366-4f59-d6ea-de985e865ed5"
       } ],
-      "recorded": "2026-08-29T07:31:48.004+06:00",
+      "recorded": "2026-09-04T14:30:00.243+06:00",
       "agent": [ {
         "type": {
           "coding": [ {

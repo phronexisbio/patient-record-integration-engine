@@ -38,6 +38,12 @@ POSTGRES_IMAGE: str = "postgres:16.15-alpine3.24"
 # ---------------------------------------------------------------------------
 SYNTHEA_POPULATION_SIZE: int = 40  # within the plan's target 25-50 patients
 SYNTHEA_STATE: str = "Massachusetts"
+# Synthea anchors simulated ages/encounter dates to "now" unless given an
+# explicit reference date -- without this, two runs with the identical
+# seed produce different output depending on wall-clock time at
+# generation, which would silently violate Section 0b's determinism
+# requirement. Fixed once, referenced everywhere Synthea is invoked.
+SYNTHEA_REFERENCE_DATE: str = "20260828"
 
 # ---------------------------------------------------------------------------
 # Connection defaults (overridable via environment for CI / docker-compose)

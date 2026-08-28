@@ -22,10 +22,10 @@
       <patient>
         <name>
           <given>Amber507</given>
-          <family>Zboncak558</family>
+          <family>Homenick806</family>
         </name>
         <administrativeGenderCode code="F" codeSystem="2.16.840.1.113883.5.1"/>
-        <birthTime value="19561101"/>
+        <birthTime value="19561031"/>
       </patient>
     </patientRole>
   </recordTarget>
@@ -43,9 +43,9 @@
                   <templateId root="2.16.840.1.113883.10.20.22.4.4"/>
                   <code code="55607006" codeSystem="2.16.840.1.113883.6.96" displayName="Problem"/>
                   <effectiveTime>
-                    <low value="19731220"/>
+                    <low value="19741225"/>
                   </effectiveTime>
-                  <value xsi:type="CD" code="160968000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Risk activity involvement (finding)"/>
+                  <value xsi:type="CD" code="473461003" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Educated to high school level (finding)"/>
                 </observation>
               </entryRelationship>
             </act>
@@ -62,13 +62,13 @@
               <templateId root="2.16.840.1.113883.10.20.22.4.16"/>
               <statusCode code="active"/>
               <effectiveTime>
-                <low value="20180906"/>
+                <low value="20050309"/>
               </effectiveTime>
               <consumable>
                 <manufacturedProduct classCode="MANU">
                   <templateId root="2.16.840.1.113883.10.20.22.4.23"/>
                   <manufacturedMaterial>
-                    <code code="309362" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" displayName="Clopidogrel 75 MG Oral Tablet"/>
+                    <code code="2001499" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" displayName="Vitamin B12 5 MG/ML Injectable Solution"/>
                   </manufacturedMaterial>
                 </manufacturedProduct>
               </consumable>
@@ -94,7 +94,7 @@
               <templateId root="2.16.840.1.113883.10.20.22.4.49"/>
               <id root="1c1bfe1d-299d-eab4-89ef-64ca339f372f"/>
               <code code="185349003" codeSystem="2.16.840.1.113883.6.96" displayName="Encounter for check up"/>
-              <effectiveTime value="19601012044803"/>
+              <effectiveTime value="19601011114616"/>
             </encounter>
           </entry>
         </section>
