@@ -1,0 +1,43 @@
+services:
+  postgres:
+    image: postgres:16.15-alpine3.24
+    container_name: patient_record_postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-patient_record}
+      POSTGRES_USER: ${POSTGRES_USER:-patient_record}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-patient_record}
+    ports:
+      - "${POSTGRES_PORT:-55432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-patient_record}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # HAPI FHIR R4 server. Uses its built-in embedded H2 database (persisted
+  # via the hapi_fhir_data volume) rather than the postgres service above —
+  # Postgres here is dedicated to our own match/provenance metadata
+  # (src/identity_resolution/match_registry.py, src/harmonization/
+  # harmonization_log.py), keeping the two concerns on separate storage and
+  # avoiding a second, HAPI-managed schema inside the same database.
+  hapi-fhir:
+    image: hapiproject/hapi:v8.10.0-3
+    container_name: patient_record_hapi_fhir
+    environment:
+      hapi.fhir.fhir_version: R4
+      hapi.fhir.reuse_cached_search_results_millis: -1
+      hapi.fhir.allow_multiple_delete: "true"
+      hapi.fhir.allow_external_references: "true"
+    ports:
+      - "${HAPI_FHIR_PORT:-8888}:8080"
+    volumes:
+      - hapi_fhir_data:/app/target/database
+    # No container-level healthcheck: the hapiproject/hapi image is a
+    # distroless-style JRE image with no shell/wget/curl to run one.
+    # scripts/bootstrap.sh polls GET /fhir/metadata from the host instead.
+
+volumes:
+  postgres_data:
+  hapi_fhir_data:
