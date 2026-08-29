@@ -196,6 +196,7 @@ class FHIRSourceClient:
             display=coding.display if coding else "",
             value_raw=str(value_quantity.value) if value_quantity else "",
             unit_raw=value_quantity.unit or value_quantity.code or "" if value_quantity else "",
+            unit_system_raw=value_quantity.system or "" if value_quantity else "",
             effective_datetime_raw=effective.isostring if effective else "",
             status_raw=observation.status or "",
         )

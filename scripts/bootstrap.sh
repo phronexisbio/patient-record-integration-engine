@@ -71,7 +71,9 @@ if [ -f src/pipeline.py ]; then
   log "Running full pipeline"
   uv run python -m src.pipeline
 else
-  log "Pipeline entrypoint (src/pipeline.py) not built yet -- skipping (Phase 4/6 of docs/BUILD_PLAN.md)"
+  log "Full pipeline entrypoint (src/pipeline.py) not built yet (Phase 4/6 of docs/BUILD_PLAN.md)"
+  log "Generating docs/harmonization_decisions.md (Phase 3 deliverable)"
+  uv run python scripts/generate_harmonization_decisions.py
 fi
 
 # ---------------------------------------------------------------------------

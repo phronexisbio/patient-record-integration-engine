@@ -75,6 +75,7 @@ class ObservationRecord:
     display: str
     value_raw: str
     unit_raw: str = ""
+    unit_system_raw: str = ""  # e.g. "http://unitsofmeasure.org" when the source already declares UCUM
     effective_datetime_raw: str = ""
     status_raw: str = ""
 
