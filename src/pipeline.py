@@ -19,6 +19,7 @@ from collections import defaultdict
 
 from fhir.resources.R4B.reference import Reference
 
+from analysis.medication_reconciliation import reconcile_medications, render_medication_list_markdown
 from assembly.longitudinal_builder import (
     RESOLVED_PATIENT_IDENTIFIER_SYSTEM,
     cluster_identities,
@@ -87,12 +88,13 @@ def assemble_patient(
     records_by_node_key: dict,
     writer: HAPIFHIRWriter,
     log: HarmonizationLog,
-) -> str:
+) -> tuple[str, object]:
     """Assembles and writes one resolved patient's longitudinal record:
     merges the cluster's per-source identities into one canonical
     Patient, then harmonizes and writes every clinical resource from
     every source in the cluster, tagged with provenance and upserted
-    idempotently. Returns the canonical Patient's server-assigned id."""
+    idempotently. Returns (the canonical Patient's server-assigned id,
+    the merged PatientIdentity)."""
     merged_identity, merge_log = merge_patient_identities(cluster)
     log.extend(merge_log)
 
@@ -141,10 +143,28 @@ def assemble_patient(
             resource.subject = subject_reference
             log.extend(structural_entries)
             log.extend(terminology_entries)
-            writer.write_with_provenance(resource, medication.source)
 
             authored_raw = medication.authored_on_raw or medication.dispense_date_raw
-            authored_iso, _, _ = normalize_datetime(authored_raw, medication.source.source_type)
+            authored_iso, authored_rule, authored_confidence = normalize_datetime(
+                authored_raw, medication.source.source_type
+            )
+            if authored_confidence > 0:
+                resource.authoredOn = authored_iso
+            log.add(
+                HarmonizationLogEntry(
+                    stage="unit",
+                    source_type=medication.source.source_type,
+                    source_file_ref=medication.source.source_file_ref,
+                    resource_type="MedicationRequest",
+                    field="authoredOn",
+                    original_value=authored_raw,
+                    harmonized_value=authored_iso,
+                    rule_applied=authored_rule,
+                    confidence=authored_confidence,
+                )
+            )
+
+            writer.write_with_provenance(resource, medication.source)
             medication_candidates[medication.code].append(
                 MedicationCandidate(resource=resource, source=medication.source, authored_on_iso=authored_iso)
             )
@@ -170,7 +190,22 @@ def assemble_patient(
     _, conflict_entries = resolve_medication_conflicts_for_patient(dict(medication_candidates))
     log.extend(conflict_entries)
 
-    return patient_id
+    return patient_id, merged_identity
+
+
+def write_medication_reconciliation(base_url: str, resolved_patients: list, path: str) -> None:
+    """Phase 5 deliverable: one deduplicated, chronologically ordered
+    medication list per resolved patient, spanning all three sources --
+    see analysis/medication_reconciliation.py."""
+    sections = ["# Medication Reconciliation", ""]
+    for patient_id, merged_identity in resolved_patients:
+        display = f"{' '.join(merged_identity.given_names)} {merged_identity.family_name}".strip()
+        events = reconcile_medications(base_url, patient_id)
+        sections.append(render_medication_list_markdown(display, events))
+        sections.append("")
+
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(sections))
 
 
 def run_pipeline() -> None:
@@ -187,16 +222,23 @@ def run_pipeline() -> None:
     log = HarmonizationLog()
     writer = HAPIFHIRWriter(fhir_client.base_url)
 
+    resolved_patients = []  # (patient_fhir_id, merged_identity), sorted by MRN for determinism
     for cluster in clusters:
-        assemble_patient(cluster, records_by_node_key, writer, log)
+        patient_id, merged_identity = assemble_patient(cluster, records_by_node_key, writer, log)
+        resolved_patients.append((patient_id, merged_identity))
+    resolved_patients.sort(key=lambda pair: pair[1].mrn or "")
 
     harmonization_decisions_path = os.path.join(DOCS_DIR, "harmonization_decisions.md")
     write_harmonization_decisions(log, harmonization_decisions_path)
+
+    medication_reconciliation_path = os.path.join(DOCS_DIR, "medication_reconciliation.md")
+    write_medication_reconciliation(fhir_client.base_url, resolved_patients, medication_reconciliation_path)
 
     manifest_path = write_run_manifest()
 
     print(f"Assembled {len(clusters)} resolved patients from {len(identities)} source identities.")
     print(f"Wrote {harmonization_decisions_path} ({len(log)} decisions logged).")
+    print(f"Wrote {medication_reconciliation_path}.")
     print(f"Wrote {manifest_path}.")
 
 
