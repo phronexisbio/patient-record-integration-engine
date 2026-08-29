@@ -1,6 +1,6 @@
 # Harmonization Decisions
 
-Generated 2026-08-29T02:36:03.058108+00:00 by src/harmonization/harmonization_log.py from the committed fixture set -- not hand-written. Every row here is one logged transform: what the source said, what it was harmonized to, and the rule that decided it. Nothing in this pipeline changes a value silently.
+Generated 2026-08-29T02:44:25.892572+00:00 by src/harmonization/harmonization_log.py from the committed fixture set -- not hand-written. Every row here is one logged transform: what the source said, what it was harmonized to, and the rule that decided it. Nothing in this pipeline changes a value silently.
 
 **Total decisions logged: 2430**
 **Flagged for manual review (confidence 0.0): 0**
