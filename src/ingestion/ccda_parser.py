@@ -97,16 +97,29 @@ def _parse_identity(root, source: SourceRef) -> PatientIdentity:
     )
 
 
+def _entry_source(source: SourceRef, resource_kind: str, index: int) -> SourceRef:
+    """Per-entry source_file_ref, discriminated by position within its
+    section -- a CCDA document can carry multiple entries per section
+    (e.g. several problems), and each needs its own stable
+    provenance/upsert key (src/assembly/provenance.py), not one shared
+    across the whole document."""
+    return SourceRef(
+        source_type=source.source_type,
+        source_file_ref=f"{source.source_file_ref}#{resource_kind}[{index}]",
+        message_or_document_id=source.message_or_document_id,
+    )
+
+
 def _parse_conditions(root, source: SourceRef) -> list[ConditionRecord]:
     section = _section_by_code(root, SECTION_CODES["problems"])
     if section is None:
         return []
     conditions = []
-    for value_el in section.findall(".//v3:entry//v3:observation/v3:value", NS):
+    for index, value_el in enumerate(section.findall(".//v3:entry//v3:observation/v3:value", NS)):
         onset = section.find(".//v3:entry//v3:observation/v3:effectiveTime/v3:low", NS)
         conditions.append(
             ConditionRecord(
-                source=source,
+                source=_entry_source(source, "Condition", index),
                 code=value_el.get("code", ""),
                 code_system_raw=value_el.get("codeSystemName") or value_el.get("codeSystem", ""),
                 display=value_el.get("displayName", ""),
@@ -121,7 +134,7 @@ def _parse_medications(root, source: SourceRef) -> list[MedicationRecord]:
     if section is None:
         return []
     medications = []
-    for sa in section.findall(".//v3:entry//v3:substanceAdministration", NS):
+    for index, sa in enumerate(section.findall(".//v3:entry//v3:substanceAdministration", NS)):
         material = sa.find(".//v3:consumable//v3:manufacturedMaterial/v3:code", NS)
         if material is None:
             continue
@@ -129,7 +142,7 @@ def _parse_medications(root, source: SourceRef) -> list[MedicationRecord]:
         onset = sa.find("v3:effectiveTime/v3:low", NS)
         medications.append(
             MedicationRecord(
-                source=source,
+                source=_entry_source(source, "MedicationRequest", index),
                 code=material.get("code", ""),
                 code_system_raw=material.get("codeSystemName") or material.get("codeSystem", ""),
                 display=material.get("displayName", ""),
@@ -145,13 +158,13 @@ def _parse_encounters(root, source: SourceRef) -> list[EncounterRecord]:
     if section is None:
         return []
     encounters = []
-    for enc in section.findall(".//v3:entry//v3:encounter", NS):
+    for index, enc in enumerate(section.findall(".//v3:entry//v3:encounter", NS)):
         code = enc.find("v3:code", NS)
         effective_time = enc.find("v3:effectiveTime", NS)
         id_el = enc.find("v3:id", NS)
         encounters.append(
             EncounterRecord(
-                source=source,
+                source=_entry_source(source, "Encounter", index),
                 encounter_id=id_el.get("root", "") if id_el is not None else "",
                 class_or_type_raw=code.get("displayName", "") if code is not None else "",
                 period_start_raw=effective_time.get("value", "") if effective_time is not None else "",

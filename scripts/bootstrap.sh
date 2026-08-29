@@ -65,16 +65,12 @@ else
 fi
 
 # ---------------------------------------------------------------------------
-# 5. Pipeline (filled in as later build-plan phases land)
+# 5. Pipeline: ingest -> resolve identities -> harmonize -> assemble into
+#    HAPI FHIR with provenance, and write both generated deliverables
+#    (docs/harmonization_decisions.md, docs/run_manifest.json).
 # ---------------------------------------------------------------------------
-if [ -f src/pipeline.py ]; then
-  log "Running full pipeline"
-  uv run python -m src.pipeline
-else
-  log "Full pipeline entrypoint (src/pipeline.py) not built yet (Phase 4/6 of docs/BUILD_PLAN.md)"
-  log "Generating docs/harmonization_decisions.md (Phase 3 deliverable)"
-  uv run python scripts/generate_harmonization_decisions.py
-fi
+log "Running full pipeline"
+uv run python src/pipeline.py
 
 # ---------------------------------------------------------------------------
 # 6. Tests

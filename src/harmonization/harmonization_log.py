@@ -65,7 +65,15 @@ STAGE_TITLES = {
     "terminology": "Terminology Harmonization",
     "unit": "Unit & Value Harmonization",
     "conflict": "Conflict & Duplicate Resolution",
+    # Not one of Phase 3's four harmonization sub-stages -- Phase 4's
+    # patient-identity merge (src/assembly/longitudinal_builder.py)
+    # reuses this same log/report machinery rather than inventing a
+    # parallel one, since it's the same "log every decision with a
+    # source and a rule" discipline Section 0 requires project-wide.
+    "assembly": "Longitudinal Assembly (Patient Merge)",
 }
+
+STAGE_ORDER = ("structural", "terminology", "unit", "conflict", "assembly")
 
 
 def render_markdown(log: HarmonizationLog, generated_at: datetime | None = None) -> str:
@@ -98,7 +106,7 @@ def render_markdown(log: HarmonizationLog, generated_at: datetime | None = None)
         lines.append(f"| {STAGE_TITLES.get(stage, stage)} | {rule} | {count} |")
     lines.append("")
 
-    for stage in ("structural", "terminology", "unit", "conflict"):
+    for stage in STAGE_ORDER:
         stage_entries = log.by_stage(stage)
         if not stage_entries:
             continue

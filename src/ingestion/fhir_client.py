@@ -78,27 +78,39 @@ class FHIRSourceClient:
         entries = bundle.get("entry", [])
         return entries[0]["resource"]["id"] if entries else None
 
+    def _resource_source(self, resource_type: str, resource_id: str) -> SourceRef:
+        """Each clinical resource gets its own source_file_ref (the FHIR
+        resource's own type+id, not the Patient's) -- this is what makes
+        it a stable, resource-unique provenance/upsert key downstream
+        (src/assembly/provenance.py). A shared per-patient source_file_ref
+        would collide every one of a patient's many Observations onto the
+        same identifier."""
+        return SourceRef(
+            source_type="fhir",
+            source_file_ref=f"{self.base_url}#{resource_type}/{resource_id}",
+            message_or_document_id=resource_id,
+        )
+
     def fetch_patient_record(self, patient_fhir_id: str) -> IngestedPatientRecord:
-        source_file_ref = f"{self.base_url}#Patient/{patient_fhir_id}"
-        source = SourceRef(source_type="fhir", source_file_ref=source_file_ref, message_or_document_id=patient_fhir_id)
+        patient_source = self._resource_source("Patient", patient_fhir_id)
 
         patient = fhir_patient.Patient.read(patient_fhir_id, self.server)
-        identity = self._identity_from_patient(patient, source)
+        identity = self._identity_from_patient(patient, patient_source)
 
         encounters = [
-            self._encounter_from_resource(e, source)
+            self._encounter_from_resource(e, self._resource_source("Encounter", e.id))
             for e in fhir_encounter.Encounter.where(struct={"patient": patient_fhir_id}).perform_resources_iter(self.server)
         ]
         conditions = [
-            self._condition_from_resource(c, source)
+            self._condition_from_resource(c, self._resource_source("Condition", c.id))
             for c in fhir_condition.Condition.where(struct={"patient": patient_fhir_id}).perform_resources_iter(self.server)
         ]
         medications = [
-            self._medication_from_resource(m, source)
+            self._medication_from_resource(m, self._resource_source("MedicationRequest", m.id))
             for m in fhir_medicationrequest.MedicationRequest.where(struct={"patient": patient_fhir_id}).perform_resources_iter(self.server)
         ]
         observations = [
-            self._observation_from_resource(o, source)
+            self._observation_from_resource(o, self._resource_source("Observation", o.id))
             for o in fhir_observation.Observation.where(struct={"patient": patient_fhir_id}).perform_resources_iter(self.server)
             if o.valueQuantity is not None
         ]
@@ -203,23 +215,41 @@ class FHIRSourceClient:
 
 
 def seed_fixture_patients(fhir_client: FHIRSourceClient) -> dict[str, str]:
-    """Loads the shared supporting bundles (practitioners, hospitals) and
-    the same deterministically-selected patients used by
-    scripts/generate_fixtures.py, so the FHIR source has data for exactly
-    the patients that also have HL7v2/CCDA fixtures. Returns a mapping of
-    base_name -> server-assigned Patient FHIR id."""
-    for supporting_file in ("hospitalInformation.json", "practitionerInformation.json"):
-        path = os.path.join(FHIR_DIR, supporting_file)
-        if os.path.isfile(path):
-            fhir_client.load_bundle(load_bundle(supporting_file))
+    """Ensures the same deterministically-selected patients used by
+    scripts/generate_fixtures.py exist on the FHIR server, so it has data
+    for exactly the patients that also have HL7v2/CCDA fixtures. Returns
+    a mapping of base_name -> server-assigned Patient FHIR id.
+
+    Idempotent: a patient already present (by its Synthea UUID
+    identifier) is reused rather than re-loaded -- the bundle's own
+    entries are plain POSTs with server-assigned ids, so re-POSTing an
+    already-loaded bundle would create a second, duplicate copy of that
+    patient's entire record on every call (Section 0b requires the
+    pipeline, which calls this as its ingestion step, to upsert rather
+    than duplicate on re-run).
+    """
+    patient_bundles = {filename: load_bundle(filename) for filename in select_patients(limit=5)}
+    already_present = {}
+    for filename, bundle in patient_bundles.items():
+        patient_resource = next(e["resource"] for e in bundle["entry"] if e["resource"]["resourceType"] == "Patient")
+        fhir_id = fhir_client.find_patient_fhir_id(patient_resource["id"])
+        if fhir_id is not None:
+            already_present[filename] = fhir_id
+
+    if len(already_present) < len(patient_bundles):
+        for supporting_file in ("hospitalInformation.json", "practitionerInformation.json"):
+            path = os.path.join(FHIR_DIR, supporting_file)
+            if os.path.isfile(path):
+                fhir_client.load_bundle(load_bundle(supporting_file))
 
     patient_ids: dict[str, str] = {}
-    for filename in select_patients(limit=5):
-        bundle = load_bundle(filename)
+    for filename, bundle in patient_bundles.items():
+        if filename in already_present:
+            patient_ids[base_name_for(filename)] = already_present[filename]
+            continue
         fhir_client.load_bundle(bundle)
         patient_resource = next(e["resource"] for e in bundle["entry"] if e["resource"]["resourceType"] == "Patient")
-        synthea_uuid = patient_resource["id"]
-        fhir_id = fhir_client.find_patient_fhir_id(synthea_uuid)
+        fhir_id = fhir_client.find_patient_fhir_id(patient_resource["id"])
         if fhir_id is not None:
             patient_ids[base_name_for(filename)] = fhir_id
     return patient_ids
